@@ -1,0 +1,17 @@
+{
+  "name": "ai-agent-guidebook-docs",
+  "version": "2.0.0",
+  "private": true,
+  "description": "사내 비개발 직군을 위한 AI 에이전트 실무 가이드북 (GitHub Docs 스타일 VitePress 사이트)",
+  "scripts": {
+    "docs:sync": "python3 build/sync_docs.py",
+    "docs:dev": "npm run docs:sync && vitepress dev docs",
+    "docs:build": "npm run docs:sync && vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "mermaid": "^11.4.1",
+    "vitepress": "^1.6.3",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  }
+}

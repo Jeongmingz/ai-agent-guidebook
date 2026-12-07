@@ -1,0 +1,222 @@
+/* GitHub Docs (docs.github.com/ko) Primer 디자인 시스템 오버라이드 */
+
+:root {
+  /* GitHub Primer Light Palette */
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #f6f8fa;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: #f6f8fa;
+
+  --vp-c-border: #d0d7de;
+  --vp-c-divider: #d8dee4;
+  --vp-c-gutter: #d8dee4;
+
+  --vp-c-text-1: #1f2328;
+  --vp-c-text-2: #59636e;
+  --vp-c-text-3: #6e7781;
+
+  --vp-c-brand-1: #0969da;
+  --vp-c-brand-2: #0550ae;
+  --vp-c-brand-3: #0969da;
+  --vp-c-brand-soft: rgba(9, 105, 218, 0.1);
+
+  --vp-font-family-base: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Segoe UI', sans-serif;
+  --vp-font-family-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* GitHub Docs Hero */
+  --vp-home-hero-name-color: #1f2328;
+  --vp-home-hero-name-background: none;
+
+  /* Primary Button (GitHub Green / Blue) */
+  --vp-button-brand-bg: #1f883d;
+  --vp-button-brand-border: rgba(31, 35, 40, 0.15);
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-hover-bg: #1a7f37;
+  --vp-button-brand-hover-border: rgba(31, 35, 40, 0.15);
+  --vp-button-brand-active-bg: #187733;
+
+  --vp-button-alt-bg: #f6f8fa;
+  --vp-button-alt-border: #d0d7de;
+  --vp-button-alt-text: #1f2328;
+  --vp-button-alt-hover-bg: #eaeef2;
+}
+
+.dark {
+  /* GitHub Primer Dark Palette */
+  --vp-c-bg: #0d1117;
+  --vp-c-bg-alt: #161b22;
+  --vp-c-bg-elv: #161b22;
+  --vp-c-bg-soft: #161b22;
+
+  --vp-c-border: #30363d;
+  --vp-c-divider: #21262d;
+  --vp-c-gutter: #21262d;
+
+  --vp-c-text-1: #e6edf3;
+  --vp-c-text-2: #8b949e;
+  --vp-c-text-3: #6e7681;
+
+  --vp-c-brand-1: #4493f8;
+  --vp-c-brand-2: #58a6ff;
+  --vp-c-brand-3: #1f6feb;
+  --vp-c-brand-soft: rgba(68, 147, 248, 0.14);
+
+  --vp-home-hero-name-color: #e6edf3;
+
+  --vp-button-brand-bg: #238636;
+  --vp-button-brand-hover-bg: #2ea043;
+  --vp-button-alt-bg: #21262d;
+  --vp-button-alt-border: #30363d;
+  --vp-button-alt-text: #e6edf3;
+  --vp-button-alt-hover-bg: #30363d;
+}
+
+/* Top Navbar — Primer clean border */
+.VPNavBar {
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+/* Home Hero — GitHub Docs compact left-aligned feel */
+.VPHero {
+  padding-top: 48px !important;
+  padding-bottom: 32px !important;
+}
+
+.VPHero .name {
+  font-size: 38px !important;
+  line-height: 1.25 !important;
+  letter-spacing: -0.02em;
+}
+
+.VPHero .text {
+  font-size: 24px !important;
+  line-height: 1.4 !important;
+  color: var(--vp-c-text-2);
+  font-weight: 500 !important;
+  margin-top: 8px;
+}
+
+.VPHero .tagline {
+  font-size: 16px !important;
+  line-height: 1.65 !important;
+  color: var(--vp-c-text-2);
+  max-width: 720px !important;
+}
+
+/* Home Feature Cards — Primer bordered cards */
+.VPFeature {
+  background-color: var(--vp-c-bg) !important;
+  border: 1px solid var(--vp-c-border) !important;
+  border-radius: 8px !important;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.VPFeature:hover {
+  border-color: var(--vp-c-brand-1) !important;
+  box-shadow: 0 3px 12px rgba(9, 105, 218, 0.08);
+}
+
+.VPFeature .title {
+  color: var(--vp-c-brand-1);
+  font-weight: 700 !important;
+}
+
+/* Doc Typography & Tables — GitHub Markdown feel */
+.vp-doc h1 {
+  font-size: 30px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--vp-c-divider);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.vp-doc h2 {
+  font-size: 22px;
+  font-weight: 700;
+  border-top: none;
+  border-bottom: 1px solid var(--vp-c-divider);
+  padding-top: 8px;
+  padding-bottom: 8px;
+  margin-top: 32px;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.vp-doc th {
+  background-color: var(--vp-c-bg-soft);
+  font-weight: 600;
+}
+
+/* Primer Home Quick Grid */
+.gh-docs-section {
+  max-width: 1152px;
+  margin: 28px auto 48px auto;
+  padding: 0 24px;
+}
+
+.gh-docs-section h2 {
+  font-size: 22px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--vp-c-divider);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.gh-docs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.gh-docs-card {
+  border: 1px solid var(--vp-c-border);
+  border-radius: 8px;
+  padding: 20px;
+  background: var(--vp-c-bg);
+}
+
+.gh-docs-card h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: var(--vp-c-text-1);
+}
+
+.gh-docs-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.gh-docs-card li {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.gh-docs-card a {
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.gh-docs-card a:hover {
+  text-decoration: underline;
+}
+
+/* Mermaid diagram container */
+.mermaid {
+  background: #ffffff;
+  border: 1px solid var(--vp-c-border);
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+  text-align: center;
+}
+
+.dark .mermaid {
+  background: #f6f8fa;
+}

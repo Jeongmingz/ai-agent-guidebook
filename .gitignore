@@ -3,6 +3,13 @@ build/.merged_guidebook.md
 build/.guidebook.html
 build/.mermaid_head.html
 
+# VitePress build & generated docs (synced from wiki/)
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+docs/guide/
+docs/public/
+
 # OS / Python
 .DS_Store
 __pycache__/

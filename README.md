@@ -1,7 +1,11 @@
 # 사내 비개발 직군을 위한 AI 에이전트 실무 가이드북
 
 기획·영업·CS·운영 등 비개발 실무자를 위한 **ChatGPT · Gemini · Claude · Qoder** 통합 레퍼런스 가이드북 저장소입니다.  
-**GitHub Wiki(웹 공유용)**와 **자동 빌드 PDF(파일 공유용)**를 동시에 관리합니다.
+`wiki/`를 단일 원본으로 관리하며, `main` 푸시 한 번으로 **GitHub Docs 스타일 웹 사이트(GitHub Pages)**, **GitHub Wiki**, **통합 PDF(49p)** 3가지가 동시에 자동 빌드·배포됩니다.
+
+- **🌐 웹 문서 사이트 (GitHub Docs 스타일)**: https://jeongmingz.github.io/ai-agent-guidebook/
+- **📥 최신 통합 PDF**: [AI-에이전트-실무-가이드북.pdf](dist/AI-에이전트-실무-가이드북.pdf)
+- **📖 GitHub Wiki**: https://github.com/Jeongmingz/ai-agent-guidebook/wiki
 
 ---
 
