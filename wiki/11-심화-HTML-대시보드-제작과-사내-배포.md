@@ -1,3 +1,18 @@
+<!-- WIKI_ONLY_START -->
+<a id="top"></a>
+
+[🏠 Home](Home) › **Part 2. 심화편** › `11장. HTML 대시보드 제작과 사내 배포`
+
+<p>
+  <img src="https://img.shields.io/badge/Part-Part%202.%20%EC%8B%AC%ED%99%94%ED%8E%B8-6D28D9?style=flat-square" alt="Part: Part 2. 심화편">
+  <img src="https://img.shields.io/badge/%EB%82%9C%EC%9D%B4%EB%8F%84-%EC%8B%AC%ED%99%94-7C3AED?style=flat-square" alt="난이도: 심화">
+  <img src="https://img.shields.io/badge/%EC%A3%BC%EC%A0%9C-%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C%C2%B7%EB%B0%B0%ED%8F%AC-475569?style=flat-square" alt="주제: 대시보드·배포">
+  <img src="https://img.shields.io/badge/%EC%98%88%EC%83%81%20%EC%86%8C%EC%9A%94-%EC%95%BD%2020%EB%B6%84-0284C7?style=flat-square" alt="예상 소요: 약 20분">
+</p>
+
+---
+<!-- WIKI_ONLY_END -->
+
 # 11장. [심화] HTML 대시보드 제작과 사내 배포
 
 > **이 장에서 배우는 것**
@@ -95,3 +110,11 @@ samples/sample-sales-settlement.csv 데이터를 시각화하는 단일 HTML 대
 입문편(1~6장)부터 심화편(7~11장)까지 모두 완주하셨습니다!
 AI 도구는 매달 빠르게 진화합니다. 이 가이드북의 각 도구 섹션에 적힌 `마지막 확인일`을 기준으로, 달라진 메뉴나 더 좋은 실무 팁을 발견할 때마다 GitHub Wiki에 바로 보태어 우리 팀만의 살아있는 매뉴얼로 계속 발전시켜 보세요.
 - 대문으로 돌아가기: [Home](Home)
+
+<!-- WIKI_ONLY_START -->
+---
+
+| ◀ 이전 장 | 🏠 목차 | 다음 장 ▶ |
+| :--- | :---: | ---: |
+| [← 10장. 사내망·VPN과 PC 켜두기 자동화](10-심화-사내망-VPN-환경과-PC-켜두기-자동화) | [홈으로](Home) | [🏠 가이드북 대문으로 →](Home) |
+<!-- WIKI_ONLY_END -->

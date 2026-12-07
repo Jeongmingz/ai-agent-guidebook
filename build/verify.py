@@ -126,6 +126,12 @@ def check_samples() -> None:
     else:
         passed.append(f"실습 가상 샘플 존재 확인 ({len(expected)}개)")
 
+    banner = WIKI_DIR / "assets" / "banner.svg"
+    if not banner.exists():
+        errors.append("GitHub Wiki 히어로 배너 누락: wiki/assets/banner.svg")
+    else:
+        passed.append("GitHub Wiki SVG 히어로 배너 존재 확인 (wiki/assets/banner.svg)")
+
 
 def check_last_verified_dates() -> None:
     date_re = re.compile(r"마지막 확인일:\s*\d{4}-\d{2}-\d{2}")

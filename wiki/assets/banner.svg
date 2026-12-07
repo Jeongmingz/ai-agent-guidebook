@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="사내 비개발 직군을 위한 AI 에이전트 실무 가이드북">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="58%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+
+  <!-- Decorative soft circles -->
+  <circle cx="1060" cy="70" r="140" fill="rgba(147,197,253,0.10)"/>
+  <circle cx="1120" cy="240" r="95" fill="rgba(96,165,250,0.12)"/>
+
+  <!-- Top pill badge -->
+  <rect x="64" y="42" width="292" height="30" rx="15" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+  <text x="210" y="62" text-anchor="middle" font-family="'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', sans-serif" font-size="13" font-weight="700" fill="#DBEAFE" letter-spacing="1.2">INTERNAL PRACTICAL GUIDEBOOK · v2.0</text>
+
+  <!-- Main Title -->
+  <text x="64" y="132" font-family="'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">AI 에이전트 실무 가이드북</text>
+
+  <!-- Subtitle -->
+  <text x="64" y="174" font-family="'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', sans-serif" font-size="20" font-weight="400" fill="#E2E8F0">기획 · 영업 · CS · 운영 등 비개발 실무자를 위한 입문(1~6장) · 심화(7~11장) 레퍼런스</text>
+
+  <!-- Divider accent line -->
+  <rect x="64" y="196" width="120" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- 4 Tool Pills -->
+  <g font-family="'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+    <rect x="64" y="222" width="118" height="38" rx="9" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <text x="123" y="246">ChatGPT</text>
+
+    <rect x="196" y="222" width="110" height="38" rx="9" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <text x="251" y="246">Gemini</text>
+
+    <rect x="320" y="222" width="110" height="38" rx="9" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <text x="375" y="246">Claude</text>
+
+    <rect x="444" y="222" width="104" height="38" rx="9" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <text x="496" y="246">Qoder</text>
+  </g>
+
+  <!-- Right side quick info card -->
+  <rect x="858" y="64" width="280" height="172" rx="14" fill="rgba(15,23,42,0.48)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <text x="884" y="102" font-family="'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', sans-serif" font-size="14" font-weight="700" fill="#93C5FD">GUIDEBOOK HIGHLIGHTS</text>
+  <text x="884" y="134" font-family="'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', sans-serif" font-size="15" fill="#F8FAFC">• 입문편 6장 + 심화편 5장</text>
+  <text x="884" y="164" font-family="'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', sans-serif" font-size="15" fill="#F8FAFC">• AGENTS · SKILL · DESIGN 표준</text>
+  <text x="884" y="194" font-family="'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', sans-serif" font-size="15" fill="#F8FAFC">• 비식별 가상 샘플 · 복붙 템플릿</text>
+  <text x="884" y="222" font-family="'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', sans-serif" font-size="13" fill="#CBD5E1">Wiki + 통합 PDF 자동 동기화</text>
+</svg>

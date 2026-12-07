@@ -1,3 +1,18 @@
+<!-- WIKI_ONLY_START -->
+<a id="top"></a>
+
+[🏠 Home](Home) › **Part 1. 입문편** › `04장. 설정 파일 기초 (AGENTS·SKILL·DESIGN)`
+
+<p>
+  <img src="https://img.shields.io/badge/Part-Part%201.%20%EC%9E%85%EB%AC%B8%ED%8E%B8-1E3A8A?style=flat-square" alt="Part: Part 1. 입문편">
+  <img src="https://img.shields.io/badge/%EB%82%9C%EC%9D%B4%EB%8F%84-%EA%B8%B0%EC%B4%88-2563EB?style=flat-square" alt="난이도: 기초">
+  <img src="https://img.shields.io/badge/%EC%A3%BC%EC%A0%9C-%EC%84%A4%EC%A0%95%20%ED%8C%8C%EC%9D%BC-475569?style=flat-square" alt="주제: 설정 파일">
+  <img src="https://img.shields.io/badge/%EC%98%88%EC%83%81%20%EC%86%8C%EC%9A%94-%EC%95%BD%2015%EB%B6%84-0284C7?style=flat-square" alt="예상 소요: 약 15분">
+</p>
+
+---
+<!-- WIKI_ONLY_END -->
+
 # 04장. 설정 파일 기초: AGENTS.md, SKILL.md, DESIGN.md
 
 > **이 장에서 배우는 것**
@@ -129,3 +144,11 @@ Qoder는 프로젝트 내 `.qoder/rules/` 폴더에 있는 `.md` 파일을 규�
 설정의 뼈대를 이해했다면, 이제 실제 업무(문서·메일·엑셀·리서치)에 4대 도구를 투입해 봅니다.
 - 다음 장: [05장. 실무 활용: 문서·메일·엑셀·리서치](05-실무-활용-문서-메일-엑셀-리서치)
 - 바로 쓸 원본 파일 보기: [06장. 바로 복사해서 쓰는 템플릿 모음](06-바로-복사해서-쓰는-템플릿-모음)
+
+<!-- WIKI_ONLY_START -->
+---
+
+| ◀ 이전 장 | 🏠 목차 | 다음 장 ▶ |
+| :--- | :---: | ---: |
+| [← 03장. 4대 도구 초기 세팅 가이드](03-4대-도구-초기-세팅-가이드) | [홈으로](Home) | [05장. 실무 활용 (문서·메일·엑셀·리서치) →](05-실무-활용-문서-메일-엑셀-리서치) |
+<!-- WIKI_ONLY_END -->

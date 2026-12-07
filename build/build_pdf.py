@@ -70,6 +70,16 @@ def slug_to_anchor(slug: str) -> str:
     return f"page-{clean}"
 
 
+def strip_wiki_only(text: str) -> str:
+    """GitHub Wiki 웹 전용 UI 블록(<!-- WIKI_ONLY_START --> ... <!-- WIKI_ONLY_END -->) 제거."""
+    return re.sub(
+        r"<!--\s*WIKI_ONLY_START\s*-->.*?<!--\s*WIKI_ONLY_END\s*-->\s*",
+        "",
+        text,
+        flags=re.DOTALL,
+    )
+
+
 def convert_github_alerts(text: str) -> str:
     """GitHub Alert 인용구(> [!TYPE])를 Pandoc fenced div 콜아웃으로 변환."""
     lines = text.splitlines()
@@ -250,7 +260,8 @@ def main() -> int:
                 return 1
 
             raw = path.read_text(encoding="utf-8")
-            processed = convert_github_alerts(raw)
+            processed = strip_wiki_only(raw)
+            processed = convert_github_alerts(processed)
             processed = convert_mermaid_blocks(processed)
             processed = rewrite_wiki_links(processed, valid_slugs)
 

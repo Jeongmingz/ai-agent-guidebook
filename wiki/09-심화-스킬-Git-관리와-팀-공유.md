@@ -1,3 +1,18 @@
+<!-- WIKI_ONLY_START -->
+<a id="top"></a>
+
+[🏠 Home](Home) › **Part 2. 심화편** › `09장. 스킬 Git 관리와 팀 공유`
+
+<p>
+  <img src="https://img.shields.io/badge/Part-Part%202.%20%EC%8B%AC%ED%99%94%ED%8E%B8-6D28D9?style=flat-square" alt="Part: Part 2. 심화편">
+  <img src="https://img.shields.io/badge/%EB%82%9C%EC%9D%B4%EB%8F%84-%EC%8B%AC%ED%99%94-7C3AED?style=flat-square" alt="난이도: 심화">
+  <img src="https://img.shields.io/badge/%EC%A3%BC%EC%A0%9C-Git%C2%B7%ED%8C%80%20%EA%B3%B5%EC%9C%A0-475569?style=flat-square" alt="주제: Git·팀 공유">
+  <img src="https://img.shields.io/badge/%EC%98%88%EC%83%81%20%EC%86%8C%EC%9A%94-%EC%95%BD%2015%EB%B6%84-0284C7?style=flat-square" alt="예상 소요: 약 15분">
+</p>
+
+---
+<!-- WIKI_ONLY_END -->
+
 # 09장. [심화] 스킬 Git 관리와 팀 공유
 
 > **이 장에서 배우는 것**
@@ -107,3 +122,11 @@ team-ai-skills/
 ## 6. 다음 단계
 이제 팀의 스킬이 잘 정비되었습니다. 다음 장에서는 사내 IP 제한이나 VPN 때문에 클라우드 자동화가 막힐 때, **내 PC(또는 사내 전용 PC)를 활용해 안전하게 정기 자동화를 운영하는 현실적인 방법**을 배웁니다.
 - 다음 장: [10장. 사내망·VPN 환경과 'PC 켜두기' 자동화 운영](10-심화-사내망-VPN-환경과-PC-켜두기-자동화)
+
+<!-- WIKI_ONLY_START -->
+---
+
+| ◀ 이전 장 | 🏠 목차 | 다음 장 ▶ |
+| :--- | :---: | ---: |
+| [← 08장. 스킬 연결과 병렬 실행](08-심화-스킬-연결과-병렬-실행) | [홈으로](Home) | [10장. 사내망·VPN과 PC 켜두기 자동화 →](10-심화-사내망-VPN-환경과-PC-켜두기-자동화) |
+<!-- WIKI_ONLY_END -->

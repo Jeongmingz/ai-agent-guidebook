@@ -1,3 +1,18 @@
+<!-- WIKI_ONLY_START -->
+<a id="top"></a>
+
+[🏠 Home](Home) › **Part 2. 심화편** › `10장. 사내망·VPN과 PC 켜두기 자동화`
+
+<p>
+  <img src="https://img.shields.io/badge/Part-Part%202.%20%EC%8B%AC%ED%99%94%ED%8E%B8-6D28D9?style=flat-square" alt="Part: Part 2. 심화편">
+  <img src="https://img.shields.io/badge/%EB%82%9C%EC%9D%B4%EB%8F%84-%EC%8B%AC%ED%99%94-7C3AED?style=flat-square" alt="난이도: 심화">
+  <img src="https://img.shields.io/badge/%EC%A3%BC%EC%A0%9C-%EB%A1%9C%EC%BB%AC%20%EC%9E%90%EB%8F%99%ED%99%94%20%EC%9A%B4%EC%98%81-475569?style=flat-square" alt="주제: 로컬 자동화 운영">
+  <img src="https://img.shields.io/badge/%EC%98%88%EC%83%81%20%EC%86%8C%EC%9A%94-%EC%95%BD%2020%EB%B6%84-0284C7?style=flat-square" alt="예상 소요: 약 20분">
+</p>
+
+---
+<!-- WIKI_ONLY_END -->
+
 # 10장. [심화] 사내망·VPN 환경과 'PC 켜두기' 자동화 운영
 
 > **이 장에서 배우는 것**
@@ -101,3 +116,11 @@ flowchart LR
 ## 6. 다음 단계
 정제되고 자동 수집된 데이터를 엑셀 표로만 끝내지 않고, 임원·동료가 브라우저에서 바로 열어 필터링하고 인사이트를 확인할 수 있는 **HTML 대시보드**로 만드는 방법을 배웁니다.
 - 다음 장: [11장. HTML 대시보드 제작과 사내 배포](11-심화-HTML-대시보드-제작과-사내-배포)
+
+<!-- WIKI_ONLY_START -->
+---
+
+| ◀ 이전 장 | 🏠 목차 | 다음 장 ▶ |
+| :--- | :---: | ---: |
+| [← 09장. 스킬 Git 관리와 팀 공유](09-심화-스킬-Git-관리와-팀-공유) | [홈으로](Home) | [11장. HTML 대시보드 제작과 사내 배포 →](11-심화-HTML-대시보드-제작과-사내-배포) |
+<!-- WIKI_ONLY_END -->

@@ -28,6 +28,10 @@ jobs:
         run: |
           git clone "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" /tmp/wiki_repo
           cp -f /tmp/wiki_repo/*.md wiki/
+          if [ -d /tmp/wiki_repo/assets ]; then
+            mkdir -p wiki/assets
+            cp -rf /tmp/wiki_repo/assets/* wiki/assets/
+          fi
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -64,7 +68,7 @@ jobs:
         if: github.event_name == 'push' && vars.SYNC_TO_GITHUB_WIKI == 'true'
         run: |
           git clone "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" /tmp/wiki_push
-          cp -f wiki/*.md /tmp/wiki_push/
+          cp -rf wiki/* /tmp/wiki_push/
           cd /tmp/wiki_push
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
