@@ -3,6 +3,7 @@
 :root {
   /* GitHub Primer Light Palette */
   --vp-c-bg: #ffffff;
+  --vp-nav-screen-bg-color: #ffffff;
   --vp-c-bg-alt: #f6f8fa;
   --vp-c-bg-elv: #ffffff;
   --vp-c-bg-soft: #f6f8fa;
@@ -48,6 +49,7 @@
 .dark {
   /* GitHub Primer Dark Palette */
   --vp-c-bg: #0d1117;
+  --vp-nav-screen-bg-color: #0d1117;
   --vp-c-bg-alt: #161b22;
   --vp-c-bg-elv: #161b22;
   --vp-c-bg-soft: #161b22;
@@ -85,31 +87,268 @@ body {
   border-bottom: 1px solid var(--vp-c-divider);
 }
 
-/* Home Hero — fixed navbar height(64px) 아래에 충분한 여백 확보 */
+.VPNavBar .wrapper {
+  padding: 0 20px !important;
+}
+
+.VPNavBar .content-body {
+  gap: 4px;
+  min-width: 0;
+}
+
+.VPNavBarTitle .title {
+  white-space: nowrap;
+}
+
+.VPNavBarMenu {
+  flex-shrink: 0;
+}
+
+.VPNavBarMenuLink,
+.VPNavBarMenuGroup .button {
+  white-space: nowrap;
+  padding: 0 10px !important;
+  font-size: 13.5px !important;
+}
+
+/* 중형 데스크톱·태블릿(768px~1279px) 네비게이션 잘림 방지 반응형 처리 */
+@media (max-width: 1279px) and (min-width: 768px) {
+  .VPNavBar .wrapper {
+    padding: 0 14px !important;
+  }
+
+  .VPNavBarTitle .title {
+    font-size: 14.5px !important;
+  }
+
+  .VPNavBarMenuLink,
+  .VPNavBarMenuGroup .button {
+    padding: 0 7px !important;
+    font-size: 13px !important;
+  }
+
+  .VPNavBarSearch {
+    padding-left: 8px !important;
+  }
+}
+
+@media (max-width: 1140px) and (min-width: 768px) {
+  .VPNavBarSearch .DocSearch-Button-Placeholder,
+  .VPNavBarSearch .DocSearch-Button-Keys {
+    display: none !important;
+  }
+
+  .VPNavBarSearch .DocSearch-Button {
+    padding: 0 8px !important;
+    width: auto !important;
+  }
+
+  .VPNavBar .social-links {
+    display: none !important;
+  }
+}
+
+@media (max-width: 900px) and (min-width: 768px) {
+  .VPNavBarTitle .title {
+    font-size: 13.5px !important;
+  }
+
+  .VPNavBarMenuLink,
+  .VPNavBarMenuGroup .button {
+    padding: 0 5px !important;
+    font-size: 12.5px !important;
+  }
+}
+
+/* 트랙 드롭다운 & 세션 필터 스타일 */
+html[data-track="track-a"] [data-track-only="track-b"],
+html[data-track="track-b"] [data-track-only="track-a"] {
+  display: none !important;
+}
+
+html[data-track="track-a"] .VPFeatures .item,
+html[data-track="track-b"] .VPFeatures .item {
+  width: 50% !important;
+}
+
+@media (max-width: 639px) {
+  html[data-track="track-a"] .VPFeatures .item,
+  html[data-track="track-b"] .VPFeatures .item {
+    width: 100% !important;
+  }
+}
+
+.track-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.track-switcher--nav {
+  margin-left: 14px;
+  margin-right: 4px;
+}
+
+.VPNavScreen {
+  background-color: var(--vp-c-bg) !important;
+}
+
+@media (max-width: 767px) {
+  .track-switcher--nav {
+    display: none !important;
+  }
+}
+
+.track-switcher--mobile {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  padding: 12px 0 16px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.track-switcher--inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  padding: 14px 18px;
+  margin-bottom: 24px;
+  background-color: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-border);
+  border-radius: 8px;
+}
+
+.track-switcher__label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+  white-space: nowrap;
+}
+
+.track-switcher__select-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.track-switcher--mobile .track-switcher__select-wrap,
+.track-switcher--mobile .track-switcher__select {
+  width: 100%;
+}
+
+.track-switcher__select {
+  background-color: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+  border: 1px solid var(--vp-c-border);
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.track-switcher--inline .track-switcher__select,
+.track-switcher--mobile .track-switcher__select {
+  background-color: var(--vp-c-bg);
+  font-size: 13.5px;
+  padding: 7px 12px;
+}
+
+.track-switcher__select:hover,
+.track-switcher__select:focus {
+  border-color: var(--vp-c-brand-1);
+  outline: none;
+}
+
+.track-switcher__chevron {
+  position: absolute;
+  right: 9px;
+  pointer-events: none;
+  font-size: 11px;
+  color: var(--vp-c-text-2);
+}
+
+.track-switcher__hint {
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+  line-height: 1.5;
+}
+
+/* 선택된 트랙과 다른 트랙 문서에 직접 진입했을 때 안내 배너 */
+.track-mismatch-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background-color: var(--vp-c-brand-soft);
+  border: 1px solid var(--vp-c-brand-1);
+  font-size: 13.5px;
+  color: var(--vp-c-text-1);
+}
+
+.track-mismatch-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.track-mismatch-btn {
+  padding: 5px 11px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  border: 1px solid var(--vp-c-border);
+  background-color: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  cursor: pointer;
+}
+
+.track-mismatch-btn--primary {
+  background-color: var(--vp-c-brand-1);
+  border-color: var(--vp-c-brand-1);
+  color: #ffffff;
+}
+
+/* Home Hero — fixed navbar height(64px) 아래에 충분한 여백 확보 + 서브타이틀 1줄 유지 */
 .VPHero {
   padding-top: calc(var(--vp-nav-height, 64px) + var(--vp-layout-top-height, 0px) + 48px) !important;
-  padding-bottom: 40px !important;
+  padding-bottom: 36px !important;
+}
+
+.VPHero .main {
+  max-width: 100% !important;
 }
 
 .VPHero .name {
-  font-size: 38px !important;
+  font-size: clamp(28px, 3.2vw, 38px) !important;
   line-height: 1.25 !important;
   letter-spacing: -0.02em;
+  max-width: none !important;
 }
 
 .VPHero .text {
-  font-size: 24px !important;
+  font-size: clamp(17px, 2vw, 23px) !important;
   line-height: 1.4 !important;
   color: var(--vp-c-text-2);
   font-weight: 500 !important;
   margin-top: 8px;
+  max-width: none !important;
 }
 
-.VPHero .tagline {
-  font-size: 16px !important;
-  line-height: 1.65 !important;
-  color: var(--vp-c-text-2);
-  max-width: 720px !important;
+@media (min-width: 900px) {
+  .VPHero .text {
+    white-space: nowrap;
+  }
 }
 
 /* Home Feature Cards — Primer bordered cards */

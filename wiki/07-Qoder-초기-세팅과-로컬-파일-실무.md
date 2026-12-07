@@ -107,7 +107,8 @@ input/sample-mail-recipients.csv를 읽고 각 담당자별 "12월 정기 점검
 
 ## 5. 다음 단계
 Qoder로 로컬 작업을 한 번 해봤다면, 이제 매번 길게 설명하지 않아도 Qoder가 자동으로 읽어 적용하는 **3대 표준 설정 파일**(`AGENTS.md`, `.qoder/rules/design.md`, `.qoder/skills/<이름>/SKILL.md`)을 배웁니다.
-- 다음 장: [08장. Qoder 설정 파일 최적화: AGENTS.md · Rules(DESIGN.md) · SKILL.md](08-Qoder-설정-파일-최적화-AGENTS-RULES-SKILL)
+- **다음 장**: [08장. Qoder 설정 파일 최적화: AGENTS.md · Rules(DESIGN.md) · SKILL.md](08-Qoder-설정-파일-최적화-AGENTS-RULES-SKILL)
+- **첫 API 스킬 바로 만들기**: 키 없이 10분 만에 실행하는 [B1. 구글 트렌드 RSS 자동 수집 스킬 실습](B1-실습-Qoder-구글트렌드-RSS)
 
 <!-- WIKI_ONLY_START -->
 ---

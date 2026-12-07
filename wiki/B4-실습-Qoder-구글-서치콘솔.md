@@ -87,6 +87,10 @@
 1. **주간 SEO 변동 경보 자동화**: 매주 월요일 [10장 스케줄러](10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화)로 지난주 대비 평균 순위가 3계단 이상 떨어진 키워드를 자동 리포팅하게 확장해 보세요.
 2. **랜딩페이지별 매핑**: `dimensions: ["query", "page"]`로 확장해 수정할 실제 URL까지 함께 출력해 보세요.
 
+### 🔗 관련 문서
+- **같은 API를 Sheets + 웹 AI로 실습하기**: [Lab A4. 구글 서치콘솔 SEO (Track A)](A4-실습-Sheets웹AI-구글-서치콘솔)
+- **함께 보면 좋은 가이드**: [L0. Google Search Console 인증](L0-API-인증-및-키-발급-가이드#google-search-console) · [02장. 보안 수칙](02-안전한-AI-활용과-보안-수칙) · [11장. HTML 대시보드](11-Qoder-로컬-CSV-연동-HTML-대시보드-자동-빌드)
+
 <!-- WIKI_ONLY_START -->
 ---
 

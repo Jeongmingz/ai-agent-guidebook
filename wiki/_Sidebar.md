@@ -7,10 +7,11 @@
 ---
 
 <details open>
-<summary><b>🧭 공통 필수 (01~02)</b></summary>
+<summary><b>🧭 공통 필수 (01~02 · L0)</b></summary>
 
 - [01. 웹 AI vs 로컬 Qoder 트랙 선택](01-트랙-선택-웹AI-vs-로컬Qoder)
 - [02. 안전한 AI 활용과 보안 수칙](02-안전한-AI-활용과-보안-수칙)
+- [🔑 L0. API 인증·키 발급 가이드](L0-API-인증-및-키-발급-가이드)
 
 </details>
 
@@ -21,6 +22,17 @@
 - [04. 웹 AI 맞춤화 (Projects·Gems·GPTs)](04-웹AI-맞춤화-지침-Projects-Gems-GPTs)
 - [05. 웹 AI 4대 실무 (문서·메일·엑셀·리서치)](05-웹AI-4대-실무-문서-메일-엑셀-리서치)
 - [06. 웹 AI 심화 (연결·병렬·HTML 대시보드)](06-웹AI-심화-연결-병렬-리서치와-HTML-대시보드)
+
+</details>
+
+<details open>
+<summary><b>🧪 Track A 실습 · Sheets+웹 AI (A1~A5)</b></summary>
+
+- [A1. [기초] 구글 트렌드 RSS](A1-실습-Sheets웹AI-구글트렌드-RSS)
+- [A2. [초중급] 네이버 검색 API](A2-실습-Sheets웹AI-네이버-검색-API)
+- [A3. [초중급] 네이버 데이터랩](A3-실습-Sheets웹AI-네이버-데이터랩)
+- [A4. [심화] 구글 서치콘솔 SEO](A4-실습-Sheets웹AI-구글-서치콘솔)
+- [A5. [심화] 네이버 검색광고](A5-실습-Sheets웹AI-네이버-검색광고)
 
 </details>
 
@@ -36,19 +48,7 @@
 </details>
 
 <details open>
-<summary><b>🧪 실전 API 실습 · Sheets+웹 AI (A1~A5)</b></summary>
-
-- [🔑 L0. API 인증·키 발급 가이드](L0-API-인증-및-키-발급-가이드)
-- [A1. [기초] 구글 트렌드 RSS](A1-실습-Sheets웹AI-구글트렌드-RSS)
-- [A2. [초중급] 네이버 검색 API](A2-실습-Sheets웹AI-네이버-검색-API)
-- [A3. [초중급] 네이버 데이터랩](A3-실습-Sheets웹AI-네이버-데이터랩)
-- [A4. [심화] 구글 서치콘솔 SEO](A4-실습-Sheets웹AI-구글-서치콘솔)
-- [A5. [심화] 네이버 검색광고](A5-실습-Sheets웹AI-네이버-검색광고)
-
-</details>
-
-<details open>
-<summary><b>🛠️ 실전 API 실습 · 로컬 Qoder (B1~B5)</b></summary>
+<summary><b>🛠️ Track B 실습 · 로컬 Qoder (B1~B5)</b></summary>
 
 - [B1. [기초] 구글 트렌드 RSS 스킬](B1-실습-Qoder-구글트렌드-RSS)
 - [B2. [초중급] 네이버 검색 API 스킬](B2-실습-Qoder-네이버-검색-API)

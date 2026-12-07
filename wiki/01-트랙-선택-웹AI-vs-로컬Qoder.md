@@ -47,15 +47,16 @@
 
 ### Track A(웹 AI) vs Track B(로컬 Qoder) 7가지 핵심 차이
 
-| 비교 기준 | 🌐 Track A · 웹 AI (ChatGPT · Gemini · Claude) | 🖥️ Track B · 로컬 에이전트 (Qoder) |
+| 비교 기준 | 🌐 [Track A · 웹 AI (03~06장)](03-웹AI-초기-세팅과-플랜-보안) | 🖥️ [Track B · 로컬 Qoder (07~11장)](07-Qoder-초기-세팅과-로컬-파일-실무) |
 | :--- | :--- | :--- |
 | **1. 실행 위치** | 웹 브라우저 / 공식 데스크톱 채팅 앱 | 내 PC에 설치된 데스크톱 IDE (로컬 작업 폴더 직접 열기) |
-| **2. 파일 처리 방식** | 필요한 파일을 매번 드래그·업로드 → 결과를 다운로드/복사 | **내 PC 폴더 안의 수십~수백 개 파일을 직접 읽고·정리·생성** |
-| **3. 강점 업무** | 기획서·보고서·메일 글쓰기, 대규모 웹 리서치(Deep Research), 구글 앱 연동, 단일 엑셀 업로드 분석 | 대량 파일명 정리·변환, 다중 CSV 취합·정산 스크립트, 사내망 정기 자동화, CSV 연동 대시보드 자동 빌드 |
-| **4. 맞춤화(기억) 방법** | UI 메뉴에 입력 (Custom Instructions, Projects, Gems, Custom GPTs) | 표준 마크다운 파일 배치 (`AGENTS.md`, `.qoder/rules/`, `.qoder/skills/<이름>/SKILL.md`) |
-| **5. 팀 공유 방식** | 기업 플랜의 Shared Projects / Shared GPTs / 문서 복붙 | **Git / GitHub 저장소**로 버전·이력·PR 리뷰 관리 |
-| **6. 보안 핵심 리스크** | 외부 클라우드 서버로 민감 데이터 업로드·학습 노출 위험 | 내 PC 파일 오삭제·덮어쓰기·악성 스크립트 실행 위험 |
-| **7. 진입 난이도** | ★☆☆☆☆ (로그인만 하면 1분 만에 시작) | ★★☆☆☆ (전용 폴더·승인 모드 이해에 15분 투자 필요) |
+| **2. 파일 처리 방식** | 필요한 파일을 매번 드래그·업로드 → 결과를 다운로드/복사 | **내 PC 폴더 안의 수십~수백 개 파일을 직접 읽고·정리·생성** ([07장](07-Qoder-초기-세팅과-로컬-파일-실무)) |
+| **3. 강점 업무** | [기획서·보고서·메일·Deep Research·엑셀 분석](05-웹AI-4대-실무-문서-메일-엑셀-리서치), [HTML 시안 미리보기](06-웹AI-심화-연결-병렬-리서치와-HTML-대시보드) | 대량 파일명 정리·다중 CSV 정산, [사내망 정기 자동화](10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화), [CSV 연동 대시보드 자동 빌드](11-Qoder-로컬-CSV-연동-HTML-대시보드-자동-빌드) |
+| **4. 맞춤화(기억) 방법** | UI 메뉴 입력 ([Custom Instructions · Projects · Gems · GPTs](04-웹AI-맞춤화-지침-Projects-Gems-GPTs)) | 표준 파일 배치 ([`AGENTS.md` · `.qoder/rules/` · `SKILL.md`](08-Qoder-설정-파일-최적화-AGENTS-RULES-SKILL)) |
+| **5. 팀 공유 방식** | 기업 플랜의 Shared Projects / Shared GPTs / 문서 복붙 | [**Git / GitHub 저장소**](10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화)로 버전·이력·PR 리뷰 관리 |
+| **6. 보안 핵심 리스크** | 외부 클라우드 업로드·학습 노출 위험 ([02장 웹 보안](02-안전한-AI-활용과-보안-수칙)) | 내 PC 오삭제·외부 스킬 실행 위험 ([02장 로컬 보안](02-안전한-AI-활용과-보안-수칙) · [09장 감사](09-Qoder-스킬-설계-보안감사와-파이프라인)) |
+| **7. 실전 API 연동** | Google Sheets(Apps Script) + 웹 AI ([L0 인증](L0-API-인증-및-키-발급-가이드) · [A1~A5 실습](A1-실습-Sheets웹AI-구글트렌드-RSS)) | 로컬 Python 스크립트 + `SKILL.md` 스킬 ([L0 인증](L0-API-인증-및-키-발급-가이드) · [B1~B5 실습](B1-실습-Qoder-구글트렌드-RSS)) |
+| **8. 진입 난이도** | ★☆☆☆☆ (로그인만 하면 1분 만에 시작) | ★★☆☆☆ (전용 폴더·승인 모드 이해에 15분 투자 필요) |
 
 ---
 
@@ -67,7 +68,7 @@
 
 | 비교 항목 | [ChatGPT](https://chatgpt.com) | [Gemini](https://gemini.google.com) | [Claude](https://claude.ai) |
 | :--- | :--- | :--- | :--- |
-| **대표 기능** | Projects, Custom GPTs, Canvas, Deep Research, **Data Analysis(Python)** | **Google Workspace(Docs·Sheets·Gmail) 연동**, Gems, **Deep Research**, Canvas | **Projects**, **Artifacts(실시간 HTML/문서 미리보기)**, Custom Styles, 긴 PDF 분석 |
+| **대표 기능** | [Projects · Custom GPTs](04-웹AI-맞춤화-지침-Projects-Gems-GPTs), Canvas, [Deep Research](05-웹AI-4대-실무-문서-메일-엑셀-리서치), **Data Analysis(Python)** | **Google Workspace(Docs·Sheets·Gmail) 연동**, [Gems](04-웹AI-맞춤화-지침-Projects-Gems-GPTs), [Deep Research](05-웹AI-4대-실무-문서-메일-엑셀-리서치), Canvas | [**Projects**](04-웹AI-맞춤화-지침-Projects-Gems-GPTs), [**Artifacts(실시간 HTML 미리보기)**](06-웹AI-심화-연결-병렬-리서치와-HTML-대시보드), Custom Styles, 긴 PDF 분석 |
 | **한국어 문서·메일 품질** | 매우 우수 (구조화·기획 강점) | 우수 (요약·Workspace 연동 강점) | **최상** (자연스러운 비즈니스 톤, AI 특유의 과장 적음) |
 | **엑셀·CSV 분석** | **최상** (파일 업로드 후 자체 Python으로 집계·차트 즉시 생성) | 양호 (Google Sheets 연동 시 강력) | 우수 (수식 작성·분석 및 Artifacts 차트 시각화) |
 | **시장·경쟁사 리서치** | 최상 (Deep Research) | **최상** (Deep Research + 구글 생태계) | 양호 (업로드된 복수 자료 정밀 비교에 특화) |
@@ -82,9 +83,9 @@
 웹 AI에서 매번 "파일 올리고 → 코드 복사하고 → 엑셀에 붙여넣기"를 반복하는 순간, **[Qoder](https://qoder.com)**([공식 문서](https://docs.qoder.com))로 넘어올 타이밍입니다.
 
 - **로컬 폴더 직접 작업**: `input/` 폴더에 넣은 파일 50개의 이름을 규칙대로 바꾸거나, 월별 정산 CSV 12개를 한 번에 합쳐 `output/연간정산.xlsx`로 저장합니다.
-- **표준 설정 파일 네이티브 지원**: [AGENTS.md](https://agents.md) 오픈 표준(팀 규칙), `.qoder/rules/design.md`(디자인 기준), [SKILL.md](https://agentskills.io) 오픈 표준(`.qoder/skills/<스킬명>/SKILL.md`)을 자동으로 인식합니다.
-- **사내망·정기 자동화 연결**: 외부 SaaS가 막힌 사내 IP/VPN 환경에서도 내 PC 스케줄러(`launchd` / Windows 작업 스케줄러)와 결합해 반복 업무를 자동화할 수 있습니다.
-- **비전공자용 자연어 Git 운영**: 복잡한 Git 명령어를 외우지 않고 한국어로 팀 스킬을 동기화하고 PR을 올립니다.
+- **표준 설정 파일 네이티브 지원**: [AGENTS.md](https://agents.md) 오픈 표준(팀 규칙), `.qoder/rules/design.md`(디자인 기준), [SKILL.md](https://agentskills.io) 오픈 표준(`.qoder/skills/<스킬명>/SKILL.md`)을 자동으로 인식합니다([08장 설정 파일 가이드](08-Qoder-설정-파일-최적화-AGENTS-RULES-SKILL)).
+- **사내망·정기 자동화 연결**: 외부 SaaS가 막힌 사내 IP/VPN 환경에서도 내 PC 스케줄러(`launchd` / Windows 작업 스케줄러)와 결합해 반복 업무를 자동화할 수 있습니다([10장 사내망 자동화](10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화)).
+- **비전공자용 자연어 Git 운영**: 복잡한 Git 명령어를 외우지 않고 한국어로 팀 스킬을 동기화하고 PR을 올립니다([10장 Git 팀 공유](10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화)).
 
 ---
 
@@ -126,7 +127,9 @@ flowchart TD
 
 ## 7. 다음 단계
 어느 트랙을 쓰든 시작 전 반드시 알아야 할 **웹 보안 수칙과 로컬(Qoder) 실행 보안 수칙**을 먼저 확인합니다.
-- 다음 장: [02장. 안전한 AI 활용과 보안 수칙](02-안전한-AI-활용과-보안-수칙)
+- **공통 필수**: [02장. 안전한 AI 활용과 보안 수칙](02-안전한-AI-활용과-보안-수칙) · [L0. API 인증 및 키 발급 가이드](L0-API-인증-및-키-발급-가이드)
+- **Track A (웹 AI 3종)**: [03장. 웹 AI 초기 세팅](03-웹AI-초기-세팅과-플랜-보안) · [A1. 구글 트렌드 RSS 실습](A1-실습-Sheets웹AI-구글트렌드-RSS)
+- **Track B (로컬 Qoder)**: [07장. Qoder 초기 세팅](07-Qoder-초기-세팅과-로컬-파일-실무) · [B1. 구글 트렌드 RSS 스킬 실습](B1-실습-Qoder-구글트렌드-RSS)
 
 <!-- WIKI_ONLY_START -->
 ---

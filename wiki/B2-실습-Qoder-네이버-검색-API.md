@@ -90,6 +90,10 @@
 1. **키워드 목록 CSV 입력**: `input/keywords.csv`에 10개 키워드를 적어두고 한 번에 전체 노출 순위표를 뽑아보세요(반복 간 `time.sleep(0.5)` 필수!).
 2. **전일 대비 순위 변동 기록**: 어제 `output/` 파일과 오늘 결과를 비교해 순위가 3계단 이상 하락한 키워드만 표시하게 확장해 보세요.
 
+### 🔗 관련 문서
+- **같은 API를 Sheets + 웹 AI로 실습하기**: [Lab A2. 네이버 검색 API (Track A)](A2-실습-Sheets웹AI-네이버-검색-API)
+- **함께 보면 좋은 가이드**: [L0. NAVER API HUB 키 발급](L0-API-인증-및-키-발급-가이드#naver-apihub) · [08장. Qoder 설정 파일](08-Qoder-설정-파일-최적화-AGENTS-RULES-SKILL) · [02장. 보안 수칙](02-안전한-AI-활용과-보안-수칙)
+
 <!-- WIKI_ONLY_START -->
 ---
 

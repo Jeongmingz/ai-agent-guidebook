@@ -18,11 +18,11 @@ export default withMermaid({
 
     nav: [
       { text: '홈', link: '/' },
-      { text: '공통 필수 (1~2)', link: '/guide/01-트랙-선택-웹AI-vs-로컬Qoder' },
-      { text: 'Track A · 웹 AI (3~6)', link: '/guide/03-웹AI-초기-세팅과-플랜-보안' },
-      { text: 'Track B · 로컬 Qoder (7~11)', link: '/guide/07-Qoder-초기-세팅과-로컬-파일-실무' },
+      { text: '공통 (1~2)', link: '/guide/01-트랙-선택-웹AI-vs-로컬Qoder' },
+      { text: 'Track A (3~6)', link: '/guide/03-웹AI-초기-세팅과-플랜-보안' },
+      { text: 'Track B (7~11)', link: '/guide/07-Qoder-초기-세팅과-로컬-파일-실무' },
       {
-        text: '실전 API 실습',
+        text: 'API 실습',
         items: [
           { text: '🔑 L0 · API 인증 & 키 발급 (공통)', link: '/guide/L0-API-인증-및-키-발급-가이드' },
           { text: '🧪 Track A 실습 (Sheets + 웹 AI · A1~A5)', link: '/guide/A1-실습-Sheets웹AI-구글트렌드-RSS' },
@@ -30,7 +30,7 @@ export default withMermaid({
         ]
       },
       {
-        text: '부록 · 자료실',
+        text: '부록',
         items: [
           { text: '📋 12장 · 복붙 템플릿 & 프롬프트', link: '/guide/12-트랙별-복붙-템플릿과-프롬프트-모음' },
           { text: '🔗 13장 · 공식 링크 & 참고 자료', link: '/guide/13-공식-링크-및-참고-자료-모음' },
@@ -44,15 +44,16 @@ export default withMermaid({
 
     sidebar: [
       {
-        text: '🧭 공통 필수 (01~02장)',
+        text: '🧭 공통 필수 (01~02장 · L0)',
         collapsed: false,
         items: [
           { text: '01. 웹 AI vs 로컬 Qoder 트랙 선택', link: '/guide/01-트랙-선택-웹AI-vs-로컬Qoder' },
-          { text: '02. 안전한 AI 활용과 보안 수칙', link: '/guide/02-안전한-AI-활용과-보안-수칙' }
+          { text: '02. 안전한 AI 활용과 보안 수칙', link: '/guide/02-안전한-AI-활용과-보안-수칙' },
+          { text: '🔑 L0. API 인증·키 발급 가이드', link: '/guide/L0-API-인증-및-키-발급-가이드' }
         ]
       },
       {
-        text: '🌐 Track A · 웹 AI (ChatGPT·Gemini·Claude)',
+        text: '🌐 Track A · 웹 AI (03~06장)',
         collapsed: false,
         items: [
           { text: '03. 웹 AI 3종 초기 세팅과 플랜·보안', link: '/guide/03-웹AI-초기-세팅과-플랜-보안' },
@@ -62,7 +63,18 @@ export default withMermaid({
         ]
       },
       {
-        text: '🖥️ Track B · 로컬 에이전트 (Qoder)',
+        text: '🧪 Track A 실습 · Sheets+웹 AI (A1~A5)',
+        collapsed: false,
+        items: [
+          { text: 'A1. [기초] 구글 트렌드 RSS', link: '/guide/A1-실습-Sheets웹AI-구글트렌드-RSS' },
+          { text: 'A2. [초중급] 네이버 검색 API', link: '/guide/A2-실습-Sheets웹AI-네이버-검색-API' },
+          { text: 'A3. [초중급] 네이버 데이터랩', link: '/guide/A3-실습-Sheets웹AI-네이버-데이터랩' },
+          { text: 'A4. [심화] 구글 서치콘솔 SEO', link: '/guide/A4-실습-Sheets웹AI-구글-서치콘솔' },
+          { text: 'A5. [심화] 네이버 검색광고', link: '/guide/A5-실습-Sheets웹AI-네이버-검색광고' }
+        ]
+      },
+      {
+        text: '🖥️ Track B · 로컬 Qoder (07~11장)',
         collapsed: false,
         items: [
           { text: '07. Qoder 초기 세팅과 로컬 파일 실무', link: '/guide/07-Qoder-초기-세팅과-로컬-파일-실무' },
@@ -73,19 +85,7 @@ export default withMermaid({
         ]
       },
       {
-        text: '🧪 실전 API 실습 · Sheets+웹 AI (A1~A5)',
-        collapsed: false,
-        items: [
-          { text: '🔑 L0. API 인증·키 발급 가이드', link: '/guide/L0-API-인증-및-키-발급-가이드' },
-          { text: 'A1. [기초] 구글 트렌드 RSS', link: '/guide/A1-실습-Sheets웹AI-구글트렌드-RSS' },
-          { text: 'A2. [초중급] 네이버 검색 API', link: '/guide/A2-실습-Sheets웹AI-네이버-검색-API' },
-          { text: 'A3. [초중급] 네이버 데이터랩', link: '/guide/A3-실습-Sheets웹AI-네이버-데이터랩' },
-          { text: 'A4. [심화] 구글 서치콘솔 SEO', link: '/guide/A4-실습-Sheets웹AI-구글-서치콘솔' },
-          { text: 'A5. [심화] 네이버 검색광고', link: '/guide/A5-실습-Sheets웹AI-네이버-검색광고' }
-        ]
-      },
-      {
-        text: '🛠️ 실전 API 실습 · 로컬 Qoder (B1~B5)',
+        text: '🛠️ Track B 실습 · 로컬 Qoder (B1~B5)',
         collapsed: false,
         items: [
           { text: 'B1. [기초] 구글 트렌드 RSS 스킬', link: '/guide/B1-실습-Qoder-구글트렌드-RSS' },

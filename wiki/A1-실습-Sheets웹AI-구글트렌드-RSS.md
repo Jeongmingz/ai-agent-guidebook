@@ -105,6 +105,10 @@ Google Sheets Apps Script 코드를 작성해줘. (함수명은 반드시 fetchG
 1. **매일 아침 자동 실행 붙이기**: Apps Script 좌측 시계 아이콘(**트리거**)에서 `fetchGoogleTrendsKR`을 **매일 오전 8시~9시** 자동 실행으로 등록해 보세요.
 2. **글로벌 트렌드 비교**: `GEO`를 `'US'` 또는 `'JP'`로 바꾼 시트를 하나 더 만들어 한국 vs 해외 동시 급상승 키워드를 웹 AI에 비교시켜 보세요.
 
+### 🔗 관련 문서
+- **같은 API를 로컬 스킬로 자동화하기**: [Lab B1. 구글 트렌드 RSS 스킬 (Track B · Qoder)](B1-실습-Qoder-구글트렌드-RSS)
+- **함께 보면 좋은 가이드**: [04장. 웹 AI 맞춤화 (Projects·Gems·GPTs)](04-웹AI-맞춤화-지침-Projects-Gems-GPTs) · [05장. 웹 AI 4대 실무](05-웹AI-4대-실무-문서-메일-엑셀-리서치) · [02장. 보안 수칙](02-안전한-AI-활용과-보안-수칙)
+
 <!-- WIKI_ONLY_START -->
 ---
 
