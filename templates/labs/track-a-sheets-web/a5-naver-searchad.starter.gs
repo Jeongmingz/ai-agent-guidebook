@@ -17,7 +17,7 @@ function fetchNaverSearchAdKeywords() {
   const apiKey = props.getProperty('NAVER_SEARCHAD_API_KEY');
   const secretKey = props.getProperty('NAVER_SEARCHAD_SECRET_KEY');
   if (!customerId || !apiKey || !secretKey) {
-    throw new Error('스크립트 속성에 검색광고 API 키 3종을 먼저 등록하세요.');
+    throw new Error('스크립트 속성에 검색광고 API 키 2개와 CUSTOMER_ID를 먼저 등록하세요.');
   }
 
   // TODO 1: 조사할 시드 키워드(쉼표로 최대 5개, 공백 없이)를 수정하세요.

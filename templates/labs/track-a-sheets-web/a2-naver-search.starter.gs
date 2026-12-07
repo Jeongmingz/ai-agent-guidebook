@@ -1,5 +1,6 @@
 /**
- * [Lab A2 스타터] NCP NAVER API HUB 네이버 검색 API (뉴스/블로그/쇼핑) -> Google Sheets 수집
+ * [Lab A2 스타터] NCP NAVER API HUB 네이버 검색 API (뉴스/블로그/웹문서) -> Google Sheets 수집
+ * - 주의: 쇼핑 검색 API는 2026-07-31 종료 및 NAVER API HUB 이관 제외됨.
  * - 사전 준비: 프로젝트 설정 > 스크립트 속성에 NCP_API_KEY_ID, NCP_API_KEY 등록 (코드에 키 직접 입력 금지!)
  * - 검증 범위: 정적 JS 문법 검사 통과 / 실제 API 호출은 본인 NCP 키 등록 후 Apps Script에서 확인
  */
@@ -12,9 +13,9 @@ function fetchNaverSearchRank() {
     throw new Error('스크립트 속성에 NCP_API_KEY_ID, NCP_API_KEY를 먼저 등록하세요.');
   }
 
-  // TODO 1: 모니터링할 키워드, 검색 영역(news / blog / shop), 우리 브랜드명을 수정하세요.
+  // TODO 1: 모니터링할 키워드, 검색 영역(news / blog / webkr), 우리 브랜드명을 수정하세요.
   const KEYWORD = 'AI 에이전트';
-  const CATEGORY = 'news'; // news | blog | shop
+  const CATEGORY = 'news'; // news | blog | webkr (쇼핑 검색은 2026-07-31 종료)
   const MY_BRAND = '우리회사명';
 
   // TODO 2: NCP NAVER API HUB 콘솔 가이드의 실제 검색 API 엔드포인트를 확인해 맞추세요.

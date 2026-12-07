@@ -2,7 +2,7 @@
 """
 [Lab B5 참고 정답 · 심화] 네이버 검색광고 API(/keywordstool) 월간 검색량 조회기
 - 검증 범위: 모의 응답(--mock) + HMAC-SHA256 서명 알고리즘(--self-test) 단위 검증 완료
-  (실제 API 호출은 본인 광고주 키 3종을 .env에 입력 후 확인 필요)
+  (실제 API 호출은 본인 광고계정의 키 2개 + 고객번호를 .env에 입력 후 확인 필요)
 """
 
 from __future__ import annotations
@@ -65,7 +65,7 @@ def fetch_keywords(keywords: str, use_mock: bool) -> list[dict]:
     api_key = os.getenv("NAVER_SEARCHAD_API_KEY", "")
     secret_key = os.getenv("NAVER_SEARCHAD_SECRET_KEY", "")
     if not customer_id or not api_key or not secret_key:
-        raise RuntimeError(".env에 검색광고 API 키 3종이 없습니다. 테스트는 --mock으로 실행하세요.")
+        raise RuntimeError(".env에 검색광고 API 키 2개와 CUSTOMER_ID가 없습니다. 테스트는 --mock으로 실행하세요.")
 
     uri = "/keywordstool"
     timestamp = str(int(time.time() * 1000))

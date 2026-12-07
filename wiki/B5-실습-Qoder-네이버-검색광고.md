@@ -17,13 +17,13 @@
 
 > **실습 정보 한눈에 보기 (⚠️ 심화 · 광고주 계정 + HMAC-SHA256 서명)**
 > - **난이도**: ★★★★★ (심화 — 3종 키 인증과 `HMAC-SHA256` 서명 알고리즘이 필요합니다)
-> - **필수 준비물**: Qoder + **네이버 검색광고 광고주 계정(책임자 권한)** 키 3종 *(계정이 없어도 `--mock --self-test`로 서명 알고리즘과 출력 구조를 검증해 볼 수 있습니다)*
+> - **필수 준비물**: Qoder + **네이버 검색광고 광고주 계정(책임자 권한)** 키 2개(액세스라이선스·비밀키) + 광고계정 번호(`CUSTOMER_ID`) *(계정이 없어도 `--mock --self-test`로 서명 알고리즘과 출력 구조를 검증해 볼 수 있습니다)*
 > - **검증 수준 (투명 고지)**: 참고 정답 스크립트는 **모의 응답(`--mock`) + HMAC-SHA256 서명 알고리즘 단위 검증**(`--self-test`)을 완료했습니다. 실제 API 호출은 본인 광고주 키를 `.env`에 입력한 뒤 확인하세요.
 
 > 마지막 확인일: 2026-12-07 | 대상: Qoder · 네이버 검색광고 API (`/keywordstool`) · Python 3
 
 > [!CAUTION]
-> **🔒 키 3종 보안 절대 수칙**: `NAVER_SEARCHAD_SECRET_KEY`가 노출되면 광고 계정 API 권한이 탈취될 수 있습니다. 반드시 `.gitignore`로 차단된 `.env`에만 저장하고, **서명 계산 함수 내부에서만 사용하며 절대 로그나 HTTP 헤더에 원문을 출력하지 마세요.**
+> **🔒 인증 정보(키 2개 + 고객번호) 보안 절대 수칙**: `NAVER_SEARCHAD_SECRET_KEY`가 노출되면 광고 계정 API 권한이 탈취될 수 있습니다. 반드시 `.gitignore`로 차단된 `.env`에만 저장하고, **서명 계산 함수 내부에서만 사용하며 절대 로그나 HTTP 헤더에 원문을 출력하지 마세요.**
 
 ---
 
@@ -33,10 +33,10 @@
 
 ---
 
-## 🔑 Step 1. 인증·키 3종 발급 체크
-[L0. 공통 인증 가이드 — 5. 네이버 검색광고 API](L0-API-인증-및-키-발급-가이드#naver-searchad)의 SVG 안내(①②③)를 따라 키 3종을 `.env`에 저장하세요.
+## 🔑 Step 1. 키 2개 발급 + 광고계정 번호 확인
+[L0. 공통 인증 가이드 — 5. 네이버 검색광고 API](L0-API-인증-및-키-발급-가이드#naver-searchad)의 SVG 안내(①②③)를 따라 `광고주센터 → 검색광고 → 도구 → SA API 사용 관리`에서 발급받은 키 2개와 광고계정 번호를 `.env`에 저장하세요. ([광고주센터 도움말](https://ads.naver.com/help/faq/1669))
 
-- [ ] `.env`에 `NAVER_SEARCHAD_CUSTOMER_ID`, `NAVER_SEARCHAD_API_KEY`, `NAVER_SEARCHAD_SECRET_KEY` 3종을 등록했다.
+- [ ] `.env`에 `NAVER_SEARCHAD_CUSTOMER_ID`(광고계정 번호), `NAVER_SEARCHAD_API_KEY`(액세스라이선스), `NAVER_SEARCHAD_SECRET_KEY`(비밀키)를 등록했다.
 - [ ] `.gitignore`에 `.env`가 포함되어 있고 Git 상태(`git status`)에 `.env`가 뜨지 않는다.
 
 ---

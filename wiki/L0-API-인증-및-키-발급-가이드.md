@@ -38,14 +38,15 @@
 | 번호 | 데이터 소스 | 난이도 | 필수 사전 준비물 | 한도 · 요금 · 성격 (확인일: 2026-12-07) | 해당 실습 |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | **1** | **구글 트렌드 급상승 RSS** | ★☆☆☆☆ (기초) | **없음** (키 불필요) | **비공식 공개 RSS 피드** (무료, 단 구글이 예고 없이 주소·형식 변경 가능) | [A1](A1-실습-Sheets웹AI-구글트렌드-RSS) · [B1](B1-실습-Qoder-구글트렌드-RSS) |
-| **2** | **네이버 검색 API** (뉴스·블로그·쇼핑) | ★★☆☆☆ (초중급) | NCP 계정 | 무료 제공 한도(일 25,000회 / 월 775,000회 안내 기준) 및 초과 시 종량제 — 신청 전 [공식 페이지](https://www.ncloud.com/product/applicationService/naverApiHub) 확인 필수 | [A2](A2-실습-Sheets웹AI-네이버-검색-API) · [B2](B2-실습-Qoder-네이버-검색-API) |
-| **3** | **네이버 데이터랩 API** (검색어 트렌드) | ★★☆☆☆ (초중급) | NCP 계정 (2번과 동일 키 공유) | 월 무료 제공 한도(50,000건 안내 기준) 및 초과 시 종량제 — 신청 전 [공식 페이지](https://www.ncloud.com/product/applicationService/naverApiHub) 확인 필수 | [A3](A3-실습-Sheets웹AI-네이버-데이터랩) · [B3](B3-실습-Qoder-네이버-데이터랩) |
+| **2** | **네이버 검색 API** (뉴스·블로그·웹문서) | ★★☆☆☆ (초중급) | NCP 계정 | **현재 한시적 무료** · 검색 카테고리 합산 **월 최대 775,000건** (한도 도달 시 호출 차단) · 유료 전환 여부는 [NCP 공식 FAQ](https://guide.ncloud-docs.com/docs/apihub-overview) 확인 | [A2](A2-실습-Sheets웹AI-네이버-검색-API) · [B2](B2-실습-Qoder-네이버-검색-API) |
+| **3** | **네이버 데이터랩 API** (검색어 트렌드·쇼핑 인사이트) | ★★☆☆☆ (초중급) | NCP 계정 (2번과 동일 키 공유) | **현재 한시적 무료** · 검색어 트렌드 / 쇼핑 인사이트 **각 월 최대 50,000건** (한도 도달 시 호출 차단) · [NCP 공식 FAQ](https://guide.ncloud-docs.com/docs/apihub-overview) 확인 | [A3](A3-실습-Sheets웹AI-네이버-데이터랩) · [B3](B3-실습-Qoder-네이버-데이터랩) |
 | **4** | **Google Search Console API** | ★★★★☆ (심화) | **자사 도메인 소유권** + Google Cloud 계정 | 무료(조회 API 할당량 내) · 자사 소유 사이트 SEO 순위 전용 | [A4](A4-실습-Sheets웹AI-구글-서치콘솔) · [B4](B4-실습-Qoder-구글-서치콘솔) |
-| **5** | **네이버 검색광고 API** | ★★★★★ (심화) | **네이버 검색광고 광고주 계정** (책임자 권한) | 무료 · HMAC-SHA256 서명 필수 · 월간 PC/모바일 실제 검색량 조회 | [A5](A5-실습-Sheets웹AI-네이버-검색광고) · [B5](B5-실습-Qoder-네이버-검색광고) |
+| **5** | **네이버 검색광고 API** | ★★★★★ (심화) | **네이버 검색광고 광고주 계정** (책임자 권한) | 무료 · 키 2개(액세스라이선스·비밀키) + 광고계정 번호(`CUSTOMER_ID`) · HMAC-SHA256 서명 필수 | [A5](A5-실습-Sheets웹AI-네이버-검색광고) · [B5](B5-실습-Qoder-네이버-검색광고) |
 
 > [!NOTE]
 > **제외된 API 안내 (확인일: 2026-12-07)**:
 > - **Google Custom Search JSON API**: 신규 고객 가입이 영구 중단되었으며 2027년 1월 1일 완전 종료 예정이라 실습에서 제외했습니다. ([Google 공식 문서](https://developers.google.com/custom-search/v1/overview))
+> - **네이버 쇼핑 검색 API**: 2026년 7월 31일 종료되었으며 NAVER API HUB 이관 대상에서도 제외되었습니다. ([네이버 공식 이관 공지](https://developers.naver.com/notice/article/32530)) *(쇼핑 분야 트렌드 분석은 별도 제공되는 **Data Lab 쇼핑 인사이트**를 사용하세요.)*
 > - **네이버 실시간 급상승 검색어(실검)**: 서비스가 공식 종료되어 API가 존재하지 않습니다.
 
 ---
@@ -70,9 +71,10 @@
 ## 3. NCP NAVER API HUB 키 발급 (네이버 검색 · 데이터랩 공용) {#naver-apihub}
 
 > [!IMPORTANT]
-> **신규 발급 경로 변경 (확인일: 2026-12-07)**: 네이버 검색 API와 데이터랩 API는 기존 네이버 개발자센터 신규 키 발급이 종료되고 **네이버 클라우드 플랫폼(NCP) NAVER API HUB**로 이관되었습니다.
-> - **공식 안내 및 최신 요금·한도 확인**: [NCP NAVER API HUB 공식 페이지](https://www.ncloud.com/product/applicationService/naverApiHub)
-> - **이용약관·과금 주의**: 무료 제공 구간을 초과하면 종량제 요금이 발생할 수 있으므로 NCP 콘솔에서 **월 예산/사용량 알림**을 꼭 설정하세요. 또한 수집한 네이버 검색·트렌드 데이터의 무단 재판매·재배포는 약관 위반입니다.
+> **신규 발급 경로 및 요금·한도 정책 (확인일: 2026-12-07)**:
+> - 네이버 검색 API(뉴스·블로그·웹문서 등)와 데이터랩 API는 **네이버 클라우드 플랫폼(NCP) NAVER API HUB**로 이관되었으며, **쇼핑 검색 API는 2026년 7월 31일 종료 및 이관 제외**되었습니다. ([네이버 공식 이관 공지](https://developers.naver.com/notice/article/32530))
+> - **요금 및 월 호출 한도**: 현재 **한시적 무료**로 제공되며, 검색은 카테고리 합산 **월 최대 775,000건**, 데이터랩은 검색어 트렌드·쇼핑 인사이트 **각 월 최대 50,000건**입니다. 월 한도에 도달하면 추가 호출이 **차단**됩니다. 향후 유료 전환 여부와 세부 정책은 [NCP 공식 한도·요금 FAQ](https://guide.ncloud-docs.com/docs/apihub-overview) 및 [NAVER API HUB 공식 페이지](https://www.ncloud.com/product/applicationService/naverApiHub)에서 확인하세요.
+> - **이용약관 주의**: 수집한 네이버 검색·트렌드 데이터의 무단 재판매·재배포는 약관 위반입니다.
 
 ### Step 1. 공개 포털에서 이용 신청 시작
 1. [NCP NAVER API HUB](https://www.ncloud.com/product/applicationService/naverApiHub)에 접속해 **신청하기** 또는 우측 상단 **콘솔**을 클릭해 로그인합니다.
@@ -85,7 +87,7 @@
 ![NCP NAVER API HUB 로그인 콘솔 키 발급 가이드 (확인일: 2026-12-07)](assets/labs/auth-naver-apihub-console.svg)
 
 1. **① 좌측 메뉴**: `All Services` → `Application Services` → **`NAVER API HUB`** 선택
-2. **② Application 등록**: **`+ Application 등록`** 클릭 후 사용할 API에서 `NAVER 검색 API`와 **`Data Lab (검색어 트렌드)`** 체크
+2. **② Application 등록**: **`+ Application 등록`** 클릭 후 사용할 API에서 `NAVER 검색 API`(뉴스·블로그·웹문서 등, 쇼핑 검색 제외)와 `Data Lab`(검색어 트렌드 · 쇼핑 인사이트) 체크
 3. **③ 인증 키 2종 복사**: 생성된 앱의 **인증 정보**에서 아래 두 값을 복사해 `.env`(또는 Apps Script 속성)에 저장합니다.
    - `NCP_API_KEY_ID` → HTTP 헤더 `X-NCP-APIGW-API-KEY-ID`
    - `NCP_API_KEY` → HTTP 헤더 `X-NCP-APIGW-API-KEY`
@@ -119,25 +121,25 @@
 
 ---
 
-## 5. 네이버 검색광고 API 키 3종 발급 (광고주 계정 필수) {#naver-searchad}
+## 5. 네이버 검색광고 API 키 2개 발급 + 광고계정 번호 확인 (광고주 계정 필수) {#naver-searchad}
 
 > [!WARNING]
 > **심화 사전 조건 (★★★★★)**: **네이버 검색광고 광고주 계정**(책임자 권한)이 필요합니다. 또한 모든 요청에 **HMAC-SHA256 서명**(`X-Signature`)을 생성해 넣어야 합니다.
-> - **공식 접속 주소**: [네이버 검색광고](https://searchad.naver.com) · [공식 API 문서](https://naver.github.io/searchad-apidoc/)
+> - **공식 접속 주소**: [네이버 검색광고](https://searchad.naver.com) · [광고주센터 SA API 도움말](https://ads.naver.com/help/faq/1669) · [공식 API 문서](https://naver.github.io/searchad-apidoc/)
 
 ### Step 1. 공식 API 문서 구조 확인
 [네이버 검색광고 API 공식 문서](https://naver.github.io/searchad-apidoc/)에서 기본 Service URL(`https://api.searchad.naver.com`)과 키워드 도구 엔드포인트(`/keywordstool`)를 확인할 수 있습니다.
 
 ![네이버 검색광고 공식 API 문서 포털 화면 (캡처일: 2026-12-07)](assets/labs/portal-naver-searchad-apidoc.png)
 
-### Step 2. 로그인 후 `[도구] → [API 사용 관리]`에서 키 3종 발급
-아래 ① → ② → ③ 순서로 3가지 값을 발급받아 `.env`에만 저장합니다.
+### Step 2. 로그인 후 `광고주센터 → 검색광고 → 도구 → SA API 사용 관리`에서 키 2개 발급 + 고객번호 확인
+아래 ① → ② → ③ 순서로 **발급되는 키 2개**(액세스라이선스 · 비밀키)와 화면에 표시되는 **광고계정 번호**(`CUSTOMER_ID`)를 확인해 `.env`에만 저장합니다.
 
-![네이버 검색광고 API 사용 관리 3종 키 발급 가이드 (확인일: 2026-12-07)](assets/labs/auth-naver-searchad-api.svg)
+![네이버 검색광고 SA API 사용 관리 키 2개 발급 및 광고계정 번호 확인 가이드 (확인일: 2026-12-07)](assets/labs/auth-naver-searchad-api.svg)
 
-1. `NAVER_SEARCHAD_CUSTOMER_ID` → HTTP 헤더 `X-Customer`
-2. `NAVER_SEARCHAD_API_KEY` → HTTP 헤더 `X-API-KEY`
-3. `NAVER_SEARCHAD_SECRET_KEY` → `X-Signature` (HMAC-SHA256 + Base64) 서명 생성 전용 (헤더에 원문을 직접 넣지 않음!)
+1. `NAVER_SEARCHAD_CUSTOMER_ID` → 화면에 표시되는 **광고계정 번호** (HTTP 헤더 `X-Customer`)
+2. `NAVER_SEARCHAD_API_KEY` → 발급받은 **액세스라이선스** (HTTP 헤더 `X-API-KEY`)
+3. `NAVER_SEARCHAD_SECRET_KEY` → 발급받은 **비밀키** (`X-Signature` HMAC-SHA256 서명 생성 전용 — 헤더에 원문을 직접 넣지 않음!)
 
 ---
 

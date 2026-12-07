@@ -41,11 +41,11 @@
   <rect x="280" y="124" width="788" height="128" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
   <text x="302" y="154" class="t" font-size="14.5" font-weight="700" fill="#0F172A">사용할 API 선택 (체크박스)</text>
   <rect x="302" y="170" width="350" height="62" rx="8" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5"/>
-  <text x="320" y="196" class="t" font-size="14" font-weight="700" fill="#15803D">☑ NAVER 검색 API (뉴스 · 블로그 · 쇼핑)</text>
-  <text x="320" y="218" class="t" font-size="12" fill="#475569">Lab A2 / B2 실습용 (일·월 무료 한도 공식 페이지 확인)</text>
+  <text x="320" y="196" class="t" font-size="14" font-weight="700" fill="#15803D">☑ NAVER 검색 API (뉴스 · 블로그 · 웹문서)</text>
+  <text x="320" y="218" class="t" font-size="12" fill="#475569">Lab A2 / B2 (쇼핑 검색은 2026.7.31 종료·제외)</text>
   <rect x="676" y="170" width="368" height="62" rx="8" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5"/>
   <text x="694" y="196" class="t" font-size="14" font-weight="700" fill="#15803D">☑ Data Lab (검색어 트렌드 · 쇼핑 인사이트)</text>
-  <text x="694" y="218" class="t" font-size="12" fill="#475569">Lab A3 / B3 실습용 (종량제 초과 과금 알림 설정 권장)</text>
+  <text x="694" y="218" class="t" font-size="12" fill="#475569">Lab A3 / B3 (한시적 무료 · 월 한도 도달 시 호출 차단)</text>
 
   <!-- Step 3 Box: Credentials -->
   <rect x="280" y="272" width="788" height="178" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>

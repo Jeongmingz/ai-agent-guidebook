@@ -76,7 +76,7 @@
 | :--- | :--- | :--- |
 | **`HTTP 400`** | `keywordGroups`가 5개 초과하거나 날짜 형식 오류 | 그룹을 5개 이하로 조정하고 `YYYY-MM-DD` 형식 확인 |
 | **`HTTP 401` / `403`** | Data Lab API 미신청 또는 헤더 오타 | NCP 콘솔 Application에서 **Data Lab** 체크 확인 |
-| **`HTTP 429`** | 월간 무료 한도(50,000건 안내 기준) 초과 | 호출 빈도 조절 및 NCP 과금 알림 설정 확인 |
+| **`HTTP 429`** | 월간 한도(검색어 트렌드 · 쇼핑 인사이트 각 월 최대 50,000건, 한도 도달 시 호출 차단) 초과 | 호출 빈도 조절 및 [NCP 공식 FAQ](https://guide.ncloud-docs.com/docs/apihub-overview)·콘솔 사용량 확인 |
 | **`Timeout` / `407 Proxy`** | 사내망 프록시·방화벽 차단 | IT팀에 `naverapihub.apigw.ntruss.com` 허용 문의 ([10장](10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화)) |
 
 ---

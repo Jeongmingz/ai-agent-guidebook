@@ -17,13 +17,13 @@
 
 > **실습 정보 한눈에 보기 (⚠️ 심화 · 광고 계정 + HMAC 서명)**
 > - **난이도**: ★★★★★ (심화 — 네이버 검색광고 API는 `HMAC-SHA256` 서명 생성이 필요해 난이도가 가장 높습니다)
-> - **필수 준비물**: **네이버 검색광고 광고주 계정(책임자 권한)** + API 키 3종
+> - **필수 준비물**: **네이버 검색광고 광고주 계정(책임자 권한)** + 키 2개(액세스라이선스·비밀키) + 광고계정 번호(`CUSTOMER_ID`)
 > - **비개발자 추천 경로**: HMAC 서명이 어렵다면 **경로 1**(노코드: 검색광고 키워드 도구 엑셀 다운로드)으로 데이터를 내려받아 웹 AI에 바로 분석시키고, 자동화가 필요할 때 **경로 2**(Apps Script HMAC 연동)에 도전하세요!
 
 > 마지막 확인일: 2026-12-07 | 대상: 네이버 검색광고 API (`/keywordstool`) · Google Sheets · 웹 AI 3종
 
 > [!CAUTION]
-> **🔒 키 3종 보안 필수 수칙**: `NAVER_SEARCHAD_CUSTOMER_ID`, `NAVER_SEARCHAD_API_KEY`, `NAVER_SEARCHAD_SECRET_KEY`는 절대 코드나 시트 셀에 적지 말고 Apps Script **스크립트 속성**에만 저장하세요. 특히 `SECRET_KEY`는 서명 계산에만 사용합니다.
+> **🔒 인증 정보(키 2개 + 고객번호) 보안 필수 수칙**: `NAVER_SEARCHAD_CUSTOMER_ID`, `NAVER_SEARCHAD_API_KEY`, `NAVER_SEARCHAD_SECRET_KEY`는 절대 코드나 시트 셀에 적지 말고 Apps Script **스크립트 속성**에만 저장하세요. 특히 `SECRET_KEY`는 서명 계산에만 사용합니다.
 
 ---
 
@@ -34,10 +34,10 @@
 ---
 
 ## 🔑 Step 1. 인증·키 발급 체크
-[L0. 공통 인증 가이드 — 5. 네이버 검색광고 API](L0-API-인증-및-키-발급-가이드#naver-searchad)에서 3종 키 발급 절차를 확인하세요.
+[L0. 공통 인증 가이드 — 5. 네이버 검색광고 API](L0-API-인증-및-키-발급-가이드#naver-searchad)에서 키 2개 발급 및 광고계정 번호 확인 절차를 확인하세요. ([광고주센터 도움말](https://ads.naver.com/help/faq/1669))
 
-- [ ] [네이버 검색광고](https://searchad.naver.com) 로그인 후 `[도구] → [API 사용 관리]`에서 키 3종을 발급받았다.
-- [ ] Apps Script 스크립트 속성에 키 3종을 등록했다.
+- [ ] [네이버 검색광고](https://searchad.naver.com) 로그인 후 `광고주센터 → 검색광고 → 도구 → SA API 사용 관리`에서 액세스라이선스·비밀키 2개를 발급받고, 화면의 광고계정 번호(`CUSTOMER_ID`)를 확인했다.
+- [ ] Apps Script 스크립트 속성에 3개 값(`CUSTOMER_ID`, `API_KEY`, `SECRET_KEY`)을 등록했다.
 
 ---
 

@@ -22,13 +22,16 @@
 
 > 마지막 확인일: 2026-12-07 | 대상: Qoder · NCP NAVER API HUB 검색 API · Python 3
 
+> [!NOTE]
+> **쇼핑 검색 API 종료 안내**: 네이버 쇼핑 검색 API는 2026년 7월 31일 종료되었으며 NAVER API HUB 이관 대상에서도 제외되었습니다([네이버 공식 이관 공지](https://developers.naver.com/notice/article/32530)). 본 실습은 **뉴스 · 블로그 · 웹문서** 검색을 대상으로 합니다.
+
 > [!CAUTION]
 > **🔒 키 보안 필수 수칙**: `.env` 파일은 절대 Git에 커밋하지 마세요! 시작 전 `templates/labs/.gitignore`를 작업 폴더 루트에 복사하고, 팀 저장소에는 GitHub **Secret Scanning & Push Protection**을 켜두세요.
 
 ---
 
 ## 🎯 오늘의 미션 & 완성 모습
-1. `.env`의 NCP 키를 안전하게 읽어 **네이버 뉴스 · 블로그 · 쇼핑 상위 20위**를 조회하는 Qoder 스킬을 직접 만듭니다.
+1. `.env`의 NCP 키를 안전하게 읽어 **네이버 뉴스 · 블로그 · 웹문서 상위 20위**를 조회하는 Qoder 스킬을 직접 만듭니다.
 2. 지정 키워드에서 **우리 브랜드가 몇 위에 노출되는지** 자동 판정해 `output/YYYYMMDD_naver_search_rank.md`를 생성합니다.
 
 ---
@@ -38,7 +41,7 @@
 
 - [ ] `templates/labs/.gitignore`와 `.env.example`을 작업 폴더에 복사했다.
 - [ ] `.env.example`을 `.env`로 복사해 `NCP_API_KEY_ID`, `NCP_API_KEY`를 입력했다.
-- [ ] NCP 콘솔에서 **무료 한도 초과 시 종량제 과금 알림**을 확인했다.
+- [ ] [NCP 공식 한도·요금 FAQ](https://guide.ncloud-docs.com/docs/apihub-overview)에서 현재 한시적 무료 정책(검색 카테고리 합산 월 최대 775,000건, 한도 도달 시 호출 차단)과 유료 전환 여부를 확인했다.
 
 ---
 
@@ -78,7 +81,7 @@
 | :--- | :--- | :--- |
 | **`HTTP 401` / `403`** | `X-Naver-Client-Id` 구 헤더 사용 또는 NCP 앱에서 검색 API 미체크 | `X-NCP-APIGW-API-KEY-ID` · `X-NCP-APIGW-API-KEY` 헤더와 NCP 콘솔 체크 여부 확인 |
 | **`HTTP 404`** | NCP 콘솔 문서의 검색 API 엔드포인트 경로 불일치 | `.env`의 `NAVER_SEARCH_BASE_URL`을 NCP NAVER API HUB API 가이드 최신 URL로 맞춤 |
-| **`HTTP 429`** | 초당/일일(25,000회 안내 기준) 호출 한도 초과 | 다중 키워드 반복 시 `time.sleep(0.5)` 삽입 및 NCP 사용량 확인 |
+| **`HTTP 429`** | 초당 한도 또는 월간 한도(검색 카테고리 합산 월 775,000건, 한도 도달 시 호출 차단) 초과 | 다중 키워드 반복 시 `time.sleep(0.5)` 삽입 및 [NCP 공식 FAQ](https://guide.ncloud-docs.com/docs/apihub-overview)·콘솔 사용량 확인 |
 | **`Timeout` / `SSL` / `407 Proxy`** | 사내 방화벽·프록시 차단 | 사내 IT팀에 `naverapihub.apigw.ntruss.com` 허용 요청 ([10장 사내망 가이드](10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화)) |
 
 ---

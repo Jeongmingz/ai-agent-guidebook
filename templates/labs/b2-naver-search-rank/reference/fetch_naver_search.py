@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-[Lab B2 참고 정답] NCP NAVER API HUB 네이버 검색 API(뉴스/블로그/쇼핑) 순위 점검기
+[Lab B2 참고 정답] NCP NAVER API HUB 네이버 검색 API(뉴스/블로그/웹문서) 순위 점검기
+- 주의: 네이버 쇼핑 검색 API는 2026-07-31 종료 및 NAVER API HUB 이관 제외됨.
 - 검증 범위: 모의 응답(--mock) + Python 구문 검증 완료 (실제 API 호출은 본인 NCP 키를 .env에 입력 후 확인 필요)
 """
 
@@ -74,7 +75,7 @@ def fetch_search(keyword: str, category: str, display: int, use_mock: bool, bran
 def main() -> int:
     parser = argparse.ArgumentParser(description="네이버 검색 API 노출 순위 점검기")
     parser.add_argument("--keyword", default="AI 에이전트")
-    parser.add_argument("--category", choices=["news", "blog", "shop", "webkr"], default="news")
+    parser.add_argument("--category", choices=["news", "blog", "webkr"], default="news")
     parser.add_argument("--brand", default="우리회사")
     parser.add_argument("--display", type=int, default=20)
     parser.add_argument("--mock", action="store_true", help="실제 API 호출 없이 모의 응답으로 동작 검증")

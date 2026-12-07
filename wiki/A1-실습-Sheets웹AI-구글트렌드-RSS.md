@@ -28,8 +28,11 @@
 ---
 
 ## 🎯 오늘의 미션 & 완성 모습
-1. Google Sheets에 클릭 한 번(또는 매일 아침 트리거)으로 **한국 실시간 급상승 검색어 20개 + 추정 검색량 + 관련 뉴스**가 자동 기록됩니다.
-2. 이 시트 데이터를 웹 AI(Gemini Gem / Claude Project / ChatGPT Project)에 연결해 "**우리 업종과 관련된 이슈만 골라 5줄 아침 브리핑**"을 뽑는 나만의 스킬을 완성합니다.
+1. Google Sheets에 클릭 한 번(또는 매일 아침 트리거)으로 **RSS가 반환한 한국 실시간 급상승 검색어(최대 20건) + 추정 검색량 + 관련 뉴스**가 자동 기록됩니다.
+2. 이 시트 데이터를 웹 AI(Gemini Gem / Claude Project / ChatGPT Project)에 연결해 "우리 업종과 관련된 이슈만 골라 5줄 아침 브리핑"을 뽑는 나만의 스킬을 완성합니다.
+
+> [!IMPORTANT]
+> **시트 덮어쓰기 동작 주의**: `구글트렌드` 탭은 `sheet.clearContents()`를 사용하는 **최신 결과 전용 탭이며, 매 실행 시 기존 내용이 지워지고 최신 표로 교체**됩니다. 수동 메모나 일자별 이력은 별도 탭에 기록하세요.
 
 ---
 
@@ -40,26 +43,34 @@ API 키가 필요 없습니다! [L0. 공통 인증 가이드 — 2. 구글 트�
 
 ---
 
-## 🛠️ Step 2. AI에게 직접 시켜서 만들기 (스스로 해보기)
+## 🛠️ Step 2. 직접 실행하고 AI로 나만의 브리핑 스킬 만들기
 
-### 2-1. Google Sheets 수집 스크립트 만들기
-1. 새 Google Sheets를 열고 상단 메뉴 **확장 프로그램 → Apps Script**를 엽니다.
-2. 바로 정답을 복붙하기 전에, 먼저 **ChatGPT / Claude / Gemini**에 아래 빈칸 프롬프트를 채워 스크립트를 직접 생성시켜 보세요:
-   ```text
-   Google Sheets Apps Script 코드를 작성해줘.
-   - 목적: https://trends.google.com/trending/rss?geo=KR 에서 상위 [20]개 급상승 검색어를 가져와
-     '구글트렌드' 시트에 [수집시각 | 순위 | 키워드 | 추정검색량 | 뉴스제목 | 뉴스URL] 표로 저장.
-   - 주의: IMPORTXML 대신 UrlFetchApp.fetch()와 XmlService.parse()를 사용하고,
-     ht 네임스페이스(https://trends.google.com/trending/rss)에서 approx_traffic과 news_item을 추출해줘.
-   - 오류 처리: HTTP 200이 아니면 원인을 알 수 있게 에러 메시지를 띄워줘.
-   ```
-3. 코드를 Apps Script 편집기에 붙여넣고 **저장 → 실행**(권한 승인 1회)을 누릅니다.
+### 2-1. 첫 실행 고정 경로 (가장 확실한 시작)
+처음 한 번은 아래 순서대로 스타터 코드를 실행해 정상 동작을 확인한 뒤, 원할 때 AI 프롬프트로 직접 커스터마이즈해 보세요.
+
+1. 새 **Google Sheets**를 열고 상단 메뉴 `확장 프로그램 → Apps Script`를 클릭합니다.
+2. [A1 스타터 코드(`a1-google-trends-rss.starter.gs`)](https://github.com/Jeongmingz/ai-agent-guidebook/blob/main/templates/labs/track-a-sheets-web/a1-google-trends-rss.starter.gs)를 열어 전체 복사한 뒤 Apps Script 편집기에 붙여넣고 **저장**(`Cmd/Ctrl + S`)합니다.
+3. 상단 함수 드롭다운에서 `fetchGoogleTrendsKR`을 선택하고 **실행**을 누릅니다.
+4. 최초 1회 **권한 승인** 팝업이 뜨면 본인 구글 계정으로 허용합니다.
+5. 시트로 돌아와 `구글트렌드` 탭에 생성된 표를 복사해 아래 2-2의 웹 AI에 붙여넣습니다.
+
+### (선택) AI에게 직접 스크립트 수정·생성 시키기
+스타터 없이 처음부터 만들거나 기능을 바꾸고 싶다면, **함수명을 `fetchGoogleTrendsKR`로 고정**해 ChatGPT / Claude / Gemini에 요청하세요:
+```text
+Google Sheets Apps Script 코드를 작성해줘. (함수명은 반드시 fetchGoogleTrendsKR로 작성)
+- 목적: https://trends.google.com/trending/rss?geo=KR 에서 RSS가 반환한 급상승 검색어를 최대 [20]건 가져와
+  '구글트렌드' 시트(최신 결과 전용 탭, 매 실행 시 clearContents로 교체)에
+  [수집시각 | 순위 | 키워드 | 추정검색량 | 뉴스제목 | 뉴스URL] 표로 저장.
+- 주의: IMPORTXML 대신 UrlFetchApp.fetch()와 XmlService.parse()를 사용하고,
+  ht 네임스페이스(https://trends.google.com/trending/rss)에서 approx_traffic과 news_item을 추출해줘.
+- 오류 처리: HTTP 200이 아니면 원인을 알 수 있게 에러 메시지를 띄워줘.
+```
 
 <details>
-<summary>💡 막혔을 때만 열기 — 스타터 파일 위치 및 체크 포인트</summary>
+<summary>💡 막혔을 때만 열기 — 스타터 파일 체크 포인트</summary>
 
-- XML 네임스페이스(`ht:approx_traffic`) 추출에서 막히면 저장소의 `templates/labs/track-a-sheets-web/a1-google-trends-rss.starter.gs`를 열어 `TODO 1~2`만 수정해 실행해 보세요.
-- *(안내: 해당 `.starter.gs` 파일은 `node --check` 정적 문법 검사만 완료되었으며, 실제 실행은 Google Sheets 편집기에서 확인합니다.)*
+- 스타터 파일 경로: `templates/labs/track-a-sheets-web/a1-google-trends-rss.starter.gs` (`TODO 1~2`로 국가 코드·최대 건수 조정 가능)
+- *(안내: 해당 `.starter.gs` 파일은 `vm.Script` 정적 문법 검사만 완료되었으며, 실제 시트 쓰기·권한 승인·예약 트리거는 Google Sheets 편집기에서 직접 확인합니다.)*
 
 </details>
 
@@ -79,7 +90,7 @@ API 키가 필요 없습니다! [L0. 공통 인증 가이드 — 2. 구글 트�
 
 ## 🚀 Step 3. 실행 검증 & 자주 만나는 오류 자가 해결
 
-- [ ] `구글트렌드` 시트에 20행의 키워드·추정 검색량·뉴스 링크가 정상 입력되었다.
+- [ ] `구글트렌드` 시트에 **RSS가 반환한 건수만큼 최대 20행(예: 10~20건)이 입력**되고, **첫 행의 키워드와 뉴스 링크가 [한국 RSS 원문](https://trends.google.com/trending/rss?geo=KR)과 일치**한다. *(RSS가 10건만 반환하면 헤더 1행 + 데이터 10행이 정상입니다!)*
 - [ ] 웹 AI 스킬에 시트 표를 넣고 업종 맞춤 브리핑 1건을 뽑아보았다.
 
 | 오류 증상 | 원인 | 자가 해결 방법 |

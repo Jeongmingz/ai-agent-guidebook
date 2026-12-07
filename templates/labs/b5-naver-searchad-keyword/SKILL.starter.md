@@ -6,7 +6,7 @@ description: TODO — 네이버 검색광고 API(/keywordstool)로 월간 PC/모
 # 네이버 검색광고 월간 검색량 조회 스킬 (스타터 · 심화 ★★★★★)
 
 ## 1. 사전 준비물 확인
-- 네이버 검색광고 광고주 계정 (`[도구] → [API 사용 관리]` 키 3종 발급)
+- 네이버 검색광고 광고주 계정 (`광고주센터 → 검색광고 → 도구 → SA API 사용 관리`에서 액세스라이선스·비밀키 2개 발급 + 광고계정 번호 확인)
 - `.env`에 `NAVER_SEARCHAD_CUSTOMER_ID`, `NAVER_SEARCHAD_API_KEY`, `NAVER_SEARCHAD_SECRET_KEY` 저장
 
 ## 2. 처리 목표

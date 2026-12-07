@@ -15,4 +15,4 @@
 | **`b1-google-trends-rss/reference/fetch_google_trends.py`** | **실제 라이브 호출 검증 완료** | API 키 불필요 (`https://trends.google.com/trending/rss?geo=KR` 실측) |
 | **`b2` ~ `b4` `reference/*.py`** | **모의 응답(`--mock`) + Python 구문 검증** | 실 API 키 미보유로 실제 외부 호출은 사용자 환경에서 키 입력 후 확인 필요 |
 | **`b5-naver-searchad-keyword/reference/fetch_naver_searchad.py`** | **모의 응답(`--mock`) + HMAC-SHA256 서명 단위 검증** | 실 광고주 키 연동은 사용자 환경에서 확인 필요 |
-| **`track-a-sheets-web/a1~a5*.starter.gs`** | **정적 JS 문법 검사(`node --check`)** | Google Apps Script 클라우드 런타임은 Google Sheets 편집기에서 직접 실행 필요 |
+| **`track-a-sheets-web/a1~a5*.starter.gs`** | **정적 JS 문법 검사(`vm.Script`)** | Google Apps Script 클라우드 런타임(권한 승인·실제 시트 쓰기·트리거)은 Google Sheets 편집기에서 직접 확인 필요 |
