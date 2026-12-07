@@ -1,25 +1,24 @@
 <!-- WIKI_ONLY_START -->
 <a id="top"></a>
 
-> _이 위키는 [Jeongmingz/ai-agent-guidebook](https://github.com/Jeongmingz/ai-agent-guidebook) 저장소의 `wiki/`에서 자동 동기화되며, 수정 시 최신 PDF가 자동 빌드됩니다._
+> _이 위키는 [Jeongmingz/ai-agent-guidebook](https://github.com/Jeongmingz/ai-agent-guidebook) 저장소의 `wiki/`에서 자동 동기화되며, 수정 시 **GitHub Docs 사이트 + 통합 PDF + Wiki**가 함께 갱신됩니다._
 
 <p align="center">
   <img src="assets/banner.svg" alt="사내 비개발 직군을 위한 AI 에이전트 실무 가이드북" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tools-ChatGPT%20%7C%20Gemini%20%7C%20Claude%20%7C%20Qoder-1E3A8A?style=flat-square" alt="대상 도구">
-  <img src="https://img.shields.io/badge/Chapters-Part%201%20(6)%20%2B%20Part%202%20(5)-2563EB?style=flat-square" alt="챕터 구성">
-  <img src="https://img.shields.io/badge/Audience-비개발%20실무자-0F766E?style=flat-square" alt="대상 독자">
-  <a href="https://github.com/Jeongmingz/ai-agent-guidebook/actions/workflows/build-pdf.yml"><img src="https://github.com/Jeongmingz/ai-agent-guidebook/actions/workflows/build-pdf.yml/badge.svg" alt="PDF 자동 빌드 상태"></a>
+  <img src="https://img.shields.io/badge/Track%20A-ChatGPT%20%7C%20Gemini%20%7C%20Claude-0969DA?style=flat-square" alt="Track A 웹 AI">
+  <img src="https://img.shields.io/badge/Track%20B-Qoder%20(%EB%A1%9C%EC%BB%AC%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8)-6D28D9?style=flat-square" alt="Track B 로컬 Qoder">
+  <img src="https://img.shields.io/badge/Structure-3%EB%B6%80%20%ED%8A%B8%EB%9E%99%20%C2%B7%2012%EC%9E%A5-15803D?style=flat-square" alt="3부 트랙 12장">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/dist/AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%A4%EB%AC%B4-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf"><img height="32" src="https://img.shields.io/badge/%F0%9F%93%A5_%EC%B5%9C%EC%8B%A0_%ED%86%B5%ED%95%A9_PDF_%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C_(49p)-15803D?style=for-the-badge" alt="최신 통합 PDF 다운로드"></a>
+  <a href="https://jeongmingz.github.io/ai-agent-guidebook/"><img height="32" src="https://img.shields.io/badge/%F0%9F%8C%90_GitHub_Docs_%EC%82%AC%EC%9D%B4%ED%8A%B8_%EC%97%B4%EA%B8%B0-0969DA?style=for-the-badge" alt="GitHub Docs 사이트"></a>
   &nbsp;
-  <a href="https://github.com/Jeongmingz/ai-agent-guidebook/tree/main/templates"><img height="32" src="https://img.shields.io/badge/%F0%9F%93%82_%ED%91%9C%EC%A4%80_%ED%85%9C%ED%94%8C%EB%A6%BF_%ED%8F%B4%EB%8D%94-1E3A8A?style=for-the-badge" alt="표준 템플릿 폴더"></a>
+  <a href="https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/dist/AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%A4%EB%AC%B4-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf"><img height="32" src="https://img.shields.io/badge/%F0%9F%93%A5_%EC%B5%9C%EC%8B%A0_%ED%86%B5%ED%95%A9_PDF_%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-15803D?style=for-the-badge" alt="최신 통합 PDF"></a>
   &nbsp;
-  <a href="https://github.com/Jeongmingz/ai-agent-guidebook/tree/main/samples"><img height="32" src="https://img.shields.io/badge/%F0%9F%A7%AA_%EC%8B%A4%EC%8A%B5_%EA%B0%80%EC%83%81_%EC%83%98%ED%94%8C-475569?style=for-the-badge" alt="실습 가상 샘플"></a>
+  <a href="https://github.com/Jeongmingz/ai-agent-guidebook/tree/main/templates"><img height="32" src="https://img.shields.io/badge/%F0%9F%93%82_%ED%91%9C%EC%A4%80_%ED%85%9C%ED%94%8C%EB%A6%BF-475569?style=for-the-badge" alt="표준 템플릿"></a>
 </p>
 
 ---
@@ -27,46 +26,50 @@
 
 # 사내 비개발 직군을 위한 AI 에이전트 실무 가이드북
 
-기획·영업·CS·운영 등 **비개발 실무자**가 **ChatGPT, Gemini, Claude, Qoder** 4가지 AI 에이전트 도구를 안전하고 효율적으로 업무에 적용할 수 있도록 만든 사내 레퍼런스 매뉴얼입니다.
+기획·영업·CS·운영 등 **비개발 실무자**가 업무 성격에 따라 **웹 AI 에이전트**(ChatGPT · Gemini · Claude)와 **로컬 에이전트**(Qoder)를 명확히 구분해 안전하고 효율적으로 활용할 수 있도록 만든 사내 레퍼런스 매뉴얼입니다.
 
 > [!NOTE]
-> 이 가이드북은 처음부터 끝까지 한 번에 다 읽을 필요가 없습니다.
-> **입문편**(1~6장)으로 기본기와 안전 수칙을 익힌 뒤, 업무 중 막힐 때마다 필요한 챕터를 사전처럼 펼쳐 보세요.
+> **트랙별로 골라 읽으세요!**
+> 모든 분이 **공통 필수**(1~2장)를 먼저 읽은 뒤, 브라우저에서 바로 일하고 싶다면 **Track A**(웹 AI · 3~6장), 내 PC 폴더 자동화와 팀 스킬 운영까지 확장하고 싶다면 **Track B**(로컬 Qoder · 7~11장)로 이동하시면 됩니다.
 
 ---
 
-## 1. 나에게 맞는 시작점 고르기
+## 1. 두 가지 트랙 한눈에 고르기
 
-| 🐣 AI 에이전트가 처음이라면 | ⚙️ 반복 지시·양식을 고정하고 싶다면 | 🚀 팀 공유·자동화·대시보드까지 |
+| 구분 | 🌐 Track A · 웹 에이전트 (ChatGPT · Gemini · Claude) | 🖥️ Track B · 로컬 에이전트 (Qoder) |
 | :--- | :--- | :--- |
-| 1. [01장. 4대 도구 비교와 선택 흐름도](01-AI-에이전트-개요-및-4대-도구-비교)<br>2. [02장. 안전한 AI 활용과 보안 수칙](02-안전한-AI-활용과-보안-수칙)<br>3. [03장. 4대 도구 초기 세팅](03-4대-도구-초기-세팅-가이드)<br>4. [05장. 문서·메일·엑셀·리서치 실무](05-실무-활용-문서-메일-엑셀-리서치) | 1. [04장. AGENTS·SKILL·DESIGN 기초](04-설정-파일-기초-AGENTS-SKILL-DESIGN)<br>2. [06장. 바로 복사해서 쓰는 템플릿](06-바로-복사해서-쓰는-템플릿-모음)<br>3. [07장. 스킬 설계와 커스터마이즈](07-심화-스킬-설계와-커스터마이즈) | 1. [08장. 스킬 연결과 병렬 실행](08-심화-스킬-연결과-병렬-실행)<br>2. [09장. 스킬 Git 관리와 팀 공유](09-심화-스킬-Git-관리와-팀-공유)<br>3. [10장. 사내망·PC 켜두기 자동화](10-심화-사내망-VPN-환경과-PC-켜두기-자동화)<br>4. [11장. HTML 대시보드 제작과 배포](11-심화-HTML-대시보드-제작과-사내-배포) |
+| **실행 방식** | 웹 브라우저에서 별도 설치 없이 즉시 사용 | 내 PC에 설치해 작업 폴더(Workspace)를 직접 열고 실행 |
+| **핵심 강점** | 문서·회의록·메일 작성, Deep Research 리서치, Google Workspace 연동, CSV 업로드 분석, Canvas/Artifacts 미리보기 | 수십 개 로컬 파일 정리·변환, 대용량 엑셀 로컬 정제, `AGENTS.md`·`SKILL.md`·`DESIGN.md` 파일 관리, Git 팀 공유, 사내망 정기 자동화 |
+| **맞춤화 방식** | UI 설정 화면(Custom Instructions · Projects · Gems · GPTs) | 표준 마크다운 파일(`AGENTS.md`, `.qoder/rules/`, `.qoder/skills/`) |
+| **추천 독자** | 당장 내일부터 문서·메일·리서치 생산성을 높이고 싶은 모든 실무자 | 반복 파일·정산·대시보드 업무를 팀 단위 시스템으로 자동화하고 싶은 실무자 |
+| **바로 시작** | [03장. 웹 AI 초기 세팅](03-웹AI-초기-세팅과-플랜-보안) | [07장. Qoder 초기 세팅과 로컬 실무](07-Qoder-초기-세팅과-로컬-파일-실무) |
 
 ---
 
-## 2. 지금 당장 필요한 업무별 바로가기
+## 2. 전체 커리큘럼 (3부 트랙 · 12장)
 
-| 오늘 해결하고 싶은 업무 | 추천 도구 | 바로가기 |
-| :--- | :--- | :--- |
-| 이 데이터를 AI에 넣어도 될지 헷갈릴 때 | 공통 필수 | [02장: 안전한 AI 활용과 보안 수칙](02-안전한-AI-활용과-보안-수칙) |
-| 회의록·기획서·임원 보고 요약 작성 | Claude / ChatGPT / Gemini | [05장: 실무 활용 - 문서·메일·엑셀·리서치](05-실무-활용-문서-메일-엑셀-리서치) |
-| 고객·파트너 대상 다량 메일 초안 자동화 | ChatGPT / Gemini / Qoder | [05장: 실무 활용 - 문서·메일·엑셀·리서치](05-실무-활용-문서-메일-엑셀-리서치) |
-| 엑셀·CSV 정제, 정산 대조, 요약 차트 | ChatGPT / Qoder / Claude | [05장: 실무 활용 - 문서·메일·엑셀·리서치](05-실무-활용-문서-메일-엑셀-리서치) |
-| 경쟁사 조사·시장 트렌드 리포트 | Gemini / ChatGPT (Deep Research) | [05장: 실무 활용 - 문서·메일·엑셀·리서치](05-실무-활용-문서-메일-엑셀-리서치) |
-| 바로 복붙해 쓸 설정 파일·프롬프트 찾기 | 4대 도구 공통 | [06장: 바로 복사해서 쓰는 템플릿 모음](06-바로-복사해서-쓰는-템플릿-모음) |
-| 우리 팀 전용 반복 업무 스킬 만들기 | Qoder / Claude / ChatGPT / Gemini | [07장: 스킬 설계와 커스터마이즈](07-심화-스킬-설계와-커스터마이즈) |
-| 사내 VPN·고정 IP 환경에서 정기 작업 돌리기 | Qoder + 로컬 스케줄러 | [10장: 사내망·VPN 환경과 PC 켜두기 자동화](10-심화-사내망-VPN-환경과-PC-켜두기-자동화) |
-| 클릭해 볼 수 있는 HTML 리포트 대시보드 만들기 | Claude / ChatGPT / Gemini / Qoder | [11장: HTML 대시보드 제작과 사내 배포](11-심화-HTML-대시보드-제작과-사내-배포) |
+### 공통 필수 (01~02장)
+- [01장. AI 에이전트란? 웹 AI vs 로컬 Qoder 트랙 선택 가이드](01-트랙-선택-웹AI-vs-로컬Qoder)
+- [02장. 안전한 AI 활용과 보안 수칙 (웹 보안 vs 로컬 보안)](02-안전한-AI-활용과-보안-수칙)
+
+### Track A. 웹 에이전트 실무 — ChatGPT · Gemini · Claude (03~06장)
+- [03장. 웹 AI 3종 초기 세팅과 플랜·보안 설정](03-웹AI-초기-세팅과-플랜-보안)
+- [04장. 웹 AI 맞춤화: Custom Instructions · Projects · Gems · GPTs](04-웹AI-맞춤화-지침-Projects-Gems-GPTs)
+- [05장. 웹 AI 4대 실무: 문서·메일·엑셀·Deep Research 리서치](05-웹AI-4대-실무-문서-메일-엑셀-리서치)
+- [06장. 웹 AI 심화: 다단계 연결·병렬 리서치 & HTML 대시보드](06-웹AI-심화-연결-병렬-리서치와-HTML-대시보드)
+
+### Track B. 로컬 에이전트 실무 — Qoder (07~11장)
+- [07장. Qoder 초기 세팅과 로컬 파일 실무 첫걸음](07-Qoder-초기-세팅과-로컬-파일-실무)
+- [08장. Qoder 설정 파일 최적화: AGENTS.md · Rules(DESIGN.md) · SKILL.md](08-Qoder-설정-파일-최적화-AGENTS-RULES-SKILL)
+- [09장. Qoder 스킬 설계·외부 스킬 보안 감사·연결/병렬 파이프라인](09-Qoder-스킬-설계-보안감사와-파이프라인)
+- [10장. Qoder 스킬 Git 팀 공유 & 사내망·VPN 'PC 켜두기' 자동화](10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화)
+- [11장. Qoder 로컬 CSV 연동 HTML 대시보드 자동 빌드 & 사내 배포](11-Qoder-로컬-CSV-연동-HTML-대시보드-자동-빌드)
+
+### 부록 (12장)
+- [12장. 트랙별 복붙 템플릿과 프롬프트 모음](12-트랙별-복붙-템플릿과-프롬프트-모음)
 
 ---
 
-## 3. 전체 커리큘럼 한눈에 보기
-
-| Part 1. 입문편 — 누구나 바로 시작하는 실무 (01~06장) | Part 2. 심화편 — 팀 운영과 확장 (07~11장) |
-| :--- | :--- |
-| • [01장. AI 에이전트란? 4대 도구 비교와 선택 흐름도](01-AI-에이전트-개요-및-4대-도구-비교)<br>• [02장. 안전한 AI 활용과 보안 수칙](02-안전한-AI-활용과-보안-수칙)<br>• [03장. 4대 도구 초기 세팅 가이드](03-4대-도구-초기-세팅-가이드)<br>• [04장. 설정 파일 기초: AGENTS.md, SKILL.md, DESIGN.md](04-설정-파일-기초-AGENTS-SKILL-DESIGN)<br>• [05장. 실무 활용: 문서·메일·엑셀·리서치](05-실무-활용-문서-메일-엑셀-리서치)<br>• [06장. 바로 복사해서 쓰는 템플릿 모음](06-바로-복사해서-쓰는-템플릿-모음) | • [07장. 스킬 설계와 커스터마이즈](07-심화-스킬-설계와-커스터마이즈)<br>• [08장. 스킬 연결과 병렬 실행](08-심화-스킬-연결과-병렬-실행)<br>• [09장. 스킬 Git 관리와 팀 공유](09-심화-스킬-Git-관리와-팀-공유)<br>• [10장. 사내망·VPN 환경과 'PC 켜두기' 자동화 운영](10-심화-사내망-VPN-환경과-PC-켜두기-자동화)<br>• [11장. HTML 대시보드 제작과 사내 배포](11-심화-HTML-대시보드-제작과-사내-배포) |
-
----
-
-## 4. 업데이트 및 배포 안내
+## 3. 업데이트 및 배포 안내
 - **도구별 최신성 표기**: AI 도구는 메뉴와 기능이 수시로 바뀝니다. 각 도구별 섹션 상단에 `마지막 확인일: YYYY-MM-DD`를 기록해 두었으니, 화면이 조금 다르다면 최신 메뉴명을 확인해 주세요.
-- **웹(GitHub Wiki) & PDF 동시 제공**: 이 문서는 GitHub Wiki가 수정될 때마다 자동으로 최신 PDF(`AI-에이전트-실무-가이드북.pdf`)가 재생성되도록 구성되어 있습니다.
+- **3중 자동 동기화**: `wiki/` 원본을 수정해 `main`에 푸시하면 **GitHub Docs 사이트(Pages) + GitHub Wiki + 통합 PDF**가 자동으로 함께 갱신됩니다.

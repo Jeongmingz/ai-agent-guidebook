@@ -68,6 +68,7 @@ jobs:
         if: github.event_name == 'push' && vars.SYNC_TO_GITHUB_WIKI == 'true'
         run: |
           git clone "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" /tmp/wiki_push
+          rm -f /tmp/wiki_push/[0-9][0-9]-*.md
           cp -rf wiki/* /tmp/wiki_push/
           cd /tmp/wiki_push
           git config user.name "github-actions[bot]"

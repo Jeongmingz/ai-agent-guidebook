@@ -87,15 +87,15 @@ def check_template_standards() -> None:
 
 
 def check_template_sync() -> None:
-    ch6 = WIKI_DIR / "06-바로-복사해서-쓰는-템플릿-모음.md"
-    text = ch6.read_text(encoding="utf-8")
+    ch12 = WIKI_DIR / "12-트랙별-복붙-템플릿과-프롬프트-모음.md"
+    text = ch12.read_text(encoding="utf-8")
     sync_re = re.compile(
         r"<!-- TEMPLATE_SYNC_START: ([^\s]+) -->\s*\n````markdown\n(.*?)\n````\s*\n<!-- TEMPLATE_SYNC_END: \1 -->",
         re.DOTALL,
     )
     matches = sync_re.findall(text)
     if len(matches) < 6:
-        errors.append(f"06장 템플릿 동기화 블록 수 부족 (발견: {len(matches)}개, 기대: 6개)")
+        errors.append(f"12장 템플릿 동기화 블록 수 부족 (발견: {len(matches)}개, 기대: 6개)")
         return
 
     mismatches: list[str] = []
@@ -106,12 +106,12 @@ def check_template_sync() -> None:
             continue
         expected = src.read_text(encoding="utf-8").strip()
         if embedded.strip() != expected:
-            mismatches.append(f"{rel_path}: 06장 코드블록과 원본 불일치")
+            mismatches.append(f"{rel_path}: 12장 코드블록과 원본 불일치")
 
     if mismatches:
         errors.append("템플릿 동기화 실패:\n  - " + "\n  - ".join(mismatches))
     else:
-        passed.append(f"templates/ ↔ 06장 코드블록 100% 동기화 통과 ({len(matches)}개 파일)")
+        passed.append(f"templates/ ↔ 12장 코드블록 100% 동기화 통과 ({len(matches)}개 파일)")
 
 
 def check_samples() -> None:
@@ -136,15 +136,16 @@ def check_samples() -> None:
 def check_last_verified_dates() -> None:
     date_re = re.compile(r"마지막 확인일:\s*\d{4}-\d{2}-\d{2}")
     chapters_requiring_date = [
-        "01-AI-에이전트-개요-및-4대-도구-비교.md",
-        "03-4대-도구-초기-세팅-가이드.md",
-        "04-설정-파일-기초-AGENTS-SKILL-DESIGN.md",
-        "05-실무-활용-문서-메일-엑셀-리서치.md",
-        "07-심화-스킬-설계와-커스터마이즈.md",
-        "08-심화-스킬-연결과-병렬-실행.md",
-        "09-심화-스킬-Git-관리와-팀-공유.md",
-        "10-심화-사내망-VPN-환경과-PC-켜두기-자동화.md",
-        "11-심화-HTML-대시보드-제작과-사내-배포.md",
+        "01-트랙-선택-웹AI-vs-로컬Qoder.md",
+        "03-웹AI-초기-세팅과-플랜-보안.md",
+        "04-웹AI-맞춤화-지침-Projects-Gems-GPTs.md",
+        "05-웹AI-4대-실무-문서-메일-엑셀-리서치.md",
+        "06-웹AI-심화-연결-병렬-리서치와-HTML-대시보드.md",
+        "07-Qoder-초기-세팅과-로컬-파일-실무.md",
+        "08-Qoder-설정-파일-최적화-AGENTS-RULES-SKILL.md",
+        "09-Qoder-스킬-설계-보안감사와-파이프라인.md",
+        "10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화.md",
+        "11-Qoder-로컬-CSV-연동-HTML-대시보드-자동-빌드.md",
     ]
     missing_chapters: list[str] = []
     total_badges = 0

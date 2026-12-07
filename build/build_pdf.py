@@ -34,24 +34,35 @@ LOCAL_MERMAID_JS = BUILD_DIR / "vendor" / "mermaid.min.js"
 CHAPTER_GROUPS = [
     ("intro", ["Home.md"]),
     (
-        "part1",
+        "common",
         [
-            "01-AI-에이전트-개요-및-4대-도구-비교.md",
+            "01-트랙-선택-웹AI-vs-로컬Qoder.md",
             "02-안전한-AI-활용과-보안-수칙.md",
-            "03-4대-도구-초기-세팅-가이드.md",
-            "04-설정-파일-기초-AGENTS-SKILL-DESIGN.md",
-            "05-실무-활용-문서-메일-엑셀-리서치.md",
-            "06-바로-복사해서-쓰는-템플릿-모음.md",
         ],
     ),
     (
-        "part2",
+        "trackA",
         [
-            "07-심화-스킬-설계와-커스터마이즈.md",
-            "08-심화-스킬-연결과-병렬-실행.md",
-            "09-심화-스킬-Git-관리와-팀-공유.md",
-            "10-심화-사내망-VPN-환경과-PC-켜두기-자동화.md",
-            "11-심화-HTML-대시보드-제작과-사내-배포.md",
+            "03-웹AI-초기-세팅과-플랜-보안.md",
+            "04-웹AI-맞춤화-지침-Projects-Gems-GPTs.md",
+            "05-웹AI-4대-실무-문서-메일-엑셀-리서치.md",
+            "06-웹AI-심화-연결-병렬-리서치와-HTML-대시보드.md",
+        ],
+    ),
+    (
+        "trackB",
+        [
+            "07-Qoder-초기-세팅과-로컬-파일-실무.md",
+            "08-Qoder-설정-파일-최적화-AGENTS-RULES-SKILL.md",
+            "09-Qoder-스킬-설계-보안감사와-파이프라인.md",
+            "10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화.md",
+            "11-Qoder-로컬-CSV-연동-HTML-대시보드-자동-빌드.md",
+        ],
+    ),
+    (
+        "appendix",
+        [
+            "12-트랙별-복붙-템플릿과-프롬프트-모음.md",
         ],
     ),
 ]
@@ -150,11 +161,11 @@ def build_cover_html(build_date: str) -> str:
 ```{{=html}}
 <div class="cover-page">
   <div>
-    <div class="cover-badge">INTERNAL REFERENCE GUIDEBOOK · v2.0</div>
+    <div class="cover-badge">INTERNAL REFERENCE GUIDEBOOK · v3.0 (2-TRACK)</div>
     <h1 class="cover-title">사내 비개발 직군을 위한<br/>AI 에이전트 실무 가이드북</h1>
     <p class="cover-subtitle">
-      입문편(1~6장)부터 심화 운영(7~11장)까지<br/>
-      문서·메일·엑셀·리서치·스킬 설계·사내망 자동화·HTML 대시보드
+      공통 필수(1~2장) · Track A 웹 AI(3~6장) · Track B 로컬 Qoder(7~11장) · 부록(12장)<br/>
+      문서·메일·엑셀·리서치·스킬 설계·Git 팀 공유·사내망 자동화·HTML 대시보드
     </p>
     <div class="cover-tools">
       <span class="cover-tool-pill">ChatGPT</span>
@@ -234,22 +245,40 @@ def main() -> int:
     sections: list[str] = [build_cover_html(build_date)]
 
     for group_key, files in CHAPTER_GROUPS:
-        if group_key == "part1":
+        if group_key == "common":
             sections.append(
                 build_part_divider(
-                    "PART 1 · 입문편 (01장 ~ 06장)",
-                    "누구나 바로 시작하는 AI 에이전트 실무",
-                    "4대 도구 비교와 보안 수칙, 초기 세팅, 핵심 설정 파일(AGENTS.md · SKILL.md · DESIGN.md), "
-                    "4대 실무 활용 및 바로 복사해서 쓰는 템플릿까지 한 번에 익힙니다.",
+                    "COMMON · 공통 필수 (01장 ~ 02장)",
+                    "트랙 선택과 안전한 AI 활용 수칙",
+                    "웹 AI(ChatGPT·Gemini·Claude)와 로컬 에이전트(Qoder)의 7가지 결정적 차이를 이해하고, "
+                    "웹 보안·로컬 실행 보안·3단계 팩트체크 원칙을 익힙니다.",
                 )
             )
-        elif group_key == "part2":
+        elif group_key == "trackA":
             sections.append(
                 build_part_divider(
-                    "PART 2 · 심화편 (07장 ~ 11장)",
-                    "팀 생산성을 바꾸는 에이전트 운영과 확장",
-                    "스킬 설계와 외부 스킬 보안 감사, 스킬 연결·병렬 실행, Git 팀 공유, "
-                    "사내망·VPN 환경의 'PC 켜두기' 자동화 운영, HTML 대시보드 제작과 사내 배포를 다룹니다.",
+                    "TRACK A · 웹 AI 에이전트 실무 (03장 ~ 06장)",
+                    "ChatGPT · Gemini · Claude 브라우저 실무 완전 정복",
+                    "별도 설치 없이 초기 세팅, Projects·Gems·GPTs 맞춤화, 4대 실무(문서·메일·엑셀·리서치), "
+                    "병렬 리서치 및 Artifacts/Canvas HTML 대시보드까지 익힙니다.",
+                )
+            )
+        elif group_key == "trackB":
+            sections.append(
+                build_part_divider(
+                    "TRACK B · 로컬 에이전트 실무 (07장 ~ 11장)",
+                    "Qoder 로컬 파일 자동화 · 팀 스킬 · 사내망 운영",
+                    "전용 작업 폴더 세팅, AGENTS.md·Rules(DESIGN.md)·SKILL.md 최적화, 외부 스킬 보안 감사, "
+                    "파이프라인·Git 팀 공유·사내망 PC 자동화 및 CSV 연동 대시보드 자동 빌드를 다룹니다.",
+                )
+            )
+        elif group_key == "appendix":
+            sections.append(
+                build_part_divider(
+                    "APPENDIX · 부록 (12장)",
+                    "트랙별 복붙 템플릿과 프롬프트 모음",
+                    "Track A(웹 AI)와 Track B(로컬 Qoder)에 바로 복사해서 쓰는 표준 설정 파일 6종과 "
+                    "직무별 프롬프트, 비식별 실습 가상 샘플 안내를 수록합니다.",
                 )
             )
 
