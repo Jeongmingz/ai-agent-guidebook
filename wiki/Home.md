@@ -10,7 +10,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Track%20A-ChatGPT%20%7C%20Gemini%20%7C%20Claude-0969DA?style=flat-square" alt="Track A 웹 AI">
   <img src="https://img.shields.io/badge/Track%20B-Qoder%20(%EB%A1%9C%EC%BB%AC%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8)-6D28D9?style=flat-square" alt="Track B 로컬 Qoder">
-  <img src="https://img.shields.io/badge/Structure-13%EC%9E%A5%20%2B%20API%20%EC%8B%A4%EC%8A%B5%2011%ED%8E%B8-15803D?style=flat-square" alt="13장 + API 실습 11편">
+  <img src="https://img.shields.io/badge/Structure-14%EC%9E%A5%20%2B%20API%20%EC%8B%A4%EC%8A%B5%2011%ED%8E%B8-15803D?style=flat-square" alt="14장 + API 실습 11편">
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 
 > [!NOTE]
 > **트랙별로 골라 읽으세요!**
-> 모든 분이 **공통 필수**(1~2장)를 먼저 읽은 뒤, 브라우저에서 바로 일하고 싶다면 **Track A**(웹 AI · 3~6장), 내 PC 폴더 자동화와 팀 스킬 운영까지 확장하고 싶다면 **Track B**(로컬 Qoder · 7~11장)로 이동하시면 됩니다.
+> 모든 분이 **공통 필수**(0~2장)를 먼저 읽은 뒤, 브라우저에서 바로 일하고 싶다면 **Track A**(웹 AI · 3~6장), 내 PC 폴더 자동화와 팀 스킬 운영까지 확장하고 싶다면 **Track B**(로컬 Qoder · 7~11장)로 이동하시면 됩니다.
 
 ---
 
@@ -46,9 +46,10 @@
 
 ---
 
-## 2. 전체 커리큘럼 (3부 트랙 · 13장)
+## 2. 전체 커리큘럼 (3부 트랙 · 14장)
 
-### 공통 필수 (01~02장)
+### 공통 필수 (00~02장)
+- [00장. 시작 전 PC 초기 세팅 가이드 (macOS · Windows · 웹 환경별)](00-시작-전-PC-초기-세팅-가이드)
 - [01장. AI 에이전트란? 웹 AI vs 로컬 Qoder 트랙 선택 가이드](01-트랙-선택-웹AI-vs-로컬Qoder)
 - [02장. 안전한 AI 활용과 보안 수칙 (웹 보안 vs 로컬 보안)](02-안전한-AI-활용과-보안-수칙)
 

@@ -18,7 +18,7 @@ export default withMermaid({
 
     nav: [
       { text: '홈', link: '/' },
-      { text: '공통 (1~2)', link: '/guide/01-트랙-선택-웹AI-vs-로컬Qoder' },
+      { text: '공통 (0~2)', link: '/guide/00-시작-전-PC-초기-세팅-가이드' },
       { text: 'Track A (3~6)', link: '/guide/03-웹AI-초기-세팅과-플랜-보안' },
       { text: 'Track B (7~11)', link: '/guide/07-Qoder-초기-세팅과-로컬-파일-실무' },
       {
@@ -44,9 +44,10 @@ export default withMermaid({
 
     sidebar: [
       {
-        text: '🧭 공통 필수 (01~02장)',
+        text: '🧭 공통 필수 (00~02장)',
         collapsed: false,
         items: [
+          { text: '00. 시작 전 PC 초기 세팅 (Mac·Win·웹)', link: '/guide/00-시작-전-PC-초기-세팅-가이드' },
           { text: '01. 웹 AI vs 로컬 Qoder 트랙 선택', link: '/guide/01-트랙-선택-웹AI-vs-로컬Qoder' },
           { text: '02. 안전한 AI 활용과 보안 수칙', link: '/guide/02-안전한-AI-활용과-보안-수칙' }
         ]

@@ -144,6 +144,7 @@ def check_samples() -> None:
 def check_last_verified_dates() -> None:
     date_re = re.compile(r"마지막 확인일:\s*\d{4}-\d{2}-\d{2}")
     chapters_requiring_date = [
+        "00-시작-전-PC-초기-세팅-가이드.md",
         "01-트랙-선택-웹AI-vs-로컬Qoder.md",
         "03-웹AI-초기-세팅과-플랜-보안.md",
         "04-웹AI-맞춤화-지침-Projects-Gems-GPTs.md",

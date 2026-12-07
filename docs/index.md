@@ -6,8 +6,8 @@ hero:
   text: "웹 AI(ChatGPT·Gemini·Claude) vs 로컬(Qoder) 2-트랙 매뉴얼"
   actions:
     - theme: brand
-      text: 01장 · 트랙 선택부터 시작 →
-      link: /guide/01-트랙-선택-웹AI-vs-로컬Qoder
+      text: 00장 · PC 초기 세팅부터 시작 →
+      link: /guide/00-시작-전-PC-초기-세팅-가이드
     - theme: alt
       text: 🌐 Track A (웹 AI 3종)
       link: /guide/03-웹AI-초기-세팅과-플랜-보안
@@ -20,9 +20,9 @@ hero:
 
 features:
   - icon: 🧭
-    title: 공통 필수 (01~02장)
-    details: 웹 AI 3종 vs 로컬 Qoder의 7가지 결정적 차이, 직무별 추천 조합, 웹·로컬 분리 보안 수칙과 3단계 팩트체크
-    link: /guide/01-트랙-선택-웹AI-vs-로컬Qoder
+    title: 공통 필수 (00~02장)
+    details: macOS·Windows·웹 환경별 Python·Git·Qoder 초기 세팅, 웹 AI vs 로컬 Qoder 트랙 선택, 웹·로컬 분리 보안 수칙
+    link: /guide/00-시작-전-PC-초기-세팅-가이드
     linkText: 공통 필수 보기
   - icon: 🌐
     title: Track A · 웹 AI 실무 (03~06장 · L0 · A1~A5)
@@ -39,11 +39,12 @@ features:
 <div class="gh-docs-section">
   <TrackSwitcher variant="inline" />
 
-  <h2>트랙별 전체 목차 (본문 13장 · 실전 API 실습 11편)</h2>
+  <h2>트랙별 전체 목차 (본문 14장 · 실전 API 실습 11편)</h2>
   <div class="gh-docs-grid">
     <div class="gh-docs-card">
-      <h3>🧭 공통 필수 &amp; 부록 (01~02 · 12~13장)</h3>
+      <h3>🧭 공통 필수 &amp; 부록 (00~02 · 12~13장)</h3>
       <ul>
+        <li><a href="./guide/00-시작-전-PC-초기-세팅-가이드.html">00장. 시작 전 PC 초기 세팅 가이드 (macOS·Windows·웹)</a></li>
         <li><a href="./guide/01-트랙-선택-웹AI-vs-로컬Qoder.html">01장. 웹 AI vs 로컬 Qoder 트랙 선택 가이드</a></li>
         <li><a href="./guide/02-안전한-AI-활용과-보안-수칙.html">02장. 안전한 AI 활용과 보안 수칙 (웹 vs 로컬)</a></li>
         <li><a href="./guide/12-트랙별-복붙-템플릿과-프롬프트-모음.html">12장. 트랙별 복붙 템플릿과 프롬프트 모음</a></li>

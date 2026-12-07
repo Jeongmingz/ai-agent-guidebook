@@ -7,8 +7,9 @@
 ---
 
 <details open>
-<summary><b>🧭 공통 필수 (01~02)</b></summary>
+<summary><b>🧭 공통 필수 (00~02)</b></summary>
 
+- [00. 시작 전 PC 초기 세팅 (Mac·Win·웹)](00-시작-전-PC-초기-세팅-가이드)
 - [01. 웹 AI vs 로컬 Qoder 트랙 선택](01-트랙-선택-웹AI-vs-로컬Qoder)
 - [02. 안전한 AI 활용과 보안 수칙](02-안전한-AI-활용과-보안-수칙)
 

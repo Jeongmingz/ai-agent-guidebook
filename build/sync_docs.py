@@ -17,6 +17,7 @@ PUBLIC_DIR = DOCS_DIR / "public"
 PDF_SRC = ROOT_DIR / "dist" / "AI-에이전트-실무-가이드북.pdf"
 
 CHAPTER_SLUGS = [
+    ("00-시작-전-PC-초기-세팅-가이드", "00. 시작 전 PC 초기 세팅 (Mac·Win·웹)"),
     ("01-트랙-선택-웹AI-vs-로컬Qoder", "01. 웹 AI vs 로컬 Qoder 트랙 선택"),
     ("02-안전한-AI-활용과-보안-수칙", "02. 안전한 AI 활용과 보안 수칙"),
     ("03-웹AI-초기-세팅과-플랜-보안", "03. 웹 AI 3종 초기 세팅과 플랜·보안"),

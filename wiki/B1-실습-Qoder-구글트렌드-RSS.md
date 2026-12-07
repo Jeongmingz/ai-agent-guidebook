@@ -23,7 +23,7 @@
 
 > **실습 정보 한눈에 보기**
 > - **난이도**: ★☆☆☆☆ (기초 — API 키 발급·패키지 설치 없이 Python 표준 라이브러리만으로 100% 즉시 실행!)
-> - **필수 준비물**: Qoder + Python 3 (전용 작업 폴더 `ai-workspace`)
+> - **필수 준비물**: Qoder + Python 3 (전용 작업 폴더 `ai-workspace` · 설치가 아직이라면 [00장 초기 세팅](00-시작-전-PC-초기-세팅-가이드) 참고)
 > - **검증 수준**: 참고 정답(`fetch_google_trends.py`)은 실제 `https://trends.google.com/trending/rss?geo=KR` 라이브 호출까지 실행 검증을 완료했습니다.
 
 > 마지막 확인일: 2026-12-07 | 대상: Qoder · Google Trends 공개 RSS · Python 3

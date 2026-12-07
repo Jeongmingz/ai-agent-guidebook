@@ -118,6 +118,7 @@ export function initTrackFromSession() {
 }
 
 const COMMON_PATTERNS = [
+  '/guide/00-',
   '/guide/01-',
   '/guide/02-',
   '/guide/L0-',

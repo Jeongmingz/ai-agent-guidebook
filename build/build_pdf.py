@@ -36,6 +36,7 @@ CHAPTER_GROUPS = [
     (
         "common",
         [
+            "00-시작-전-PC-초기-세팅-가이드.md",
             "01-트랙-선택-웹AI-vs-로컬Qoder.md",
             "02-안전한-AI-활용과-보안-수칙.md",
         ],
