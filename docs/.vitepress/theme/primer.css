@@ -71,15 +71,20 @@
   --vp-button-alt-hover-bg: #30363d;
 }
 
-/* Top Navbar — Primer clean border */
+/* Top Navbar — Primer clean solid bar */
+body {
+  word-break: keep-all;
+}
+
 .VPNavBar {
+  background-color: var(--vp-c-bg) !important;
   border-bottom: 1px solid var(--vp-c-divider);
 }
 
-/* Home Hero — GitHub Docs compact left-aligned feel */
+/* Home Hero — fixed navbar height(64px) 아래에 충분한 여백 확보 */
 .VPHero {
-  padding-top: 48px !important;
-  padding-bottom: 32px !important;
+  padding-top: calc(var(--vp-nav-height, 64px) + var(--vp-layout-top-height, 0px) + 48px) !important;
+  padding-bottom: 40px !important;
 }
 
 .VPHero .name {
