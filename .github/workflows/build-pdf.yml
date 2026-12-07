@@ -1,0 +1,74 @@
+name: Build Guidebook PDF (and Sync Wiki)
+
+on:
+  # 1) 메인 저장소의 wiki/, templates/, build/가 수정될 때 자동 실행
+  push:
+    branches: [main]
+    paths:
+      - "wiki/**"
+      - "templates/**"
+      - "build/**"
+  # 2) GitHub Wiki 웹 UI에서 직접 편집할 때도 자동 실행
+  gollum:
+  # 3) 필요 시 수동 실행
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main repository
+        uses: actions/checkout@v4
+
+      - name: Pull latest Wiki pages if triggered by gollum
+        if: github.event_name == 'gollum'
+        run: |
+          git clone "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" /tmp/wiki_repo
+          cp -f /tmp/wiki_repo/*.md wiki/
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Install Pandoc, Chromium, and Korean fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc chromium-browser fonts-noto-cjk poppler-utils
+
+      - name: Build PDF
+        env:
+          CHROME_BIN: /usr/bin/chromium-browser
+        run: |
+          python3 build/build_pdf.py
+
+      - name: Run Verification Suite
+        run: |
+          python3 build/verify.py
+
+      - name: Upload Latest PDF Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AI-에이전트-실무-가이드북-PDF
+          path: dist/AI-에이전트-실무-가이드북.pdf
+
+      - name: Commit updated PDF to dist/ (on push/workflow_dispatch)
+        if: github.event_name != 'gollum'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/AI-에이전트-실무-가이드북.pdf
+          git diff --cached --quiet || (git commit -m "docs: rebuild guidebook PDF [skip ci]" && git push)
+
+      - name: Sync wiki/ to GitHub Wiki repo (optional — enable after creating first Wiki page)
+        if: github.event_name == 'push' && vars.SYNC_TO_GITHUB_WIKI == 'true'
+        run: |
+          git clone "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.wiki.git" /tmp/wiki_push
+          cp -f wiki/*.md /tmp/wiki_push/
+          cd /tmp/wiki_push
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git diff --cached --quiet || (git commit -m "docs: sync wiki from main repo" && git push)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,5 @@
+company_name,contact_name,email,plan_tier,maintenance_date,custom_note
+가상고객사A,김가상 매니저,manager.a@example.com,Enterprise,2026-12-15 02:00~04:00,전용 API 연동 점검 포함
+가상고객사B,이가상 대리,manager.b@example.com,Business,2026-12-16 02:00~03:00,일반 서버 점검
+가상고객사C,박가상 팀장,manager.c@example.com,Enterprise,2026-12-15 02:00~04:00,야간 배치 작업 사전 중단 권고
+가상고객사D,최가상 과장,manager.d@example.com,Standard,2026-12-17 03:00~04:00,일반 서버 점검

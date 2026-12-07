@@ -1,0 +1,10 @@
+# Temporary PDF build intermediates
+build/.merged_guidebook.md
+build/.guidebook.html
+build/.mermaid_head.html
+
+# OS / Python
+.DS_Store
+__pycache__/
+*.pyc
+.env
