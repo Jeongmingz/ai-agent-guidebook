@@ -23,6 +23,10 @@
   --vp-font-family-base: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Segoe UI', sans-serif;
   --vp-font-family-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
 
+  /* VitePress 1440px 브레이크포인트 호환 유지 (좌측 사이드바 폭 보존) */
+  --vp-layout-max-width: 1440px;
+  --vp-sidebar-width: 272px;
+
   /* GitHub Docs Hero */
   --vp-home-hero-name-color: #1f2328;
   --vp-home-hero-name-background: none;
@@ -124,6 +128,65 @@ body {
 .VPFeature .title {
   color: var(--vp-c-brand-1);
   font-weight: 700 !important;
+}
+
+/* Doc Layout — 중앙 본문 폭 확대 & 우측 목차(Outline) 폰트 경량화 */
+.VPDoc .container {
+  max-width: 1200px !important;
+}
+
+.VPDoc.has-aside .content-container,
+.VPDoc .content-container {
+  max-width: 900px !important;
+}
+
+@media (min-width: 960px) {
+  .VPDoc {
+    padding: 32px 28px 96px !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  .VPDoc .content {
+    padding: 0 32px 96px !important;
+  }
+
+  .VPDoc .aside {
+    max-width: 224px !important;
+    padding-left: 20px !important;
+  }
+}
+
+/* 우측 '이 문서의 내용' 사이드 메뉴 폰트 굵기 경량화 */
+.VPDocAsideOutline .outline-title {
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  color: var(--vp-c-text-1);
+}
+
+.VPDocAsideOutline .outline-link {
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  line-height: 1.55 !important;
+  color: var(--vp-c-text-2);
+}
+
+.VPDocAsideOutline .outline-link:hover {
+  color: var(--vp-c-text-1);
+}
+
+.VPDocAsideOutline .outline-link.active {
+  font-weight: 600 !important;
+  color: var(--vp-c-brand-1) !important;
+}
+
+/* 좌측 사이드바 일반 항목도 가볍게 정돈 */
+.VPSidebarItem.level-1 .text {
+  font-weight: 400 !important;
+}
+
+.VPSidebarItem.level-1.is-active > .item .text {
+  font-weight: 600 !important;
 }
 
 /* Doc Typography & Tables — GitHub Markdown feel */
