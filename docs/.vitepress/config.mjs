@@ -22,6 +22,14 @@ export default withMermaid({
       { text: 'Track A · 웹 AI (3~6)', link: '/guide/03-웹AI-초기-세팅과-플랜-보안' },
       { text: 'Track B · 로컬 Qoder (7~11)', link: '/guide/07-Qoder-초기-세팅과-로컬-파일-실무' },
       {
+        text: '실전 API 실습',
+        items: [
+          { text: '🔑 L0 · API 인증 & 키 발급 (공통)', link: '/guide/L0-API-인증-및-키-발급-가이드' },
+          { text: '🧪 Track A 실습 (Sheets + 웹 AI · A1~A5)', link: '/guide/A1-실습-Sheets웹AI-구글트렌드-RSS' },
+          { text: '🛠️ Track B 실습 (로컬 Qoder · B1~B5)', link: '/guide/B1-실습-Qoder-구글트렌드-RSS' }
+        ]
+      },
+      {
         text: '부록 · 자료실',
         items: [
           { text: '📋 12장 · 복붙 템플릿 & 프롬프트', link: '/guide/12-트랙별-복붙-템플릿과-프롬프트-모음' },
@@ -62,6 +70,29 @@ export default withMermaid({
           { text: '09. 스킬 설계·보안감사·파이프라인', link: '/guide/09-Qoder-스킬-설계-보안감사와-파이프라인' },
           { text: '10. Git 팀 공유 & 사내망 PC 자동화', link: '/guide/10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화' },
           { text: '11. 로컬 CSV HTML 대시보드 자동 빌드', link: '/guide/11-Qoder-로컬-CSV-연동-HTML-대시보드-자동-빌드' }
+        ]
+      },
+      {
+        text: '🧪 실전 API 실습 · Sheets+웹 AI (A1~A5)',
+        collapsed: false,
+        items: [
+          { text: '🔑 L0. API 인증·키 발급 가이드', link: '/guide/L0-API-인증-및-키-발급-가이드' },
+          { text: 'A1. [기초] 구글 트렌드 RSS', link: '/guide/A1-실습-Sheets웹AI-구글트렌드-RSS' },
+          { text: 'A2. [초중급] 네이버 검색 API', link: '/guide/A2-실습-Sheets웹AI-네이버-검색-API' },
+          { text: 'A3. [초중급] 네이버 데이터랩', link: '/guide/A3-실습-Sheets웹AI-네이버-데이터랩' },
+          { text: 'A4. [심화] 구글 서치콘솔 SEO', link: '/guide/A4-실습-Sheets웹AI-구글-서치콘솔' },
+          { text: 'A5. [심화] 네이버 검색광고', link: '/guide/A5-실습-Sheets웹AI-네이버-검색광고' }
+        ]
+      },
+      {
+        text: '🛠️ 실전 API 실습 · 로컬 Qoder (B1~B5)',
+        collapsed: false,
+        items: [
+          { text: 'B1. [기초] 구글 트렌드 RSS 스킬', link: '/guide/B1-실습-Qoder-구글트렌드-RSS' },
+          { text: 'B2. [초중급] 네이버 검색 API 스킬', link: '/guide/B2-실습-Qoder-네이버-검색-API' },
+          { text: 'B3. [초중급] 네이버 데이터랩 스킬', link: '/guide/B3-실습-Qoder-네이버-데이터랩' },
+          { text: 'B4. [심화] 구글 서치콘솔 SEO 스킬', link: '/guide/B4-실습-Qoder-구글-서치콘솔' },
+          { text: 'B5. [심화] 네이버 검색광고 스킬', link: '/guide/B5-실습-Qoder-네이버-검색광고' }
         ]
       },
       {

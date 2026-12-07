@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-단일 원본(wiki/*.md)에서 VitePress Docs(docs/guide/*.md) 페이지를 자동 동기화하는 스크립트.
+단일 원본(wiki/*.md + wiki/assets/*)에서 VitePress Docs(docs/guide/*.md + docs/public/assets/*)를 자동 동기화.
 """
 
 from __future__ import annotations
@@ -30,6 +30,17 @@ CHAPTER_SLUGS = [
     ("11-Qoder-로컬-CSV-연동-HTML-대시보드-자동-빌드", "11. 로컬 CSV HTML 대시보드 자동 빌드"),
     ("12-트랙별-복붙-템플릿과-프롬프트-모음", "12. 트랙별 복붙 템플릿과 프롬프트 모음"),
     ("13-공식-링크-및-참고-자료-모음", "13. 공식 링크 및 참고 자료 모음"),
+    ("L0-API-인증-및-키-발급-가이드", "L0. API 인증 및 키 발급 가이드"),
+    ("A1-실습-Sheets웹AI-구글트렌드-RSS", "Lab A1. [기초] 구글 트렌드 RSS (Sheets+웹 AI)"),
+    ("A2-실습-Sheets웹AI-네이버-검색-API", "Lab A2. [초중급] 네이버 검색 API (Sheets+웹 AI)"),
+    ("A3-실습-Sheets웹AI-네이버-데이터랩", "Lab A3. [초중급] 네이버 데이터랩 (Sheets+웹 AI)"),
+    ("A4-실습-Sheets웹AI-구글-서치콘솔", "Lab A4. [심화] 구글 서치콘솔 SEO (Sheets+웹 AI)"),
+    ("A5-실습-Sheets웹AI-네이버-검색광고", "Lab A5. [심화] 네이버 검색광고 (Sheets+웹 AI)"),
+    ("B1-실습-Qoder-구글트렌드-RSS", "Lab B1. [기초] 구글 트렌드 RSS 스킬 (Qoder)"),
+    ("B2-실습-Qoder-네이버-검색-API", "Lab B2. [초중급] 네이버 검색 API 스킬 (Qoder)"),
+    ("B3-실습-Qoder-네이버-데이터랩", "Lab B3. [초중급] 네이버 데이터랩 스킬 (Qoder)"),
+    ("B4-실습-Qoder-구글-서치콘솔", "Lab B4. [심화] 구글 서치콘솔 SEO 스킬 (Qoder)"),
+    ("B5-실습-Qoder-네이버-검색광고", "Lab B5. [심화] 네이버 검색광고 스킬 (Qoder)"),
 ]
 
 
@@ -44,7 +55,9 @@ def strip_wiki_only(text: str) -> str:
 
 def rewrite_links_for_vitepress(text: str, valid_slugs: set[str]) -> str:
     parts = re.split(r"(^`{3,}.*?^`{3,})", text, flags=re.MULTILINE | re.DOTALL)
-    link_re = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
+    # 이미지 경로 assets/... -> /assets/... 및 위키 내부 링크 -> /guide/...
+    img_re = re.compile(r"!\[([^\]]*)\]\(assets/([^)\s]+)\)")
+    link_re = re.compile(r"(?<!!)\[([^\]]+)\]\(([^)\s]+)\)")
 
     def repl(m: re.Match[str]) -> str:
         label, target = m.group(1), m.group(2)
@@ -60,7 +73,11 @@ def rewrite_links_for_vitepress(text: str, valid_slugs: set[str]) -> str:
 
     out = []
     for idx, part in enumerate(parts):
-        out.append(part if idx % 2 == 1 else link_re.sub(repl, part))
+        if idx % 2 == 1:
+            out.append(part)
+        else:
+            step1 = img_re.sub(r"![\1](/assets/\2)", part)
+            out.append(link_re.sub(repl, step1))
     return "".join(out)
 
 
@@ -99,13 +116,18 @@ def main() -> int:
         frontmatter = f'---\ntitle: "{nav_title}"\n---\n\n'
         (GUIDE_DIR / f"{slug}.md").write_text(frontmatter + cleaned + "\n", encoding="utf-8")
 
+    # wiki/assets 전체를 docs/public/assets 로 복사
+    assets_src = WIKI_DIR / "assets"
+    assets_dst = PUBLIC_DIR / "assets"
+    if assets_dst.exists():
+        shutil.rmtree(assets_dst)
+    if assets_src.exists():
+        shutil.copytree(assets_src, assets_dst)
+
     if PDF_SRC.exists():
         shutil.copy2(PDF_SRC, PUBLIC_DIR / PDF_SRC.name)
-    banner_src = WIKI_DIR / "assets" / "banner.svg"
-    if banner_src.exists():
-        shutil.copy2(banner_src, PUBLIC_DIR / "banner.svg")
 
-    print(f"[DONE] VitePress 문서 동기화 완료: {len(CHAPTER_SLUGS)}개 챕터 -> {GUIDE_DIR}")
+    print(f"[DONE] VitePress 문서 동기화 완료: {len(CHAPTER_SLUGS)}개 페이지 + assets -> {GUIDE_DIR}")
     return 0
 
 

@@ -60,6 +60,32 @@ CHAPTER_GROUPS = [
         ],
     ),
     (
+        "labsCommon",
+        [
+            "L0-API-인증-및-키-발급-가이드.md",
+        ],
+    ),
+    (
+        "labsA",
+        [
+            "A1-실습-Sheets웹AI-구글트렌드-RSS.md",
+            "A2-실습-Sheets웹AI-네이버-검색-API.md",
+            "A3-실습-Sheets웹AI-네이버-데이터랩.md",
+            "A4-실습-Sheets웹AI-구글-서치콘솔.md",
+            "A5-실습-Sheets웹AI-네이버-검색광고.md",
+        ],
+    ),
+    (
+        "labsB",
+        [
+            "B1-실습-Qoder-구글트렌드-RSS.md",
+            "B2-실습-Qoder-네이버-검색-API.md",
+            "B3-실습-Qoder-네이버-데이터랩.md",
+            "B4-실습-Qoder-구글-서치콘솔.md",
+            "B5-실습-Qoder-네이버-검색광고.md",
+        ],
+    ),
+    (
         "appendix",
         [
             "12-트랙별-복붙-템플릿과-프롬프트-모음.md",
@@ -131,6 +157,14 @@ def convert_mermaid_blocks(text: str) -> str:
         return f'\n```{{=html}}\n<div class="mermaid">\n{diagram_src}\n</div>\n```\n'
 
     return pattern.sub(repl, text)
+
+
+def rewrite_asset_paths_for_pdf(text: str) -> str:
+    """wiki/assets/... 상대 이미지 경로를 Headless Chrome이 읽을 file:// 절대 URI로 변환하고 details를 펼침."""
+    assets_uri = (WIKI_DIR / "assets").as_uri()
+    text = re.sub(r"!\[([^\]]*)\]\(assets/([^)\s]+)\)", rf"![\1]({assets_uri}/\2)", text)
+    text = text.replace("<details>", "<details open>")
+    return text
 
 
 def rewrite_wiki_links(text: str, valid_slugs: set[str]) -> str:
@@ -273,6 +307,33 @@ def main() -> int:
                     "파이프라인·Git 팀 공유·사내망 PC 자동화 및 CSV 연동 대시보드 자동 빌드를 다룹니다.",
                 )
             )
+        elif group_key == "labsCommon":
+            sections.append(
+                build_part_divider(
+                    "HANDS-ON LABS · 실전 API 인증 공통 (L0)",
+                    "5대 검색어·순위 API 인증 및 키 발급 가이드",
+                    "구글 트렌드 공개 RSS, NCP NAVER API HUB, Google Search Console, 네이버 검색광고 API의 "
+                    "인증 위치·키 보안·호출 한도·약관 주의사항을 한곳에 정리했습니다.",
+                )
+            )
+        elif group_key == "labsA":
+            sections.append(
+                build_part_divider(
+                    "LABS TRACK A · Google Sheets(Apps Script) + 웹 AI (A1 ~ A5)",
+                    "설치 없이 시트와 웹 AI로 만드는 5대 API 실습",
+                    "기초(A1 구글 트렌드)부터 초중급(A2~A3 네이버 검색·데이터랩), "
+                    "심화(A4 서치콘솔·A5 검색광고)까지 직접 빈칸을 채워 완성합니다.",
+                )
+            )
+        elif group_key == "labsB":
+            sections.append(
+                build_part_divider(
+                    "LABS TRACK B · 로컬 Qoder 스킬 (B1 ~ B5)",
+                    "Qoder Agent + Python으로 만드는 5대 API 자동화 스킬",
+                    "SKILL.starter.md 빈칸을 직접 채우고 Qoder에게 스크립트를 생성·검증시키며 "
+                    "로컬 자동화 스킬을 완성합니다.",
+                )
+            )
         elif group_key == "appendix":
             sections.append(
                 build_part_divider(
@@ -293,6 +354,7 @@ def main() -> int:
             processed = strip_wiki_only(raw)
             processed = convert_github_alerts(processed)
             processed = convert_mermaid_blocks(processed)
+            processed = rewrite_asset_paths_for_pdf(processed)
             processed = rewrite_wiki_links(processed, valid_slugs)
 
             anchor_id = slug_to_anchor(path.stem)

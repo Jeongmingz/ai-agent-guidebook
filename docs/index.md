@@ -68,5 +68,14 @@ features:
         <li><a href="./guide/11-Qoder-로컬-CSV-연동-HTML-대시보드-자동-빌드.html">11장. 로컬 CSV HTML 대시보드 자동 빌드 &amp; 배포</a></li>
       </ul>
     </div>
+    <div class="gh-docs-card">
+      <h3>🧪 실전 API 실습 (L0 · A1~A5 · B1~B5)</h3>
+      <ul>
+        <li><a href="./guide/L0-API-인증-및-키-발급-가이드.html">🔑 L0. API 인증 및 키 발급 완벽 가이드 (공통)</a></li>
+        <li><a href="./guide/A1-실습-Sheets웹AI-구글트렌드-RSS.html">Track A 실습 (A1~A5 · Sheets + 웹 AI)</a></li>
+        <li><a href="./guide/B1-실습-Qoder-구글트렌드-RSS.html">Track B 실습 (B1~B5 · 로컬 Qoder 스킬)</a></li>
+        <li><a href="https://github.com/Jeongmingz/ai-agent-guidebook/tree/main/templates/labs">📦 스타터 · 참고 정답 키트 (templates/labs/)</a></li>
+      </ul>
+    </div>
   </div>
 </div>

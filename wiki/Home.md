@@ -10,7 +10,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Track%20A-ChatGPT%20%7C%20Gemini%20%7C%20Claude-0969DA?style=flat-square" alt="Track A 웹 AI">
   <img src="https://img.shields.io/badge/Track%20B-Qoder%20(%EB%A1%9C%EC%BB%AC%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8)-6D28D9?style=flat-square" alt="Track B 로컬 Qoder">
-  <img src="https://img.shields.io/badge/Structure-3%EB%B6%80%20%ED%8A%B8%EB%9E%99%20%C2%B7%2013%EC%9E%A5-15803D?style=flat-square" alt="3부 트랙 13장">
+  <img src="https://img.shields.io/badge/Structure-13%EC%9E%A5%20%2B%20API%20%EC%8B%A4%EC%8A%B5%2011%ED%8E%B8-15803D?style=flat-square" alt="13장 + API 실습 11편">
 </p>
 
 <p align="center">
@@ -68,6 +68,21 @@
 ### 부록 (12~13장)
 - [12장. 트랙별 복붙 템플릿과 프롬프트 모음](12-트랙별-복붙-템플릿과-프롬프트-모음)
 - [13장. 공식 링크 및 참고 자료 모음](13-공식-링크-및-참고-자료-모음)
+
+### 실전 API 연동 실습 (공통 인증 + Track A 5편 + Track B 5편)
+- **[🔑 L0. API 인증 및 키 발급 완벽 가이드 (공통 단일 원본)](L0-API-인증-및-키-발급-가이드)**
+- **Track A 실습 (Google Sheets + 웹 AI)**:
+  - [Lab A1. [기초] 구글 트렌드 급상승 RSS](A1-실습-Sheets웹AI-구글트렌드-RSS)
+  - [Lab A2. [초중급] 네이버 검색 API 노출 순위](A2-실습-Sheets웹AI-네이버-검색-API)
+  - [Lab A3. [초중급] 네이버 데이터랩 트렌드 비교](A3-실습-Sheets웹AI-네이버-데이터랩)
+  - [Lab A4. [심화] 구글 서치콘솔 SEO 순위](A4-실습-Sheets웹AI-구글-서치콘솔)
+  - [Lab A5. [심화] 네이버 검색광고 월간 검색량](A5-실습-Sheets웹AI-네이버-검색광고)
+- **Track B 실습 (로컬 Qoder 스킬)**:
+  - [Lab B1. [기초] 구글 트렌드 급상승 RSS 수집 스킬](B1-실습-Qoder-구글트렌드-RSS)
+  - [Lab B2. [초중급] 네이버 검색 API 순위 스킬](B2-실습-Qoder-네이버-검색-API)
+  - [Lab B3. [초중급] 네이버 데이터랩 + HTML 대시보드 스킬](B3-실습-Qoder-네이버-데이터랩)
+  - [Lab B4. [심화] 구글 서치콘솔 SEO 순위 스킬](B4-실습-Qoder-구글-서치콘솔)
+  - [Lab B5. [심화] 네이버 검색광고 검색량 스킬](B5-실습-Qoder-네이버-검색광고)
 
 ---
 

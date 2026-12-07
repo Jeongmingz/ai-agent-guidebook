@@ -10,8 +10,13 @@ docs/.vitepress/dist/
 docs/guide/
 docs/public/
 
-# OS / Python
+# OS / Python / Secrets
 .DS_Store
 __pycache__/
 *.pyc
 .env
+.env.*
+!.env.example
+*service-account*.json
+*credentials*.json
+credentials/

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" role="img" aria-label="네이버 검색광고 시스템 API 사용 관리 키 3종 발급 안내">
+  <defs>
+    <style>
+      .t { font-family: 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect width="1100" height="480" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1100" height="56" rx="14" fill="#03C75A"/>
+  <rect x="0" y="42" width="1100" height="14" fill="#03C75A"/>
+  <text x="28" y="35" class="t" font-size="17" font-weight="800" fill="#FFFFFF">NAVER 검색광고 시스템 (searchad.naver.com)</text>
+  <rect x="440" y="14" width="110" height="28" rx="6" fill="rgba(255,255,255,0.2)"/>
+  <text x="495" y="33" text-anchor="middle" class="t" font-size="13" font-weight="700" fill="#FFFFFF">광고관리</text>
+  <rect x="564" y="14" width="120" height="28" rx="6" fill="#0F172A"/>
+  <text x="624" y="33" text-anchor="middle" class="t" font-size="13.5" font-weight="800" fill="#FFFFFF">도구 ▾</text>
+  <circle cx="684" cy="18" r="14" fill="#DC2626"/>
+  <text x="684" y="23" text-anchor="middle" class="t" font-size="14" font-weight="800" fill="#FFFFFF">1</text>
+  <rect x="850" y="15" width="222" height="26" rx="6" fill="rgba(15,23,42,0.7)"/>
+  <text x="961" y="32" text-anchor="middle" class="t" font-size="12" font-weight="700" fill="#FFFFFF">로그인 후 내부 콘솔 안내 목업</text>
+
+  <!-- Dropdown Menu -->
+  <rect x="564" y="60" width="220" height="118" rx="8" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="582" y="88" class="t" font-size="13" fill="#64748B">• 키워드 도구 (웹 조회)</text>
+  <rect x="572" y="100" width="204" height="36" rx="6" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
+  <text x="584" y="123" class="t" font-size="13.5" font-weight="800" fill="#15803D">▸ API 사용 관리</text>
+  <circle cx="776" cy="118" r="14" fill="#DC2626"/>
+  <text x="776" y="123" text-anchor="middle" class="t" font-size="14" font-weight="800" fill="#FFFFFF">2</text>
+  <text x="582" y="160" class="t" font-size="13" fill="#64748B">• 대량 관리</text>
+
+  <!-- Left Guidance -->
+  <rect x="32" y="84" width="496" height="104" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="52" y="114" class="t" font-size="14" font-weight="800" fill="#B45309">사전 준비물 확인 (심화 ★★★★★)</text>
+  <text x="52" y="140" class="t" font-size="13" fill="#78350F">• 네이버 검색광고 광고주 계정(책임자 권한)이 필요합니다.</text>
+  <text x="52" y="164" class="t" font-size="13" fill="#78350F">• 최초 접속 시 [API 서비스 신청] 및 약관 동의 후 즉시 발급됩니다.</text>
+
+  <!-- Step 3: 3 Credentials -->
+  <rect x="32" y="212" width="1036" height="222" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <circle cx="32" cy="212" r="14" fill="#DC2626"/>
+  <text x="32" y="217" text-anchor="middle" class="t" font-size="14" font-weight="800" fill="#FFFFFF">3</text>
+  <text x="58" y="246" class="t" font-size="15.5" font-weight="800" fill="#1D4ED8">발급되는 핵심 인증 정보 3가지 (.env 파일에만 저장 — Git 커밋 금지)</text>
+
+  <rect x="58" y="266" width="984" height="44" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="76" y="293" class="mono" font-size="13" font-weight="700" fill="#0F172A">1) CUSTOMER_ID (X-Customer):</text>
+  <text x="410" y="293" class="mono" font-size="13" fill="#2563EB">1234567  (광고주 고객번호 숫자)</text>
+
+  <rect x="58" y="320" width="984" height="44" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="76" y="347" class="mono" font-size="13" font-weight="700" fill="#0F172A">2) ACCESS_LICENSE (X-API-KEY):</text>
+  <text x="410" y="347" class="mono" font-size="13" fill="#2563EB">0100000000abcdef...  (액세스 라이선스)</text>
+
+  <rect x="58" y="374" width="984" height="44" rx="6" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="76" y="401" class="mono" font-size="13" font-weight="700" fill="#991B1B">3) SECRET_KEY (HMAC-SHA256 서명용):</text>
+  <text x="410" y="401" class="mono" font-size="13" fill="#B91C1C">••••••••••••••••  (외부 노출 금지 · 서명 생성에만 사용)</text>
+
+  <text x="1068" y="464" text-anchor="end" class="t" font-size="11.5" fill="#64748B">기준 확인일: 2026-12-07 (메뉴명은 네이버 검색광고 업데이트에 따라 달라질 수 있음)</text>
+</svg>

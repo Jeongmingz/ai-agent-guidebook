@@ -36,6 +36,29 @@
 </details>
 
 <details open>
+<summary><b>🧪 실전 API 실습 · Sheets+웹 AI (A1~A5)</b></summary>
+
+- [🔑 L0. API 인증·키 발급 가이드](L0-API-인증-및-키-발급-가이드)
+- [A1. [기초] 구글 트렌드 RSS](A1-실습-Sheets웹AI-구글트렌드-RSS)
+- [A2. [초중급] 네이버 검색 API](A2-실습-Sheets웹AI-네이버-검색-API)
+- [A3. [초중급] 네이버 데이터랩](A3-실습-Sheets웹AI-네이버-데이터랩)
+- [A4. [심화] 구글 서치콘솔 SEO](A4-실습-Sheets웹AI-구글-서치콘솔)
+- [A5. [심화] 네이버 검색광고](A5-실습-Sheets웹AI-네이버-검색광고)
+
+</details>
+
+<details open>
+<summary><b>🛠️ 실전 API 실습 · 로컬 Qoder (B1~B5)</b></summary>
+
+- [B1. [기초] 구글 트렌드 RSS 스킬](B1-실습-Qoder-구글트렌드-RSS)
+- [B2. [초중급] 네이버 검색 API 스킬](B2-실습-Qoder-네이버-검색-API)
+- [B3. [초중급] 네이버 데이터랩 스킬](B3-실습-Qoder-네이버-데이터랩)
+- [B4. [심화] 구글 서치콘솔 SEO 스킬](B4-실습-Qoder-구글-서치콘솔)
+- [B5. [심화] 네이버 검색광고 스킬](B5-실습-Qoder-네이버-검색광고)
+
+</details>
+
+<details open>
 <summary><b>📦 부록 · 자료실 (12~13)</b></summary>
 
 - [12. 트랙별 복붙 템플릿 & 프롬프트](12-트랙별-복붙-템플릿과-프롬프트-모음)

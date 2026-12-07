@@ -368,6 +368,30 @@ pre code {
   height: auto;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  margin: 8px 0 12px 0;
+  page-break-inside: avoid;
+}
+
+details {
+  border: 1px solid #CBD5E1;
+  border-radius: 6px;
+  padding: 8px 12px;
+  background: #F8FAFC;
+  margin: 8px 0 12px 0;
+  page-break-inside: avoid;
+}
+
+summary {
+  font-weight: 700;
+  color: #1E3A8A;
+  margin-bottom: 4px;
+}
+
 hr {
   border: none;
   border-top: 1px solid #E2E8F0;

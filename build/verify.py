@@ -29,17 +29,25 @@ passed: list[str] = []
 
 def check_wiki_links() -> None:
     wiki_files = {p.stem for p in WIKI_DIR.glob("*.md")}
-    link_re = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
+    img_re = re.compile(r"!\[([^\]]*)\]\(([^)\s]+)\)")
+    link_re = re.compile(r"(?<!!)\[([^\]]+)\]\(([^)\s]+)\)")
     broken: list[str] = []
     total_links = 0
+    total_images = 0
 
     for md_file in sorted(WIKI_DIR.glob("*.md")):
         text = md_file.read_text(encoding="utf-8")
-        # 코드블록 제외
         parts = re.split(r"(^`{3,}.*?^`{3,})", text, flags=re.MULTILINE | re.DOTALL)
         for idx, part in enumerate(parts):
             if idx % 2 == 1:
                 continue
+            for m in img_re.finditer(part):
+                src = m.group(2)
+                if src.startswith(("http://", "https://")):
+                    continue
+                total_images += 1
+                if not (WIKI_DIR / src).exists():
+                    broken.append(f"{md_file.name}: 이미지 파일 없음 -> ({src})")
             for m in link_re.finditer(part):
                 target = m.group(2)
                 if target.startswith(("http://", "https://", "mailto:", "#")):
@@ -53,9 +61,9 @@ def check_wiki_links() -> None:
                     broken.append(f"{md_file.name}: 대상 파일 없음 -> ({target})")
 
     if broken:
-        errors.append("위키 내부 링크 오류:\n  - " + "\n  - ".join(broken))
+        errors.append("위키 내부 링크/이미지 오류:\n  - " + "\n  - ".join(broken))
     else:
-        passed.append(f"위키 내부 링크 무결성 통과 ({total_links}개 링크 전수 일치)")
+        passed.append(f"위키 내부 링크·이미지 무결성 통과 (링크 {total_links}개, 로컬 이미지 {total_images}개 일치)")
 
 
 def check_template_standards() -> None:
@@ -146,6 +154,17 @@ def check_last_verified_dates() -> None:
         "09-Qoder-스킬-설계-보안감사와-파이프라인.md",
         "10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화.md",
         "11-Qoder-로컬-CSV-연동-HTML-대시보드-자동-빌드.md",
+        "L0-API-인증-및-키-발급-가이드.md",
+        "A1-실습-Sheets웹AI-구글트렌드-RSS.md",
+        "A2-실습-Sheets웹AI-네이버-검색-API.md",
+        "A3-실습-Sheets웹AI-네이버-데이터랩.md",
+        "A4-실습-Sheets웹AI-구글-서치콘솔.md",
+        "A5-실습-Sheets웹AI-네이버-검색광고.md",
+        "B1-실습-Qoder-구글트렌드-RSS.md",
+        "B2-실습-Qoder-네이버-검색-API.md",
+        "B3-실습-Qoder-네이버-데이터랩.md",
+        "B4-실습-Qoder-구글-서치콘솔.md",
+        "B5-실습-Qoder-네이버-검색광고.md",
     ]
     missing_chapters: list[str] = []
     total_badges = 0

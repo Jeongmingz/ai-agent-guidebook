@@ -1,0 +1,14 @@
+# API 키 · 인증 파일 절대 커밋 금지
+.env
+.env.*
+!.env.example
+*service-account*.json
+*credentials*.json
+credentials/
+
+# 실습 출력물 · 캐시
+output/
+logs/
+__pycache__/
+*.pyc
+.DS_Store
