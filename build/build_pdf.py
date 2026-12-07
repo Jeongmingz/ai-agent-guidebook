@@ -63,6 +63,7 @@ CHAPTER_GROUPS = [
         "appendix",
         [
             "12-트랙별-복붙-템플릿과-프롬프트-모음.md",
+            "13-공식-링크-및-참고-자료-모음.md",
         ],
     ),
 ]
@@ -164,7 +165,7 @@ def build_cover_html(build_date: str) -> str:
     <div class="cover-badge">INTERNAL REFERENCE GUIDEBOOK · v3.0 (2-TRACK)</div>
     <h1 class="cover-title">사내 비개발 직군을 위한<br/>AI 에이전트 실무 가이드북</h1>
     <p class="cover-subtitle">
-      공통 필수(1~2장) · Track A 웹 AI(3~6장) · Track B 로컬 Qoder(7~11장) · 부록(12장)<br/>
+      공통 필수(1~2장) · Track A 웹 AI(3~6장) · Track B 로컬 Qoder(7~11장) · 부록(12~13장)<br/>
       문서·메일·엑셀·리서치·스킬 설계·Git 팀 공유·사내망 자동화·HTML 대시보드
     </p>
     <div class="cover-tools">
@@ -275,10 +276,10 @@ def main() -> int:
         elif group_key == "appendix":
             sections.append(
                 build_part_divider(
-                    "APPENDIX · 부록 (12장)",
-                    "트랙별 복붙 템플릿과 프롬프트 모음",
-                    "Track A(웹 AI)와 Track B(로컬 Qoder)에 바로 복사해서 쓰는 표준 설정 파일 6종과 "
-                    "직무별 프롬프트, 비식별 실습 가상 샘플 안내를 수록합니다.",
+                    "APPENDIX · 부록 (12장 ~ 13장)",
+                    "트랙별 복붙 템플릿과 공식 링크 디렉터리",
+                    "Track A(웹 AI)와 Track B(로컬 Qoder)에 바로 복사해서 쓰는 표준 설정 파일 6종, "
+                    "직무별 프롬프트, 비식별 가상 샘플, 그리고 본문 전체 공식 링크 모음을 수록합니다.",
                 )
             )
 

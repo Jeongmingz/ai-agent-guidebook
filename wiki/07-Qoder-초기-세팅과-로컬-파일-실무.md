@@ -28,10 +28,10 @@
 
 ## 1. Qoder 초기 세팅 (10분 완성)
 
-> 마지막 확인일: 2026-12-07 | 대상 도구: Qoder (데스크톱 IDE)
+> 마지막 확인일: 2026-12-07 | 대상 도구: [Qoder](https://qoder.com) · [Qoder 공식 문서](https://docs.qoder.com)
 
 ### Step 1. 설치 및 프라이버시 설정
-1. 공식 사이트에서 OS(macOS / Windows)용 **Qoder**를 설치하고 사내 승인 계정으로 로그인합니다.
+1. [Qoder 공식 사이트](https://qoder.com)에서 OS(macOS / Windows)용 **Qoder**를 설치하고 사내 승인 계정으로 로그인합니다. (설치·업데이트 세부 안내는 [Qoder 공식 문서](https://docs.qoder.com) 참고)
 2. **Settings → Privacy**에서 코드·문서 학습 제외 및 프라이버시 옵션을 사내 보안 정책에 맞게 설정합니다.
 
 ### Step 2. 표준 전용 작업 폴더(`ai-workspace`) 만들기

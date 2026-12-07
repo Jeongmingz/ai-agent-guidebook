@@ -10,7 +10,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Track%20A-ChatGPT%20%7C%20Gemini%20%7C%20Claude-0969DA?style=flat-square" alt="Track A 웹 AI">
   <img src="https://img.shields.io/badge/Track%20B-Qoder%20(%EB%A1%9C%EC%BB%AC%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8)-6D28D9?style=flat-square" alt="Track B 로컬 Qoder">
-  <img src="https://img.shields.io/badge/Structure-3%EB%B6%80%20%ED%8A%B8%EB%9E%99%20%C2%B7%2012%EC%9E%A5-15803D?style=flat-square" alt="3부 트랙 12장">
+  <img src="https://img.shields.io/badge/Structure-3%EB%B6%80%20%ED%8A%B8%EB%9E%99%20%C2%B7%2013%EC%9E%A5-15803D?style=flat-square" alt="3부 트랙 13장">
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@
 
 ---
 
-## 2. 전체 커리큘럼 (3부 트랙 · 12장)
+## 2. 전체 커리큘럼 (3부 트랙 · 13장)
 
 ### 공통 필수 (01~02장)
 - [01장. AI 에이전트란? 웹 AI vs 로컬 Qoder 트랙 선택 가이드](01-트랙-선택-웹AI-vs-로컬Qoder)
@@ -65,8 +65,9 @@
 - [10장. Qoder 스킬 Git 팀 공유 & 사내망·VPN 'PC 켜두기' 자동화](10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화)
 - [11장. Qoder 로컬 CSV 연동 HTML 대시보드 자동 빌드 & 사내 배포](11-Qoder-로컬-CSV-연동-HTML-대시보드-자동-빌드)
 
-### 부록 (12장)
+### 부록 (12~13장)
 - [12장. 트랙별 복붙 템플릿과 프롬프트 모음](12-트랙별-복붙-템플릿과-프롬프트-모음)
+- [13장. 공식 링크 및 참고 자료 모음](13-공식-링크-및-참고-자료-모음)
 
 ---
 

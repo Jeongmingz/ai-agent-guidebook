@@ -21,11 +21,12 @@ export default withMermaid({
       { text: '공통 필수 (1~2)', link: '/guide/01-트랙-선택-웹AI-vs-로컬Qoder' },
       { text: 'Track A · 웹 AI (3~6)', link: '/guide/03-웹AI-초기-세팅과-플랜-보안' },
       { text: 'Track B · 로컬 Qoder (7~11)', link: '/guide/07-Qoder-초기-세팅과-로컬-파일-실무' },
-      { text: '템플릿 (12)', link: '/guide/12-트랙별-복붙-템플릿과-프롬프트-모음' },
       {
-        text: '다운로드',
+        text: '부록 · 자료실',
         items: [
-          { text: '📥 최신 통합 PDF', link: 'https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/dist/AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%A4%EB%AC%B4-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf' },
+          { text: '📋 12장 · 복붙 템플릿 & 프롬프트', link: '/guide/12-트랙별-복붙-템플릿과-프롬프트-모음' },
+          { text: '🔗 13장 · 공식 링크 & 참고 자료', link: '/guide/13-공식-링크-및-참고-자료-모음' },
+          { text: '📥 최신 통합 PDF 다운로드', link: 'https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/dist/AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%A4%EB%AC%B4-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf' },
           { text: '📂 표준 템플릿 원본', link: 'https://github.com/Jeongmingz/ai-agent-guidebook/tree/main/templates' },
           { text: '🧪 실습 가상 샘플', link: 'https://github.com/Jeongmingz/ai-agent-guidebook/tree/main/samples' },
           { text: '📖 GitHub Wiki 보기', link: 'https://github.com/Jeongmingz/ai-agent-guidebook/wiki' }
@@ -64,10 +65,11 @@ export default withMermaid({
         ]
       },
       {
-        text: '📦 부록 · 복붙 키트 (12장)',
+        text: '📦 부록 · 자료실 (12~13장)',
         collapsed: false,
         items: [
-          { text: '12. 트랙별 복붙 템플릿과 프롬프트 모음', link: '/guide/12-트랙별-복붙-템플릿과-프롬프트-모음' }
+          { text: '12. 트랙별 복붙 템플릿과 프롬프트 모음', link: '/guide/12-트랙별-복붙-템플릿과-프롬프트-모음' },
+          { text: '13. 공식 링크 및 참고 자료 모음', link: '/guide/13-공식-링크-및-참고-자료-모음' }
         ]
       }
     ],

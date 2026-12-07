@@ -65,7 +65,7 @@
 
 > 마지막 확인일: 2026-12-07 | 대상 도구: ChatGPT, Gemini, Claude
 
-| 비교 항목 | ChatGPT | Gemini | Claude |
+| 비교 항목 | [ChatGPT](https://chatgpt.com) | [Gemini](https://gemini.google.com) | [Claude](https://claude.ai) |
 | :--- | :--- | :--- | :--- |
 | **대표 기능** | Projects, Custom GPTs, Canvas, Deep Research, **Data Analysis(Python)** | **Google Workspace(Docs·Sheets·Gmail) 연동**, Gems, **Deep Research**, Canvas | **Projects**, **Artifacts(실시간 HTML/문서 미리보기)**, Custom Styles, 긴 PDF 분석 |
 | **한국어 문서·메일 품질** | 매우 우수 (구조화·기획 강점) | 우수 (요약·Workspace 연동 강점) | **최상** (자연스러운 비즈니스 톤, AI 특유의 과장 적음) |
@@ -79,10 +79,10 @@
 
 > 마지막 확인일: 2026-12-07 | 대상 도구: Qoder
 
-웹 AI에서 매번 "파일 올리고 → 코드 복사하고 → 엑셀에 붙여넣기"를 반복하는 순간, **Qoder**로 넘어올 타이밍입니다.
+웹 AI에서 매번 "파일 올리고 → 코드 복사하고 → 엑셀에 붙여넣기"를 반복하는 순간, **[Qoder](https://qoder.com)**([공식 문서](https://docs.qoder.com))로 넘어올 타이밍입니다.
 
 - **로컬 폴더 직접 작업**: `input/` 폴더에 넣은 파일 50개의 이름을 규칙대로 바꾸거나, 월별 정산 CSV 12개를 한 번에 합쳐 `output/연간정산.xlsx`로 저장합니다.
-- **표준 설정 파일 네이티브 지원**: `AGENTS.md`(팀 규칙), `.qoder/rules/design.md`(디자인 기준), `.qoder/skills/<스킬명>/SKILL.md`(업무 절차 패키지)를 자동으로 인식합니다.
+- **표준 설정 파일 네이티브 지원**: [AGENTS.md](https://agents.md) 오픈 표준(팀 규칙), `.qoder/rules/design.md`(디자인 기준), [SKILL.md](https://agentskills.io) 오픈 표준(`.qoder/skills/<스킬명>/SKILL.md`)을 자동으로 인식합니다.
 - **사내망·정기 자동화 연결**: 외부 SaaS가 막힌 사내 IP/VPN 환경에서도 내 PC 스케줄러(`launchd` / Windows 작업 스케줄러)와 결합해 반복 업무를 자동화할 수 있습니다.
 - **비전공자용 자연어 Git 운영**: 복잡한 Git 명령어를 외우지 않고 한국어로 팀 스킬을 동기화하고 PR을 올립니다.
 

@@ -36,9 +36,10 @@
 </details>
 
 <details open>
-<summary><b>📦 부록 · 자료실 (12)</b></summary>
+<summary><b>📦 부록 · 자료실 (12~13)</b></summary>
 
 - [12. 트랙별 복붙 템플릿 & 프롬프트](12-트랙별-복붙-템플릿과-프롬프트-모음)
+- [13. 공식 링크 및 참고 자료 모음](13-공식-링크-및-참고-자료-모음)
 - [📂 템플릿 원본 (`templates/`)](https://github.com/Jeongmingz/ai-agent-guidebook/tree/main/templates)
 - [🧪 가상 샘플 (`samples/`)](https://github.com/Jeongmingz/ai-agent-guidebook/tree/main/samples)
 

@@ -73,7 +73,7 @@ input/sample-sales-settlement.csv를 읽어 output/sales-dashboard.html을 자�
 | :--- | :--- | :--- | :--- |
 | **1. 단일 HTML 파일 공유** | 사내 메신저(Teams/Slack)·공유폴더(NAS)에 `.html` 게시 | 서버 설정 불필요, 10초 만에 공유 | 일부 사내 메일 보안 정책상 `.html` 첨부 차단 가능 (공유폴더/압축 링크 활용) |
 | **2. 사내 인트라넷 / SharePoint / 사내 웹서버** | 공용 웹 경로에 업로드 후 내부 URL 공유 | 링크 클릭만으로 항상 최신 버전 열람 | 부서별 접근 권한 및 업로드 절차 사전 확인 |
-| **3. 사내 GitHub Pages (Private/Enterprise)** | [10장](10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화) Git 자동화와 연계해 자동 웹 게시 | 매일 아침 최신 대시보드 자동 반영 | **절대 Public(공개) 저장소에 사내 데이터 대시보드를 올리지 말 것!** |
+| **3. 사내 GitHub Pages (Private/Enterprise)** | [10장](10-Qoder-스킬-Git-팀공유와-사내망-PC-자동화) Git 자동화와 연계해 자동 웹 게시 ([GitHub Pages 문서](https://docs.github.com/ko/pages)) | 매일 아침 최신 대시보드 자동 반영 | **절대 Public(공개) 저장소에 사내 데이터 대시보드를 올리지 말 것!** |
 
 ---
 

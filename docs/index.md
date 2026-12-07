@@ -38,15 +38,15 @@ features:
 ---
 
 <div class="gh-docs-section">
-  <h2>트랙별 전체 목차 (12장)</h2>
+  <h2>트랙별 전체 목차 (13장)</h2>
   <div class="gh-docs-grid">
     <div class="gh-docs-card">
-      <h3>🧭 공통 필수 & 부록 (01~02 · 12장)</h3>
+      <h3>🧭 공통 필수 &amp; 부록 (01~02 · 12~13장)</h3>
       <ul>
         <li><a href="./guide/01-트랙-선택-웹AI-vs-로컬Qoder.html">01장. 웹 AI vs 로컬 Qoder 트랙 선택 가이드</a></li>
         <li><a href="./guide/02-안전한-AI-활용과-보안-수칙.html">02장. 안전한 AI 활용과 보안 수칙 (웹 vs 로컬)</a></li>
         <li><a href="./guide/12-트랙별-복붙-템플릿과-프롬프트-모음.html">12장. 트랙별 복붙 템플릿과 프롬프트 모음</a></li>
-        <li><a href="https://github.com/Jeongmingz/ai-agent-guidebook/tree/main/samples">🧪 비식별 실습 가상 샘플 3종 보기</a></li>
+        <li><a href="./guide/13-공식-링크-및-참고-자료-모음.html">13장. 공식 링크 및 참고 자료 모음</a></li>
       </ul>
     </div>
     <div class="gh-docs-card">

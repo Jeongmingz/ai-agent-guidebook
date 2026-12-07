@@ -30,6 +30,7 @@
 ## 1. Part A — Qoder 스킬 Git 관리와 팀 공유
 
 ### 비전공자가 알아야 할 Git 개념 딱 5가지
+(더 자세한 기초 설명은 [GitHub 시작 가이드(한국어)](https://docs.github.com/ko/get-started)를 참고하세요.)
 | Git 용어 | 쉬운 비유 | 실무 역할 |
 | :--- | :--- | :--- |
 | **Repository (저장소)** | 팀 공용 공식 캐비닛 | `AGENTS.md`, `DESIGN.md`, `.qoder/skills/` 보관 |

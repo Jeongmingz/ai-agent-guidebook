@@ -25,7 +25,7 @@
 
 ## 1. Qoder가 자동 인식하는 표준 파일명·경로 매핑표
 
-> 마지막 확인일: 2026-12-07 | 대상 도구: Qoder
+> 마지막 확인일: 2026-12-07 | 대상 도구: [Qoder](https://qoder.com) · [Qoder 공식 문서](https://docs.qoder.com) · [agents.md](https://agents.md) · [agentskills.io](https://agentskills.io)
 
 | 구어적 표현 | Qoder 실제 인식 파일명 / 경로 | 역할 | 비유 |
 | :--- | :--- | :--- | :--- |
@@ -41,7 +41,7 @@
 
 ## 2. `AGENTS.md` 작성과 최적화
 
-`AGENTS.md`는 Qoder가 작업 폴더를 열자마자 자동으로 읽는 "에이전트용 README"입니다. (원본 템플릿은 [12장](12-트랙별-복붙-템플릿과-프롬프트-모음)에서 바로 복사할 수 있습니다.)
+`AGENTS.md`([agents.md 공식 표준](https://agents.md))는 Qoder가 작업 폴더를 열자마자 자동으로 읽는 "에이전트용 README"입니다. (원본 템플릿은 [12장](12-트랙별-복붙-템플릿과-프롬프트-모음)에서 바로 복사할 수 있습니다.)
 
 ### 필수 4대 구성 요소
 1. **작업 공간 개요**: 이 폴더가 어느 팀의 무슨 업무용인지 2~3줄 요약
@@ -57,7 +57,7 @@
 
 ## 3. `DESIGN.md`를 Qoder Rules(`.qoder/rules/`)로 등록하는 법
 
-> 마지막 확인일: 2026-12-07 | 대상 도구: Qoder
+> 마지막 확인일: 2026-12-07 | 대상 도구: [Qoder](https://qoder.com) · [Qoder 공식 문서](https://docs.qoder.com) · [agents.md](https://agents.md) · [agentskills.io](https://agentskills.io)
 
 Qoder는 `.qoder/rules/` 폴더 안의 마크다운 파일을 **Rules**(규칙)로 관리하며, 상황에 따라 4가지 적용 방식을 고를 수 있습니다.
 
@@ -77,7 +77,7 @@ Qoder는 `.qoder/rules/` 폴더 안의 마크다운 파일을 **Rules**(규칙)�
 
 ## 4. 스킬 폴더 안의 `SKILL.md` 구조와 Progressive Disclosure
 
-Qoder의 스킬은 파일 하나가 아니라 **폴더 1개 패키지**로 구성합니다.
+Qoder의 스킬([agentskills.io 오픈 표준](https://agentskills.io))은 파일 하나가 아니라 **폴더 1개 패키지**로 구성합니다.
 
 ```text
 .qoder/skills/weekly-report-builder/    # 영문 소문자 + 하이픈(kebab-case)

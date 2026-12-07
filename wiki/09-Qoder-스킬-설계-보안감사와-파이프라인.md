@@ -46,7 +46,7 @@ YAML frontmatter(name, description), 본문 5요소, 필요한 references/·asse
 
 ## 2. 외부 스킬 가져오기 (회사 허용 여부 사전 확인 전제)
 
-`agentskills.io`나 GitHub 커뮤니티에는 공개 스킬이 많습니다. 하지만 **외부 스킬을 사내 PC에 반입하기 전 반드시 아래 절차를 지켜야 합니다.**
+[agentskills.io](https://agentskills.io), [Anthropic 공식 Skills 저장소](https://github.com/anthropics/skills), [GitHub](https://github.com) 커뮤니티에는 공개 스킬이 많습니다. 하지만 **외부 스킬을 사내 PC에 반입하기 전 반드시 아래 절차를 지켜야 합니다.**
 
 > [!CAUTION]
 > **필수 전제: 회사 보안 정책상 외부 스킬·스크립트 반입이 허용되는지 먼저 확인하세요!**
