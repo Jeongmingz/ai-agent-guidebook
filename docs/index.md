@@ -6,7 +6,7 @@ hero:
   text: "웹 AI(ChatGPT·Gemini·Claude) vs 로컬(Qoder) 2-트랙 매뉴얼"
   actions:
     - theme: brand
-      text: 00장 · PC 초기 세팅부터 시작 →
+      text: 00장 · 내 환경 10초 세팅 진단 →
       link: /guide/00-시작-전-PC-초기-세팅-가이드
     - theme: alt
       text: 🌐 Track A (웹 AI 3종)
