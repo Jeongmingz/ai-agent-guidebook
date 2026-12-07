@@ -44,12 +44,11 @@ export default withMermaid({
 
     sidebar: [
       {
-        text: '🧭 공통 필수 (01~02장 · L0)',
+        text: '🧭 공통 필수 (01~02장)',
         collapsed: false,
         items: [
           { text: '01. 웹 AI vs 로컬 Qoder 트랙 선택', link: '/guide/01-트랙-선택-웹AI-vs-로컬Qoder' },
-          { text: '02. 안전한 AI 활용과 보안 수칙', link: '/guide/02-안전한-AI-활용과-보안-수칙' },
-          { text: '🔑 L0. API 인증·키 발급 가이드', link: '/guide/L0-API-인증-및-키-발급-가이드' }
+          { text: '02. 안전한 AI 활용과 보안 수칙', link: '/guide/02-안전한-AI-활용과-보안-수칙' }
         ]
       },
       {
@@ -63,9 +62,10 @@ export default withMermaid({
         ]
       },
       {
-        text: '🧪 Track A 실습 · Sheets+웹 AI (A1~A5)',
+        text: '🧪 Track A 실습 · Sheets+웹 AI (L0 · A1~A5)',
         collapsed: false,
         items: [
+          { text: '🔑 L0. API 인증·키 발급 가이드', link: '/guide/L0-API-인증-및-키-발급-가이드' },
           { text: 'A1. [기초] 구글 트렌드 RSS', link: '/guide/A1-실습-Sheets웹AI-구글트렌드-RSS' },
           { text: 'A2. [초중급] 네이버 검색 API', link: '/guide/A2-실습-Sheets웹AI-네이버-검색-API' },
           { text: 'A3. [초중급] 네이버 데이터랩', link: '/guide/A3-실습-Sheets웹AI-네이버-데이터랩' },
@@ -85,9 +85,10 @@ export default withMermaid({
         ]
       },
       {
-        text: '🛠️ Track B 실습 · 로컬 Qoder (B1~B5)',
+        text: '🛠️ Track B 실습 · 로컬 Qoder (L0 · B1~B5)',
         collapsed: false,
         items: [
+          { text: '🔑 L0. API 인증·키 발급 가이드', link: '/guide/L0-API-인증-및-키-발급-가이드' },
           { text: 'B1. [기초] 구글 트렌드 RSS 스킬', link: '/guide/B1-실습-Qoder-구글트렌드-RSS' },
           { text: 'B2. [초중급] 네이버 검색 API 스킬', link: '/guide/B2-실습-Qoder-네이버-검색-API' },
           { text: 'B3. [초중급] 네이버 데이터랩 스킬', link: '/guide/B3-실습-Qoder-네이버-데이터랩' },
