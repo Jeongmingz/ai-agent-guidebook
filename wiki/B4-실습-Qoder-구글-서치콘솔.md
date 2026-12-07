@@ -15,6 +15,12 @@
 
 # Lab B4. [심화] Qoder로 Google Search Console 자사 SEO 순위 분석 스킬 만들기
 
+> [!TIP]
+> **📦 이 실습 기본 템플릿 다운로드 (압축 풀고 Qoder로 바로 열기)**
+> - **다운로드**: [lab-b4-google-search-console.zip 내려받기](https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/templates/labs/zips/lab-b4-google-search-console.zip)
+> - **포함 파일**: `README-시작하기.md`, `.qoder/skills/google-search-console-seo/SKILL.md`(스타터), `reference/`(정답 코드), `.gitignore`, `.env.example`, `credentials/`(JSON 키 보관함), `input/` · `output/`
+> - **초보자 안내 — `.env`와 `credentials/`가 뭔가요?**: `.env`는 **내 PC에만 두는 설정·비밀번호 메모장**이고, `credentials/`는 Google Cloud에서 내려받은 서비스 계정 JSON 키를 보관하는 안전 폴더입니다. 압축 푼 폴더를 Qoder로 연 뒤 *"`.env.example`을 복사해서 `.env` 만들어줘"*라고 입력하고, 도메인 주소와 JSON 파일 경로만 맞추면 됩니다. (이미 `.gitignore`로 Git 업로드가 차단되어 있으며, 키가 없어도 `--mock`으로 먼저 체험할 수 있습니다. [L0 가이드](L0-API-인증-및-키-발급-가이드#google-search-console))
+
 > **실습 정보 한눈에 보기 (⚠️ 심화 · 도메인 권한 + 서비스 계정 JSON 필수)**
 > - **난이도**: ★★★★☆ (심화 — Google Cloud 프로젝트, 서비스 계정 JSON, Search Console 권한 연결이 필요합니다)
 > - **필수 준비물**: Qoder + **자사 도메인 소유권이 등록된 Search Console** + Google Cloud 서비스 계정 JSON 키 *(도메인이 없어도 `--mock` 모드로 구조만 먼저 체험 가능)*

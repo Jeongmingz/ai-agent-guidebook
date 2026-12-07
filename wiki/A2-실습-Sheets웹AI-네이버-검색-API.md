@@ -15,6 +15,12 @@
 
 # Lab A2. [초중급] Google Sheets + 웹 AI로 네이버 검색 노출 순위 스킬 만들기
 
+> [!TIP]
+> **📦 이 실습 기본 템플릿 다운로드 (바로 시작하기)**
+> - **다운로드**: [lab-a2-naver-search-api.zip 내려받기](https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/templates/labs/zips/lab-a2-naver-search-api.zip)
+> - **포함 파일**: `README-시작하기.md`, `a2-naver-search.starter.gs`(Apps Script 스타터), `prompt-웹AI-분석용.txt`
+> - **초보자 안내 — `.env`가 뭔가요? 여기선 키를 어디에 넣나요?**: 개발자가 쓰는 `.env`는 "**내 PC에만 보관하는 API 비밀번호 메모장**"입니다. Track A(Google Sheets)는 PC에 `.env` 파일을 만들지 않고, Apps Script 안의 **⚙️ 프로젝트 설정 → 스크립트 속성**을 비밀번호 보관함으로 사용합니다. (키 발급: [L0 가이드](L0-API-인증-및-키-발급-가이드#naver-apihub))
+
 > **실습 정보 한눈에 보기**
 > - **난이도**: ★★☆☆☆ (초중급)
 > - **필수 준비물**: Google 계정 + **NCP NAVER API HUB 키 2종** (`NCP_API_KEY_ID`, `NCP_API_KEY`)

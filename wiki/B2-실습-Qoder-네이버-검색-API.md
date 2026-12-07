@@ -15,6 +15,12 @@
 
 # Lab B2. [초중급] Qoder로 네이버 검색 API 노출 순위 모니터링 스킬 만들기
 
+> [!TIP]
+> **📦 이 실습 기본 템플릿 다운로드 (압축 풀고 Qoder로 바로 열기)**
+> - **다운로드**: [lab-b2-naver-search-rank.zip 내려받기](https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/templates/labs/zips/lab-b2-naver-search-rank.zip)
+> - **포함 파일**: `README-시작하기.md`, `.qoder/skills/naver-search-rank/SKILL.md`(스타터), `reference/`(정답 코드), `.gitignore`, `.env.example`, `input/` · `output/`
+> - **초보자 안내 — `.env` 파일이 뭔가요?**: `.env`는 코드와 분리해 **내 PC에만 보관하는 API 비밀번호 메모장**입니다. 파일명이 점(`.`)으로 시작해 Mac/Windows 탐색기에선 숨겨지지만, **압축 푼 폴더를 Qoder로 열면 좌측에 `.env.example`이 바로 보입니다.** Qoder 채팅창에 *"`.env.example`을 복사해서 `.env` 파일 만들어줘"*라고 입력한 뒤 발급받은 키만 채우세요! (이미 `.gitignore`가 포함돼 Git에 올라가지 않으며, 키 없이도 `--mock`으로 먼저 실행할 수 있습니다. 키 발급: [L0 가이드](L0-API-인증-및-키-발급-가이드#naver-apihub))
+
 > **실습 정보 한눈에 보기**
 > - **난이도**: ★★☆☆☆ (초중급)
 > - **필수 준비물**: Qoder + **NCP NAVER API HUB 키 2종** (키가 없어도 `--mock` 모드로 구조 실습 먼저 가능!)

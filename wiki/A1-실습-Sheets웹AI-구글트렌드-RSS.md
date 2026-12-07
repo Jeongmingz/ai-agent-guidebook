@@ -15,6 +15,12 @@
 
 # Lab A1. [기초] Google Sheets + 웹 AI로 구글 트렌드 급상승 브리핑 스킬 만들기
 
+> [!TIP]
+> **📦 이 실습 기본 템플릿 다운로드 (바로 시작하기)**
+> - **다운로드**: [lab-a1-google-trends-rss.zip 내려받기](https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/templates/labs/zips/lab-a1-google-trends-rss.zip)
+> - **포함 파일**: `README-시작하기.md`, `a1-google-trends-rss.starter.gs`(Apps Script 스타터), `prompt-웹AI-분석용.txt`
+> - **초보자 안내 — `.env`나 API 키가 필요한가요?**: 이 실습은 공개 RSS를 사용하므로 **API 키와 `.env` 설정이 전혀 필요 없습니다.** 압축을 풀고 `.gs` 파일만 Google Sheets Apps Script에 붙여넣으면 바로 실행됩니다.
+
 > **실습 정보 한눈에 보기**
 > - **난이도**: ★☆☆☆☆ (기초 — API 키 발급 불필요, 첫 API 실습으로 가장 추천!)
 > - **필수 준비물**: Google 계정 (Google Sheets) + Gemini / ChatGPT / Claude 중 1개

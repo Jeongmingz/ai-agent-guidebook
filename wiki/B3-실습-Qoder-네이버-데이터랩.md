@@ -15,6 +15,12 @@
 
 # Lab B3. [초중급] Qoder로 네이버 데이터랩 트렌드 비교 + HTML 대시보드 스킬 만들기
 
+> [!TIP]
+> **📦 이 실습 기본 템플릿 다운로드 (압축 풀고 Qoder로 바로 열기)**
+> - **다운로드**: [lab-b3-naver-datalab-trend.zip 내려받기](https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/templates/labs/zips/lab-b3-naver-datalab-trend.zip)
+> - **포함 파일**: `README-시작하기.md`, `.qoder/skills/naver-datalab-trend/SKILL.md`(스타터), `reference/`(정답 코드), `.gitignore`, `.env.example`, `input/` · `output/`
+> - **초보자 안내 — `.env` 파일이 뭔가요?**: `.env`는 **내 PC에만 두는 API 비밀번호 메모장**입니다. 압축을 푼 폴더를 Qoder로 열면 좌측에 `.env.example`이 바로 보이며, Qoder에 *"`.env.example`을 복사해서 `.env` 만들어줘"*라고 지시한 뒤 NCP 키를 입력하면 됩니다. (Lab B2와 같은 키 재사용 가능, 키가 없어도 `--mock` 먼저 실행 가능 · [L0 가이드](L0-API-인증-및-키-발급-가이드#naver-apihub))
+
 > **실습 정보 한눈에 보기**
 > - **난이도**: ★★☆☆☆ (초중급)
 > - **필수 준비물**: Qoder + **NCP NAVER API HUB 키 2종** (Lab B2와 동일한 키 공유 / `--mock` 우선 테스트 가능)

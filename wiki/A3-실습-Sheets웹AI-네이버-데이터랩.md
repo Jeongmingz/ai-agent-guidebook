@@ -15,6 +15,12 @@
 
 # Lab A3. [초중급] Google Sheets + 웹 AI로 네이버 데이터랩 검색 추이 비교 스킬 만들기
 
+> [!TIP]
+> **📦 이 실습 기본 템플릿 다운로드 (바로 시작하기)**
+> - **다운로드**: [lab-a3-naver-datalab.zip 내려받기](https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/templates/labs/zips/lab-a3-naver-datalab.zip)
+> - **포함 파일**: `README-시작하기.md`, `a3-naver-datalab.starter.gs`(Apps Script 스타터), `prompt-웹AI-분석용.txt`
+> - **초보자 안내 — `.env`가 뭔가요? 여기선 키를 어디에 넣나요?**: `.env`는 코드와 분리해 API 키만 따로 적는 비밀번호 메모장입니다. Track A(Google Sheets)에서는 PC에 `.env`를 만들지 않고, Apps Script의 **⚙️ 프로젝트 설정 → 스크립트 속성**에 `NCP_API_KEY_ID`와 `NCP_API_KEY`를 저장합니다. (키 발급: [L0 가이드](L0-API-인증-및-키-발급-가이드#naver-apihub))
+
 > **실습 정보 한눈에 보기**
 > - **난이도**: ★★☆☆☆ (초중급)
 > - **필수 준비물**: Google 계정 + **NCP NAVER API HUB 키 2종** (Lab A2와 동일한 키 재사용 가능!)

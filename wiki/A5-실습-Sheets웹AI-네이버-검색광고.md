@@ -15,6 +15,12 @@
 
 # Lab A5. [심화] Google Sheets + 웹 AI로 네이버 월간 검색량 키워드 기획 스킬 만들기
 
+> [!TIP]
+> **📦 이 실습 기본 템플릿 다운로드 (바로 시작하기)**
+> - **다운로드**: [lab-a5-naver-searchad.zip 내려받기](https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/templates/labs/zips/lab-a5-naver-searchad.zip)
+> - **포함 파일**: `README-시작하기.md`, `a5-naver-searchad.starter.gs`(Apps Script 스타터), `prompt-웹AI-분석용.txt`
+> - **초보자 안내 — `.env` 대신 어디에 키를 넣나요?**: `.env`는 비밀번호·API 키만 따로 보관하는 파일입니다. Track A(Google Sheets)에서는 `.env` 대신 Apps Script의 **⚙️ 프로젝트 설정 → 스크립트 속성**에 `NAVER_SEARCHAD_CUSTOMER_ID`, `NAVER_SEARCHAD_API_KEY`, `NAVER_SEARCHAD_SECRET_KEY`를 저장합니다. (키 발급: [L0 가이드](L0-API-인증-및-키-발급-가이드#naver-searchad))
+
 > **실습 정보 한눈에 보기 (⚠️ 심화 · 광고 계정 + HMAC 서명)**
 > - **난이도**: ★★★★★ (심화 — 네이버 검색광고 API는 `HMAC-SHA256` 서명 생성이 필요해 난이도가 가장 높습니다)
 > - **필수 준비물**: **네이버 검색광고 광고주 계정(책임자 권한)** + 키 2개(액세스라이선스·비밀키) + 광고계정 번호(`CUSTOMER_ID`)

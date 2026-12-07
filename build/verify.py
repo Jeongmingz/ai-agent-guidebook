@@ -237,11 +237,56 @@ def check_pdf_output() -> None:
         passed.append(f"PDF 생성 및 텍스트 무결성 통과 ({size_kb:.1f} KB, 약 {page_count}페이지)")
 
 
+def check_lab_zips() -> None:
+    import zipfile
+
+    zips_dir = ROOT_DIR / "templates" / "labs" / "zips"
+    expected_zips = [
+        "lab-a1-google-trends-rss.zip",
+        "lab-a2-naver-search-api.zip",
+        "lab-a3-naver-datalab.zip",
+        "lab-a4-google-search-console.zip",
+        "lab-a5-naver-searchad.zip",
+        "lab-b1-google-trends-rss.zip",
+        "lab-b2-naver-search-rank.zip",
+        "lab-b3-naver-datalab-trend.zip",
+        "lab-b4-google-search-console.zip",
+        "lab-b5-naver-searchad-keyword.zip",
+    ]
+    bad: list[str] = []
+    for name in expected_zips:
+        p = zips_dir / name
+        if not p.exists():
+            bad.append(f"{name}: 파일 없음")
+            continue
+        try:
+            with zipfile.ZipFile(p) as zf:
+                corrupt = zf.testzip()
+                if corrupt:
+                    bad.append(f"{name}: 손상된 항목 ({corrupt})")
+                members = zf.namelist()
+                if not any(m.endswith("/README-시작하기.md") for m in members):
+                    bad.append(f"{name}: README-시작하기.md 누락")
+                if name.startswith("lab-b"):
+                    if not any(m.endswith("/.gitignore") for m in members):
+                        bad.append(f"{name}: .gitignore 누락")
+                    if not any(m.endswith("/.env.example") for m in members):
+                        bad.append(f"{name}: .env.example 누락")
+        except Exception as exc:
+            bad.append(f"{name}: zip 열기 실패 ({exc})")
+
+    if bad:
+        errors.append("실습 템플릿 ZIP 검증 실패:\n  - " + "\n  - ".join(bad))
+    else:
+        passed.append(f"실습 기본 템플릿 ZIP 무결성 통과 ({len(expected_zips)}종)")
+
+
 def main() -> int:
     check_wiki_links()
     check_template_standards()
     check_template_sync()
     check_samples()
+    check_lab_zips()
     check_last_verified_dates()
     check_pdf_output()
 

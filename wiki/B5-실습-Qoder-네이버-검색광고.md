@@ -15,6 +15,12 @@
 
 # Lab B5. [심화] Qoder로 네이버 검색광고 월간 검색량 조회 스킬 만들기
 
+> [!TIP]
+> **📦 이 실습 기본 템플릿 다운로드 (압축 풀고 Qoder로 바로 열기)**
+> - **다운로드**: [lab-b5-naver-searchad-keyword.zip 내려받기](https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/templates/labs/zips/lab-b5-naver-searchad-keyword.zip)
+> - **포함 파일**: `README-시작하기.md`, `.qoder/skills/naver-searchad-keyword/SKILL.md`(스타터), `reference/`(정답 코드), `.gitignore`, `.env.example`, `input/` · `output/`
+> - **초보자 안내 — `.env` 파일이 뭔가요?**: `.env`는 코드와 분리해 **내 PC에만 보관하는 API 비밀번호 메모장**입니다. 압축 푼 폴더를 Qoder로 열면 좌측에 `.env.example`이 바로 보이며, Qoder에 *"`.env.example`을 복사해서 `.env` 만들어줘"*라고 입력한 뒤 발급받은 키 2개(액세스라이선스·비밀키)와 광고계정 번호(`CUSTOMER_ID`)를 넣으면 됩니다. (이미 `.gitignore`가 포함돼 Git에 올라가지 않으며, 키가 없어도 `--mock --self-test`로 서명과 출력을 먼저 검증할 수 있습니다. [L0 가이드](L0-API-인증-및-키-발급-가이드#naver-searchad))
+
 > **실습 정보 한눈에 보기 (⚠️ 심화 · 광고주 계정 + HMAC-SHA256 서명)**
 > - **난이도**: ★★★★★ (심화 — 3종 키 인증과 `HMAC-SHA256` 서명 알고리즘이 필요합니다)
 > - **필수 준비물**: Qoder + **네이버 검색광고 광고주 계정(책임자 권한)** 키 2개(액세스라이선스·비밀키) + 광고계정 번호(`CUSTOMER_ID`) *(계정이 없어도 `--mock --self-test`로 서명 알고리즘과 출력 구조를 검증해 볼 수 있습니다)*

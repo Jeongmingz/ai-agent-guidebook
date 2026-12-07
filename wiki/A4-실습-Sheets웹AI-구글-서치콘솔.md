@@ -15,6 +15,12 @@
 
 # Lab A4. [심화] Google Sheets + 웹 AI로 구글 서치콘솔 SEO 순위 개선 스킬 만들기
 
+> [!TIP]
+> **📦 이 실습 기본 템플릿 다운로드 (바로 시작하기)**
+> - **다운로드**: [lab-a4-google-search-console.zip 내려받기](https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/templates/labs/zips/lab-a4-google-search-console.zip)
+> - **포함 파일**: `README-시작하기.md`, `a4-gsc-seo-analysis.starter.gs`(Apps Script 스타터), `prompt-웹AI-분석용.txt`
+> - **초보자 안내 — `.env`나 API 키가 필요한가요?**: Track A에서는 PC에 `.env` 파일을 만들지 않습니다. 경로 1(웹에서 Sheets로 바로 내보내기)을 쓰면 별도 키 설정 없이 `prompt-웹AI-분석용.txt`만으로 실습할 수 있고, 경로 2(자동 수집)는 Apps Script **스크립트 속성**에 `GSC_SITE_URL`을 등록합니다. ([L0 가이드](L0-API-인증-및-키-발급-가이드#google-search-console))
+
 > **실습 정보 한눈에 보기 (⚠️ 심화 · 권한 필수)**
 > - **난이도**: ★★★★☆ (심화 — 도메인 소유권·OAuth 설정이 필요해 비개발자 입문자에게는 다소 어려울 수 있습니다)
 > - **필수 준비물**: **우리 회사(또는 본인) 소유권이 인증된 Google Search Console 속성**

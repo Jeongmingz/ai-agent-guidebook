@@ -15,6 +15,12 @@
 
 # Lab B1. [기초] Qoder로 구글 트렌드 급상승 RSS 자동 수집 스킬 만들기
 
+> [!TIP]
+> **📦 이 실습 기본 템플릿 다운로드 (압축 풀고 Qoder로 바로 열기)**
+> - **다운로드**: [lab-b1-google-trends-rss.zip 내려받기](https://github.com/Jeongmingz/ai-agent-guidebook/raw/main/templates/labs/zips/lab-b1-google-trends-rss.zip)
+> - **포함 파일**: `README-시작하기.md`, `.qoder/skills/google-trends-rss-briefing/SKILL.md`(스타터), `reference/`(정답 코드), `.gitignore`, `.env.example`, `input/` · `output/`
+> - **초보자 안내 — `.env` 파일이 필요한가요?**: 이 실습은 공개 RSS를 사용하므로 **API 키와 `.env` 파일 없이** 압축을 풀고 Qoder로 열자마자 바로 실행할 수 있습니다. (폴더를 Qoder로 열면 `.qoder/skills/` 경로가 자동 인식됩니다.)
+
 > **실습 정보 한눈에 보기**
 > - **난이도**: ★☆☆☆☆ (기초 — API 키 발급·패키지 설치 없이 Python 표준 라이브러리만으로 100% 즉시 실행!)
 > - **필수 준비물**: Qoder + Python 3 (전용 작업 폴더 `ai-workspace`)
